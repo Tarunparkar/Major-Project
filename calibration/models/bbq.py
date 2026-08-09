@@ -6,12 +6,12 @@ Reference: Naeini, Cooper & Hauskrecht (2015),
            AAAI 2015.
 
 Core idea:
-    Instead of committing to one fixed binning scheme, BBQ evaluates ALL
-    possible binning partitions of the probability space (up to max_bins),
-    scores each scheme with a BIC-penalised log-likelihood (acting as an
-    approximate Bayes factor), and returns a Bayesian Model Averaged (BMA)
-    prediction — a weighted combination of every scheme's prediction where the
-    weights are proportional to exp(BIC/2).
+    Instead of committing to one fixed binning scheme, BBQ evaluates candidate
+    quantile-binning schemes from 1 to ``max_bins`` bins, scores each scheme
+    with a BIC-penalised log-likelihood (acting as an approximate Bayes factor),
+    and returns a Bayesian Model Averaged (BMA) prediction — a weighted
+    combination of every scheme's prediction where the weights are proportional
+    to exp(BIC/2).
 
 This avoids the arbitrary bin-width choice that plagues ordinary histogram or
 quantile-binning calibration.
@@ -112,8 +112,8 @@ class BBQCalibrator:
     """
     Bayesian Binning into Quantiles (BBQ) calibrator.
 
-    Evaluates ``max_bins`` candidate binning schemes (from 1 bin up to
-    ``max_bins`` bins), scores each with an approximate Bayes factor
+    Evaluates candidate quantile-binning schemes from 1 bin up to
+    ``max_bins`` bins, scores each with an approximate Bayes factor
     (via BIC), and produces a Bayesian Model Averaged (BMA) prediction.
 
     Parameters
