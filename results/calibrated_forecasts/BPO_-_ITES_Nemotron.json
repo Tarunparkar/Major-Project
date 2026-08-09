@@ -33,5 +33,6 @@
   "model": "nvidia/nemotron-3-super-120b-a12b:free",
   "temperature": 0.2,
   "timestamp": "2026-08-05T16:33:42.977772Z",
-  "calibrated_probability": 87.82
+  "calibrated_probability": 75.28,
+  "calibration_method": "BBQ"
 }

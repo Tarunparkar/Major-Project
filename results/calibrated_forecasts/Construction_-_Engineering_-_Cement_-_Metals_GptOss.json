@@ -31,5 +31,6 @@
   "model": "openai/gpt-oss-20b:free",
   "temperature": 0.2,
   "timestamp": "2026-08-05T15:30:28.192705Z",
-  "calibrated_probability": 80.98
+  "calibrated_probability": 74.78,
+  "calibration_method": "BBQ"
 }

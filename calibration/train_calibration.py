@@ -8,7 +8,12 @@ from sklearn.calibration import calibration_curve
 from scipy.optimize import minimize
 from scipy.special import expit, logit
 from betacal import BetaCalibration
+import sys
 import os
+
+# Add calibration package root to path
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from models.bbq import BBQCalibrator
 
 # --- Helper Functions ---
 def compute_ece(y_true, y_prob, n_bins=10):
@@ -58,7 +63,6 @@ class TemperatureScaling:
             
         res = minimize(objective, [1.0], bounds=[(0.01, 10.0)])
         self.temperature = res.x[0]
-        # print(f"[Temperature Scaling] Optimal T: {self.temperature:.4f}")
         return self
         
     def predict_proba(self, y_prob):
@@ -72,6 +76,9 @@ def main():
     df = pd.read_csv(data_path)
     
     models_to_eval = ['Llama', 'Nemotron', 'DeepSeek', 'Gemini', 'GptOss']
+
+    # Track best methods for summary table
+    best_methods_summary = {}
     
     for model in models_to_eval:
         if model not in df.columns:
@@ -91,9 +98,10 @@ def main():
         
         # 2. Initialize Arrays for CV Predictions
         cv_prob_uncalib = np.zeros_like(y_prob)
-        cv_prob_temp = np.zeros_like(y_prob)
-        cv_prob_iso = np.zeros_like(y_prob)
-        cv_prob_beta = np.zeros_like(y_prob)
+        cv_prob_temp    = np.zeros_like(y_prob)
+        cv_prob_iso     = np.zeros_like(y_prob)
+        cv_prob_beta    = np.zeros_like(y_prob)
+        cv_prob_bbq     = np.zeros_like(y_prob)
         
         # 3. K-Fold Cross Validation
         kf = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
@@ -120,42 +128,73 @@ def main():
             beta_cal.fit(X_train.reshape(-1, 1), y_train)
             cv_prob_beta[test_idx] = beta_cal.predict(X_test.reshape(-1, 1))
             
-        # 4. Evaluate Models on Entire Dataset (Out-of-Fold)
+            # D. BBQ Calibration (Bayesian Binning into Quantiles)
+            bbq_cal = BBQCalibrator(max_bins=15)
+            bbq_cal.fit(X_train, y_train)
+            cv_prob_bbq[test_idx] = bbq_cal.predict(X_test)
+            
+        # 4. Evaluate All Methods on Entire Dataset (Out-of-Fold)
         print("================ EVALUATION (5-FOLD CV) ================")
-        evaluate_calibration(y, cv_prob_uncalib, f"Uncalibrated ({model} Raw)")
-        evaluate_calibration(y, cv_prob_temp, "Temperature Scaling")
-        evaluate_calibration(y, cv_prob_iso, "Isotonic Regression")
-        evaluate_calibration(y, cv_prob_beta, "Beta Calibration")
+        ece_raw,  bs_raw,  ll_raw  = evaluate_calibration(y, cv_prob_uncalib, f"Uncalibrated ({model} Raw)")
+        ece_temp, bs_temp, ll_temp = evaluate_calibration(y, cv_prob_temp,    "Temperature Scaling")
+        ece_iso,  bs_iso,  ll_iso  = evaluate_calibration(y, cv_prob_iso,     "Isotonic Regression")
+        ece_beta, bs_beta, ll_beta = evaluate_calibration(y, cv_prob_beta,    "Beta Calibration")
+        ece_bbq,  bs_bbq,  ll_bbq  = evaluate_calibration(y, cv_prob_bbq,     "BBQ")
+
+        # 5. Determine Best Method (combined score: ECE + Brier + LogLoss)
+        method_scores = {
+            "Temperature Scaling": ece_temp + bs_temp + ll_temp,
+            "Isotonic Regression": ece_iso  + bs_iso  + ll_iso,
+            "Beta Calibration":    ece_beta + bs_beta + ll_beta,
+            "BBQ":                 ece_bbq  + bs_bbq  + ll_bbq,
+        }
+        best_method = min(method_scores, key=method_scores.get)
+        best_methods_summary[model] = {
+            "method": best_method,
+            "ECE":    {"Temperature Scaling": ece_temp, "Isotonic Regression": ece_iso,
+                       "Beta Calibration": ece_beta, "BBQ": ece_bbq}[best_method],
+            "Brier":  {"Temperature Scaling": bs_temp,  "Isotonic Regression": bs_iso,
+                       "Beta Calibration": bs_beta,  "BBQ": bs_bbq}[best_method],
+            "LogLoss":{"Temperature Scaling": ll_temp,  "Isotonic Regression": ll_iso,
+                       "Beta Calibration": ll_beta,  "BBQ": ll_bbq}[best_method],
+        }
         
-        # 5. Generate Reliability Diagram
+        # 6. Generate Reliability Diagram (5 lines now)
         plt.figure(figsize=(10, 8))
-        
-        # Ideal line
         plt.plot([0, 1], [0, 1], "k:", label="Perfectly calibrated")
         
-        # Compute calibration curves
         n_bins = 5
-        
         cal_models = [
-            ("Uncalibrated", cv_prob_uncalib),
-            ("Temperature Scaling", cv_prob_temp),
-            ("Isotonic Regression", cv_prob_iso),
-            ("Beta Calibration", cv_prob_beta)
+            ("Uncalibrated",        cv_prob_uncalib, "steelblue"),
+            ("Temperature Scaling", cv_prob_temp,    "darkorange"),
+            ("Isotonic Regression", cv_prob_iso,     "green"),
+            ("Beta Calibration",    cv_prob_beta,    "red"),
+            ("BBQ",                 cv_prob_bbq,     "purple"),
         ]
         
-        for name, probs in cal_models:
+        for name, probs, color in cal_models:
             prob_true, prob_pred = calibration_curve(y, probs, n_bins=n_bins)
-            plt.plot(prob_pred, prob_true, "s-", label=f"{name}")
+            plt.plot(prob_pred, prob_true, "s-", label=name, color=color)
             
         plt.ylabel("Fraction of positives")
         plt.xlabel("Mean predicted value")
         plt.title(f"Reliability Diagram (5-Fold CV) - {model}")
-        
         plt.legend(loc="lower right")
         
         diagram_filename = f"reliability_diagram_{model.lower()}.png"
         plt.savefig(diagram_filename, dpi=300)
+        plt.close()
         print(f"Reliability diagram saved to {diagram_filename}\n")
+
+    # 7. Print Best Method Summary Table
+    print("\n" + "=" * 60)
+    print("          BEST METHOD SUMMARY (per LLM)")
+    print("=" * 60)
+    print(f"{'Model':<12} {'Best Method':<22} {'ECE':>7} {'Brier':>7} {'LogLoss':>9}")
+    print("-" * 60)
+    for model, info in best_methods_summary.items():
+        print(f"{model:<12} {info['method']:<22} {info['ECE']:>7.4f} {info['Brier']:>7.4f} {info['LogLoss']:>9.4f}")
+    print("=" * 60)
 
 if __name__ == "__main__":
     main()

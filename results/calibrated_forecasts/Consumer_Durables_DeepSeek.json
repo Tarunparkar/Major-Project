@@ -34,5 +34,6 @@
   "model": "deepseek/deepseek-v4-flash",
   "temperature": 0.2,
   "timestamp": "2026-08-05T13:19:07.961349Z",
-  "calibrated_probability": 87.77
+  "calibrated_probability": 75.63,
+  "calibration_method": "BBQ"
 }

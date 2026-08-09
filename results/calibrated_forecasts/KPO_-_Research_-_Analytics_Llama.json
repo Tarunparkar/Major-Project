@@ -31,5 +31,6 @@
   "model": "meta-llama/llama-3.3-70b-instruct",
   "temperature": 0.2,
   "timestamp": "2026-08-05T14:23:17.332764Z",
-  "calibrated_probability": 100.0
+  "calibrated_probability": 66.56,
+  "calibration_method": "BBQ"
 }

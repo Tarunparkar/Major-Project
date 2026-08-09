@@ -32,5 +32,6 @@
   "model": "google/gemma-4-26b-a4b-it:free",
   "temperature": 0.2,
   "timestamp": "2026-08-05T18:05:10.869713Z",
-  "calibrated_probability": 75.0
+  "calibrated_probability": 82.95,
+  "calibration_method": "Beta Calibration"
 }
