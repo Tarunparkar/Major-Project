@@ -1,0 +1,34 @@
+{
+  "industry": "BPO / ITES",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend of increasing employment in the BPO / ITES industry, with a growth rate of 20.3%, suggests a strong foundation for future growth.",
+    "The adoption of AI tools across BPO / ITES firms in India has increased by 43%, which could lead to the creation of new job roles that are augmented by AI.",
+    "The growth in demand for AI-augmented specialist roles by 39% indicates a shift towards more specialized and potentially higher-value jobs in the industry."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and technologies",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the industry, which could impact the stability of employment",
+    "Potential displacement of traditional manual roles due to AI adoption"
+  ],
+  "evidence_summary": "The BPO / ITES industry in India has shown increasing employment trends, with a significant adoption of AI tools and a growing demand for AI-augmented specialist roles. However, the industry also faces uncertainties such as high job volatility and potential job displacement.",
+  "sources": [
+    {
+      "document": "bpo___ites_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:06:40.522553Z",
+  "calibrated_probability": 79.17
+}

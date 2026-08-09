@@ -1,0 +1,36 @@
+{
+  "industry": "Food Processing",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption rose 38% indicating a strong shift toward automation and augmentation in the sector.",
+    "Demand for manual roles fell 19% while AI‑augmented specialist roles grew 10%, showing a net shift toward higher‑skill positions.",
+    "The industry’s historical growth rate of 21.9% and high job volatility suggest that overall employment is likely to expand as new roles emerge.",
+    "The increase in specialist demand offsets the decline in manual roles, supporting a net employment rise.",
+    "The continued growth trend from 2022 to 2026 reinforces the expectation of a positive trajectory by 2030."
+  ],
+  "key_drivers": [
+    "Positive: rising AI‑augmented specialist demand, sustained industry growth",
+    "Negative: displacement of traditional manual roles, potential skill gaps"
+  ],
+  "uncertainties": [
+    "High job volatility may lead to short‑term fluctuations",
+    "Uncertain pace of skill development could slow specialist hiring",
+    "External factors such as policy changes or supply chain disruptions are not accounted for"
+  ],
+  "evidence_summary": "AI adoption surged 38%, manual roles declined 19%, specialist roles grew 10%, and the industry has a 21.9% growth rate, indicating a net increase in employment demand for AI‑augmented professionals.",
+  "sources": [
+    {
+      "document": "food_processing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:48:53.441798Z"
+}

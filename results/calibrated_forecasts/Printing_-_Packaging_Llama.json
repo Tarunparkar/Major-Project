@@ -1,0 +1,33 @@
+{
+  "industry": "Printing / Packaging",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 60.0,
+  "reasoning": [
+    "The historical trend in the printing and packaging industry shows a decreasing employment rate, indicating a potential continuation of this trend.",
+    "The adoption of digital publishing and AI automated packaging layout software has increased, which may lead to further automation and job displacement.",
+    "The demand for manual print press operators and packaging sorting workers has dropped significantly, while the growth of AI automated workflow technician roles has been relatively slow."
+  ],
+  "key_drivers": [
+    "Negative: Increased automation through AI and digital publishing",
+    "Negative: Decreasing demand for manual labor in printing and packaging"
+  ],
+  "uncertainties": [
+    "The impact of AI on employment in the printing and packaging industry may vary depending on the pace of technological advancements and the ability of workers to adapt to new roles."
+  ],
+  "evidence_summary": "The printing and packaging industry has experienced a decline in employment, with increasing automation and decreasing demand for manual labor, suggesting a potential decrease in employment demand by 2030.",
+  "sources": [
+    {
+      "document": "printing___packaging_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:16:33.565403Z",
+  "calibrated_probability": 79.17
+}

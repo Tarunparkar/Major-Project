@@ -1,0 +1,37 @@
+{
+  "industry": "Recruitment",
+  "employment_direction": "Stable",
+  "probability": 65.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical employment trend in recruitment is stable with low volatility and a 1.1% growth rate, suggesting resilience to major net changes.",
+    "Evidence shows a 47% increase in AI tools adoption, indicating transformation rather than outright job elimination.",
+    "Demand for traditional manual roles dropped 19%, but demand for AI-augmented specialist roles grew 22%, implying a shift that could offset each other.",
+    "Without absolute base sizes, the net effect of the 19% decline and 22% growth is uncertain, but the overall stable trend supports a balanced outcome.",
+    "The observation period (2022-2026) shows a slight increase in latest jobs (2111 vs average 1993), aligning with a stable-to-slightly-positive trajectory."
+  ],
+  "key_drivers": [
+    "Growth in AI-augmented specialist roles (22% increase) drives demand for new skill sets.",
+    "Decline in traditional manual roles (19% drop) reduces demand for conventional recruitment positions."
+  ],
+  "uncertainties": [
+    "The relative proportions of traditional versus specialist roles in the total workforce are unknown, making net impact calculation imprecise.",
+    "The pace of AI adoption and its long-term effect on job creation versus displacement by 2030 is not fully captured in the short-term evidence.",
+    "Historical stability may persist, but rapid technological change could tip the balance toward either increase or decrease."
+  ],
+  "evidence_summary": "AI tool adoption in Indian recruitment firms increased by 47%, while demand shifted: traditional manual roles fell 19% and AI-augmented specialist roles rose 22%. The overall employment trend remains stable with low volatility and slight growth.",
+  "sources": [
+    {
+      "document": "recruitment_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:05:20.907287Z",
+  "calibrated_probability": 84.7
+}

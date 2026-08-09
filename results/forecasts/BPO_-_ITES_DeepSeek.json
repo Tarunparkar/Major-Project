@@ -1,0 +1,36 @@
+{
+  "industry": "BPO / ITES",
+  "employment_direction": "Decrease",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical employment trend shows a decreasing growth rate of -9% from Mar-2022 to Mar-2026.",
+    "Demand for traditional manual roles dropped by 23%, indicating significant job displacement.",
+    "Demand for AI-augmented specialist roles grew by 17%, but this is insufficient to offset the larger decline in traditional roles.",
+    "AI tools adoption increased by 16%, signaling further automation and potential reduction in overall headcount.",
+    "The net effect of declining traditional roles and growing specialist roles points toward continued overall employment decrease."
+  ],
+  "key_drivers": [
+    "Positive: Growing demand for AI-augmented specialist roles (17% increase) and increasing AI adoption (16% increase).",
+    "Negative: Sharp decline in traditional manual roles (23% drop) and automation-driven displacement of existing jobs."
+  ],
+  "uncertainties": [
+    "The pace at which displaced workers can reskill into AI-augmented roles is uncertain.",
+    "The provided data covers only up to 2026; extrapolation to 2030 introduces additional uncertainty about future adoption rates and role evolution.",
+    "Potential emergence of new job categories not captured in the evidence could alter the net impact."
+  ],
+  "evidence_summary": "The BPO/ITES industry in India is experiencing an overall employment decline (-9% growth rate), with a 23% drop in traditional manual roles and a 17% increase in AI-augmented specialist roles, alongside a 16% rise in AI tool adoption. The net effect is a continued decrease in employment demand.",
+  "sources": [
+    {
+      "document": "bpo___ites_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:32:15.243324Z"
+}

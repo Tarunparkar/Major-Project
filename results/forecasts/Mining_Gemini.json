@@ -1,0 +1,37 @@
+{
+  "industry": "Mining",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a significant increasing trajectory with a 23.6% growth rate.",
+    "There is a clear shift from manual roles to AI-augmented specialist roles, with specialists growing by 19%.",
+    "The adoption of AI tools within Indian mining firms is rising at a rate of 19%.",
+    "While manual labor demand is declining, the overall industry trend remains upward."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools across mining firms",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "negative_drivers": [
+    "Significant decline in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the sector",
+    "The speed at which manual role displacement is offset by specialist role creation"
+  ],
+  "evidence_summary": "The mining industry in India shows an increasing employment trend with high volatility. While AI adoption is rising and manual roles are decreasing, there is a corresponding growth in specialized AI-augmented roles, supporting an overall upward direction.",
+  "sources": [
+    {
+      "document": "mining_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:37:56.992794Z"
+}

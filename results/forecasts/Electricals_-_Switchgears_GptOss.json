@@ -1,0 +1,36 @@
+{
+  "industry": "Electricals / Switchgears",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical employment trend shows a 14.2% growth rate and high job creation between 2022 and 2026.",
+    "AI tools adoption in the sector rose 21%, indicating a shift toward automation and digital workflows.",
+    "Demand for manual roles fell 26% while AI‑augmented specialist roles grew 20%, suggesting a net shift rather than a net loss of jobs.",
+    "The overall industry growth trend and rising specialist demand point to a likely net increase in employment by 2030.",
+    "The volatility of job creation and the rapid change in skill requirements introduce uncertainty that tempers confidence."
+  ],
+  "key_drivers": [
+    "Positive: AI adoption, specialist role growth, continued industry expansion",
+    "Negative: Decline of manual roles, high job volatility, potential skill mismatch"
+  ],
+  "uncertainties": [
+    "Speed of AI integration and workforce reskilling",
+    "Economic fluctuations affecting capital investment in electrical infrastructure",
+    "Potential regulatory or policy changes impacting automation adoption"
+  ],
+  "evidence_summary": "AI adoption up 21%; manual role demand down 26%; AI‑augmented specialist demand up 20%.",
+  "sources": [
+    {
+      "document": "electricals___switchgears_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:47:03.977225Z"
+}

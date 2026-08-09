@@ -1,0 +1,34 @@
+{
+  "industry": "Banking / Financial Services / Broking",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend of increasing employment in the industry, with a growth rate of 14.3%, suggests a strong foundation for future growth.",
+    "The adoption of AI in risk assessment and fraud detection has increased, which could lead to the creation of new job roles in these areas, such as quantitative AI risk analysts.",
+    "While some manual roles like branch teller transactions have decreased, the surge in AI-related roles indicates a transformation towards more specialized and technology-driven jobs."
+  ],
+  "key_drivers": [
+    "Adoption of AI in risk assessment and fraud detection",
+    "Transformation of job roles towards more specialized and technology-driven positions"
+  ],
+  "uncertainties": [
+    "Potential job displacement in traditional roles due to automation",
+    "Uncertainty in the pace and extent of AI adoption across the industry"
+  ],
+  "evidence_summary": "The industry has seen an increase in AI adoption, leading to a transformation of job roles, with some traditional roles decreasing and new AI-related roles emerging.",
+  "sources": [
+    {
+      "document": "banking___financial_services___broking_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:07:11.759912Z",
+  "calibrated_probability": 79.17
+}

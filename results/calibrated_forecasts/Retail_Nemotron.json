@@ -1,0 +1,37 @@
+{
+  "industry": "Retail",
+  "employment_direction": "Stable",
+  "probability": 58.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "Historical employment in retail has been stable with low volatility and a modest 1.8% growth rate, indicating a baseline of steady demand.",
+    "AI tools adoption in Indian retail firms has risen by 33%, suggesting increased integration of technology that could reshape job roles.",
+    "Demand for traditional manual roles has fallen by 31% while demand for AI\u2011augmented specialist roles has risen by 24%, showing a shift away from low\u2011skill tasks toward higher\u2011skill, AI\u2011supported positions.",
+    "Because the decline in manual roles outweighs the growth in specialist roles in percentage terms, and without data on the relative size of each category, the net employment effect is uncertain.",
+    "The combination of a stable baseline trend and opposing AI\u2011driven forces makes a stable overall employment outlook the most plausible scenario by 2030."
+  ],
+  "key_drivers": [
+    "Growth in AI\u2011augmented specialist roles due to rising AI adoption",
+    "Decline in traditional manual roles as AI automates routine tasks"
+  ],
+  "uncertainties": [
+    "Unclear proportion of manual versus specialist roles in the retail workforce",
+    "Potential emergence of new job categories not reflected in the current data",
+    "Variability in the speed and depth of AI implementation across different retail firms"
+  ],
+  "evidence_summary": "AI adoption in Indian retail rose 33%; manual role demand fell 31% while AI\u2011augmented specialist role demand grew 24%, against a historically stable employment trend with low volatility.",
+  "sources": [
+    {
+      "document": "retail_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:37:34.651417Z",
+  "calibrated_probability": 79.26
+}

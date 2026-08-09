@@ -1,0 +1,34 @@
+{
+  "industry": "Defence / Government",
+  "employment_direction": "Increase",
+  "probability": 72.0,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows an increasing employment rate in the Defence / Government industry, with an 18.0% growth rate, indicating a strong foundation for future growth.",
+    "The adoption of AI tools has increased by 24% across Defence / Government firms in India, suggesting a transformation towards more technology-augmented roles.",
+    "Demand for AI-augmented specialist roles has grown by 31%, while traditional manual roles have decreased, indicating a shift towards more skilled and specialized jobs."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and technology",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the industry, which could impact employment stability",
+    "Potential displacement of traditional manual roles due to AI adoption"
+  ],
+  "evidence_summary": "The Defence / Government industry in India is experiencing growth, with increasing adoption of AI tools and a shift towards more specialized and skilled jobs.",
+  "sources": [
+    {
+      "document": "defence___government_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:15:00.117775Z",
+  "calibrated_probability": 100.0
+}

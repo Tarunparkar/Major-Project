@@ -1,0 +1,32 @@
+{
+  "industry": "Shipping / Marine",
+  "employment_direction": "Stable",
+  "probability": 60.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "AI tools adoption rose 46% indicating a strong shift toward automation and digitalization in the sector.",
+    "Demand for traditional manual roles fell 14% while AI\u2011augmented specialist roles grew 28%, showing a clear role transformation rather than outright job loss.",
+    "The overall employment trend remains stable historically, and the net effect of role substitution is likely to keep total headcount near current levels."
+  ],
+  "key_drivers": [
+    "Positive: Rapid AI adoption and growth of specialist roles; Negative: Decline in manual roles and potential displacement of low\u2011skill workers"
+  ],
+  "uncertainties": [
+    "Uncertain how quickly the workforce can upskill to meet new AI\u2011augmented roles; Economic or regulatory changes could alter the pace of AI integration."
+  ],
+  "evidence_summary": "AI adoption up 46%; manual roles down 14%; AI\u2011augmented specialist roles up 28%.",
+  "sources": [
+    {
+      "document": "shipping___marine_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:37:19.226936Z",
+  "calibrated_probability": 82.18
+}

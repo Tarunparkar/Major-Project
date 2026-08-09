@@ -1,0 +1,36 @@
+{
+  "industry": "Food Processing",
+  "employment_direction": "Increase",
+  "probability": 78.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical employment trend shows increasing demand with a 6.4% growth rate.",
+    "AI tools adoption rose 47%, indicating heightened investment likely to create new professional roles.",
+    "Demand for AI‑augmented specialist roles grew 28%, suggesting expansion of skilled positions.",
+    "Demand for traditional manual roles fell 23%, indicating displacement risk for low‑skill jobs.",
+    "Overall net effect on professional employment is likely positive given growth in specialist roles and industry expansion."
+  ],
+  "key_drivers": [
+    "Positive drivers: AI adoption, growth of AI‑augmented specialist roles, overall industry growth.",
+    "Negative drivers: Displacement of traditional manual roles."
+  ],
+  "uncertainties": [
+    "Uncertainty about how much AI adoption translates into net job creation versus job loss.",
+    "Potential lag in workforce reskilling affecting short‑term employment outcomes.",
+    "Economic or market fluctuations could dampen the projected growth."
+  ],
+  "evidence_summary": "AI adoption surged 47% in Indian food processing firms, with specialist role demand up 28% and manual role demand down 23%, against a backdrop of a 6.4% historical employment growth.",
+  "sources": [
+    {
+      "document": "food_processing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:59:30.630170Z"
+}

@@ -1,0 +1,33 @@
+{
+  "industry": "Security / Law Enforcement",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The adoption of AI computer vision surveillance and automated biometric access control has increased, potentially reducing the need for human security personnel.",
+    "On-site manual security guard shift demand has dropped, indicating a shift towards more automated or remote security solutions.",
+    "The growth of remote AI video monitoring specialist roles suggests a transformation in the type of jobs available in the security industry, but not necessarily an increase in overall employment."
+  ],
+  "key_drivers": [
+    "Adoption of AI-powered security technologies",
+    "Shift to remote monitoring and automated access control"
+  ],
+  "uncertainties": [
+    "The pace and extent of AI adoption in the security industry",
+    "Potential creation of new job roles that balance out displaced positions"
+  ],
+  "evidence_summary": "Evidence suggests a trend towards automation and remote monitoring in the security industry, which may lead to a decrease in traditional security employment.",
+  "sources": [
+    {
+      "document": "security___law_enforcement_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:20:40.560768Z"
+}

@@ -1,0 +1,37 @@
+{
+  "industry": "Recruitment",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a consistent increasing trajectory with a 5.0% growth rate.",
+    "There is a significant shift toward AI-augmented specialist roles, which have seen a 42% growth.",
+    "The rapid adoption of AI tools (44% increase) is driving a transformation in job requirements.",
+    "While manual roles are declining, the growth in specialized roles appears to offset the loss in volume."
+  ],
+  "key_drivers": [
+    "High adoption rate of AI tools within Indian recruitment firms",
+    "Rapidly growing demand for AI-augmented specialist roles"
+  ],
+  "negative_drivers": [
+    "Significant decline in demand for traditional manual recruitment roles"
+  ],
+  "uncertainties": [
+    "The net impact depends on whether the growth in specialist roles can fully compensate for the 32% drop in manual roles",
+    "Medium job volatility suggests potential fluctuations in the transition period"
+  ],
+  "evidence_summary": "The industry is undergoing a structural transformation where traditional manual roles are decreasing, but this is being countered by a surge in demand for AI-augmented specialists and a high rate of AI tool adoption.",
+  "sources": [
+    {
+      "document": "recruitment_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:59:09.194344Z"
+}

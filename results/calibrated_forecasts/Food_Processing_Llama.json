@@ -1,0 +1,34 @@
+{
+  "industry": "Food Processing",
+  "employment_direction": "Increase",
+  "probability": 72.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend of increasing employment in the Food Processing industry, with a growth rate of 7.6%, suggests a strong foundation for future growth.",
+    "The adoption of AI tools across Food Processing firms in India has increased by 34%, which could lead to the creation of new job roles and augmentation of existing ones.",
+    "The growth in demand for AI-augmented specialist roles by 18% indicates a shift towards more skilled and technology-oriented jobs in the industry."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and technology",
+    "Growing demand for skilled and AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "Potential job displacement due to automation in traditional manual roles, as indicated by an 8% drop in demand",
+    "Uncertainty in the pace and extent of AI adoption across the industry"
+  ],
+  "evidence_summary": "The Food Processing industry in India is experiencing growth, with increasing employment trends and a rising adoption of AI tools. While there is a risk of job displacement in traditional roles, the growth in AI-augmented specialist roles suggests a positive outlook for employment demand.",
+  "sources": [
+    {
+      "document": "food_processing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:22:32.319904Z",
+  "calibrated_probability": 100.0
+}

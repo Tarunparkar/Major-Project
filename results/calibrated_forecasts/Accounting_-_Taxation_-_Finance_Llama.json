@@ -1,0 +1,34 @@
+{
+  "industry": "Accounting / Taxation / Finance",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows an increasing growth rate of 21.3% in the industry, indicating a strong demand for professionals.",
+    "The adoption of AI tools has increased by 27%, which could lead to the creation of new job roles that require AI-augmented skills.",
+    "The demand for AI-augmented specialist roles has grown by 13%, suggesting a transformation in the industry towards more technology-driven positions."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and technology",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the industry, which could impact employment stability",
+    "Potential displacement of traditional manual roles due to AI adoption"
+  ],
+  "evidence_summary": "The industry is experiencing growth, with increasing adoption of AI tools and a shift towards AI-augmented specialist roles, but also faces uncertainties due to job volatility and potential displacement of traditional roles.",
+  "sources": [
+    {
+      "document": "accounting___taxation___finance_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:05:57.280029Z",
+  "calibrated_probability": 79.17
+}

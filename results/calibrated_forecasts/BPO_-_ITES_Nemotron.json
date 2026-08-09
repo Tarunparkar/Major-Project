@@ -1,0 +1,37 @@
+{
+  "industry": "BPO / ITES",
+  "employment_direction": "Increase",
+  "probability": 73.0,
+  "confidence": 66.0,
+  "reasoning": [
+    "Historical employment trend shows increasing demand with a 14.8% growth rate, indicating baseline expansion.",
+    "AI tools adoption rose 24%, enabling new service capabilities and likely creating demand for skilled roles.",
+    "Demand for AI-augmented specialist roles grew 34%, outpacing the 18% decline in traditional manual roles, suggesting net job creation.",
+    "High job volatility implies uncertainty in short-term fluctuations, but long-term trend supports growth.",
+    "The combination of industry growth and AI-driven role transformation points to an overall increase in employment demand by 2030."
+  ],
+  "key_drivers": [
+    "Positive: AI adoption, growth in AI-augmented specialist roles, overall industry growth.",
+    "Negative: Displacement of traditional manual roles, high job volatility."
+  ],
+  "uncertainties": [
+    "Pace of AI adoption beyond the observed period may accelerate or slow.",
+    "Effectiveness of workforce reskilling for AI-augmented roles is uncertain.",
+    "External economic or regulatory shocks could alter demand trajectories."
+  ],
+  "evidence_summary": "AI adoption increased 24%; traditional manual roles demand fell 18% while AI-augmented specialist roles demand rose 34%; industry historically growing at 14.8% with high volatility.",
+  "sources": [
+    {
+      "document": "bpo___ites_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:33:42.977772Z",
+  "calibrated_probability": 87.82
+}

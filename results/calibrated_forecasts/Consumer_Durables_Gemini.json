@@ -1,0 +1,36 @@
+{
+  "industry": "Consumer Durables",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a strong increasing trajectory with a 17% growth rate.",
+    "Rapid AI adoption (42%) is driving a shift toward specialized, AI-augmented roles.",
+    "While manual roles are declining, the growth in specialist roles offsets the loss in volume.",
+    "The high job volatility suggests a significant structural transformation in the workforce."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools across firms",
+    "Growing demand for AI-augmented specialist roles",
+    "Historical upward trend in industry employment"
+  ],
+  "uncertainties": [
+    "High job volatility may lead to unpredictable shifts in employment levels",
+    "The rate of manual role displacement versus specialist role creation"
+  ],
+  "evidence_summary": "The industry shows a strong historical growth trend and high AI adoption, leading to a shift from manual labor to AI-augmented specialist roles.",
+  "sources": [
+    {
+      "document": "consumer_durables_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:12:49.460801Z",
+  "calibrated_probability": 75.0
+}

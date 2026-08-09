@@ -1,0 +1,34 @@
+{
+  "industry": "Internet / Ecommerce",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The adoption of AI tools across Internet / Ecommerce firms in India has increased by 39%, indicating a growing need for professionals who can work with AI technologies.",
+    "The demand for AI-augmented specialist roles has grown by 22%, suggesting a shift towards more specialized and technology-augmented jobs in the industry.",
+    "Despite a historical trend of stable employment with a slight decline in growth rate, the increasing adoption of AI and growth in AI-augmented roles may drive future employment growth."
+  ],
+  "key_drivers": [
+    "Increasing adoption of AI tools",
+    "Growing demand for AI-augmented specialist roles",
+    "Decline in traditional manual roles"
+  ],
+  "uncertainties": [
+    "The impact of AI on employment can vary widely depending on how firms choose to implement and utilize AI technologies.",
+    "There is a risk that automation could displace certain jobs, but the evidence suggests a transformation towards more specialized roles rather than outright displacement."
+  ],
+  "evidence_summary": "The Internet / Ecommerce industry in India is experiencing an increase in AI adoption and a shift towards AI-augmented specialist roles, which may drive employment growth despite historical stability and slight decline.",
+  "sources": [
+    {
+      "document": "internet___ecommerce_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:22:57.789175Z"
+}

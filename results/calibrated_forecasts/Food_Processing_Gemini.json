@@ -1,0 +1,36 @@
+{
+  "industry": "Food Processing",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a consistent increasing trajectory in employment with a 15.1% growth rate.",
+    "There is a significant surge in demand for AI-augmented specialist roles, growing by 38%.",
+    "The rapid adoption of AI tools across firms (20% increase) is driving a shift toward high-skill employment.",
+    "While manual roles are declining, the growth in specialized roles appears to offset the reduction in traditional labor."
+  ],
+  "key_drivers": [
+    "High demand for AI-augmented specialist roles",
+    "Rapid adoption of AI tools within the industry",
+    "Historical upward trend in total employment"
+  ],
+  "uncertainties": [
+    "High job volatility observed in recent employment data",
+    "The rate at which manual role displacement might accelerate relative to specialist role creation"
+  ],
+  "evidence_summary": "The industry shows an increasing employment trend characterized by high volatility. While manual labor demand is decreasing, there is a substantial increase in demand for AI-specialized roles and a widespread adoption of AI technologies.",
+  "sources": [
+    {
+      "document": "food_processing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:36:25.116808Z",
+  "calibrated_probability": 75.0
+}

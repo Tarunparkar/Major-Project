@@ -1,0 +1,33 @@
+{
+  "industry": "Insurance",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "AI tools adoption rose 48% indicating a strong shift toward technology-enabled roles",
+    "Demand for manual insurance roles fell 18% while AI-augmented specialist roles grew 33%, showing a net creation of new positions",
+    "Historical employment growth of 9.2% over four years suggests a continuing upward trend",
+    "The growth of specialist roles likely offsets the decline in manual roles, leading to overall employment expansion"
+  ],
+  "key_drivers": [
+    "Positive: rapid AI adoption, expansion of AI-augmented specialist roles, sustained industry growth",
+    "Negative: decline in traditional manual roles, potential automation of routine tasks"
+  ],
+  "uncertainties": [
+    "Uncertainty about the pace of AI adoption beyond 2026, possible regulatory constraints, and skill gaps that could limit the creation of new specialist roles"
+  ],
+  "evidence_summary": "AI adoption is increasing, manual roles are declining, but AI-augmented specialist roles are growing, suggesting a net rise in employment demand for insurance professionals by 2030",
+  "sources": [
+    {
+      "document": "insurance_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:19:44.085413Z"
+}

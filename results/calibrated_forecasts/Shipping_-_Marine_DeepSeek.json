@@ -1,0 +1,38 @@
+{
+  "industry": "Shipping / Marine",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical employment trend shows a 9.4% growth rate and increasing direction from Mar-2022 to Mar-2026.",
+    "AI tools adoption increased by 39% across Shipping/Marine firms in India, indicating investment in technology that may create new specialist roles.",
+    "Demand for AI-augmented specialist roles grew by 24%, offsetting the 33% decline in traditional manual roles.",
+    "The net effect of a 24% increase in specialist roles versus a 33% decline in manual roles suggests a transformation rather than a pure reduction, but the overall job count may still rise due to growth in new roles.",
+    "The evidence shows conflicting signals (decline in manual roles vs. growth in specialist roles), but the historical trend and adoption rate support a net increase in employment demand by 2030."
+  ],
+  "key_drivers": [
+    "39% increase in AI tools adoption driving demand for AI-augmented specialist roles",
+    "24% growth in demand for AI-augmented specialist roles",
+    "Historical employment growth rate of 9.4%"
+  ],
+  "uncertainties": [
+    "The magnitude of the decline in manual roles (33%) may outweigh the growth in specialist roles if adoption accelerates further.",
+    "The evidence does not specify the baseline number of manual vs. specialist roles, making net impact calculation uncertain.",
+    "The observation period ends in Mar-2026, so trends beyond that date are extrapolated with limited data."
+  ],
+  "evidence_summary": "The Shipping/Marine industry in India shows a historical increasing employment trend with 9.4% growth. Recent evidence indicates a 39% rise in AI adoption, a 33% drop in traditional manual roles, and a 24% increase in AI-augmented specialist roles, suggesting a shift toward higher-skilled positions that may lead to net employment growth.",
+  "sources": [
+    {
+      "document": "shipping___marine_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:16:24.251664Z",
+  "calibrated_probability": 84.7
+}

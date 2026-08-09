@@ -1,0 +1,36 @@
+{
+  "industry": "Insurance",
+  "employment_direction": "Increase",
+  "probability": 71.0,
+  "confidence": 68.0,
+  "reasoning": [
+    "Historical employment trend in insurance shows increasing growth at 6.8% per year, indicating baseline demand rise.",
+    "AI tools adoption in Indian insurance firms rose by 12%, suggesting increased investment in technology that can create new roles.",
+    "Demand for AI-augmented specialist roles grew by 12%, indicating job creation in higher-skilled areas.",
+    "Demand for traditional manual roles declined by 6%, showing some displacement risk.",
+    "The growth in AI-augmented roles outweighs the decline in manual roles, supporting net employment increase."
+  ],
+  "key_drivers": [
+    "Rising AI adoption and growth in AI-augmented specialist roles.",
+    "Decline in demand for traditional manual roles due to automation."
+  ],
+  "uncertainties": [
+    "Unclear extent to which new AI-augmented roles will offset losses in manual positions across different segments.",
+    "Potential variability in AI implementation speed and firm-specific adoption rates.",
+    "Limited data on overall employment size to quantify net change."
+  ],
+  "evidence_summary": "Insurance employment in India has been rising (~6.8% growth), AI adoption increased 12%, AI-augmented specialist demand rose 12% while traditional manual demand fell 6%.",
+  "sources": [
+    {
+      "document": "insurance_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:35:57.288665Z"
+}

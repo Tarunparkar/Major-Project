@@ -1,0 +1,33 @@
+{
+  "industry": "Aviation / Aerospace Firms",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption rose 52%, indicating a strong shift toward AI-enabled operations.",
+    "Demand for manual roles fell 22% while AI-augmented specialist roles grew 26%, showing net creation of new positions.",
+    "Historical growth of 13.2% and high volatility suggest the sector is expanding but subject to rapid change."
+  ],
+  "key_drivers": [
+    "Positive: Growing demand for AI-augmented specialists; industry expansion",
+    "Negative: Displacement of manual roles; high job volatility"
+  ],
+  "uncertainties": [
+    "Extent to which new specialist roles will offset displaced manual roles; skill development pace; regulatory and safety constraints on AI use"
+  ],
+  "evidence_summary": "AI adoption is accelerating, manual roles are declining, but specialist roles are increasing, pointing to net employment growth in the sector.",
+  "sources": [
+    {
+      "document": "aviation___aerospace_firms_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:46:32.080466Z",
+  "calibrated_probability": 86.92
+}

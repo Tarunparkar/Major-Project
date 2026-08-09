@@ -1,0 +1,33 @@
+{
+  "industry": "NGO / Social Services",
+  "employment_direction": "Increase",
+  "probability": 72.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows an increasing employment rate in the NGO / Social Services industry, with a growth rate of 20.5%, indicating a strong foundation for future growth.",
+    "The adoption of AI tools in the industry has increased by 39%, which could lead to the creation of new job roles that are augmented by AI, such as AI specialist roles, which have seen a 21% growth in demand.",
+    "Despite the drop in demand for traditional manual roles by 9%, the overall growth in AI-augmented specialist roles suggests a transformation in the industry rather than a net loss of jobs."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and growth in AI-augmented specialist roles",
+    "Transformation of traditional manual roles into more specialized positions"
+  ],
+  "uncertainties": [
+    "High job volatility in the industry, which could impact the stability of employment trends",
+    "Potential for unforeseen consequences of AI adoption on employment demand"
+  ],
+  "evidence_summary": "The NGO / Social Services industry in India has seen an increase in employment, with a growth rate of 20.5%. The adoption of AI tools has increased, leading to a growth in demand for AI-augmented specialist roles, despite a drop in traditional manual roles.",
+  "sources": [
+    {
+      "document": "ngo___social_services_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:13:18.827390Z"
+}

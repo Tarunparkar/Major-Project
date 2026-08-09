@@ -1,0 +1,35 @@
+{
+  "industry": "Steel",
+  "employment_direction": "Stable",
+  "probability": 55.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical employment trend shows increasing jobs (14.7% growth) but with high volatility, indicating potential for fluctuation.",
+    "AI adoption increased by 52%, which could displace some traditional manual roles (down 18%) but also create new specialist roles (up 15%).",
+    "The net effect of a 18% decline in manual roles and a 15% increase in specialist roles suggests a near-zero net change in total employment, assuming similar base sizes.",
+    "High job volatility and the limited time frame (Mar 2022 to Mar 2026) introduce uncertainty about whether the trend will continue linearly to 2030."
+  ],
+  "key_drivers": [
+    "Growth in demand for AI-augmented specialist roles (15% increase) supports employment stability or slight growth.",
+    "Historical overall employment increase (14.7%) suggests underlying industry expansion that may offset some displacement."
+  ],
+  "uncertainties": [
+    "The relative sizes of the manual and specialist role segments are unknown, making net impact calculation imprecise.",
+    "High job volatility implies that short-term trends may not reliably predict long-term outcomes by 2030.",
+    "The observation period ends in 2026, leaving four years of unobserved developments that could alter the trajectory."
+  ],
+  "evidence_summary": "Employment in the steel industry has grown 14.7% from Mar 2022 to Mar 2026 but with high volatility. AI tool adoption surged 52%, leading to an 18% drop in traditional manual roles and a 15% rise in AI-augmented specialist roles.",
+  "sources": [
+    {
+      "document": "steel_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:29:06.509475Z"
+}

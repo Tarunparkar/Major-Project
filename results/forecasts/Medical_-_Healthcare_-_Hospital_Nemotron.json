@@ -1,0 +1,36 @@
+{
+  "industry": "Medical / Healthcare / Hospital",
+  "employment_direction": "Increase",
+  "probability": 72.0,
+  "confidence": 68.0,
+  "reasoning": [
+    "Historical employment trend shows increasing demand with a 22.4% growth rate.",
+    "Diagnostic AI adoption in hospitals rose by 31%, indicating expanding AI integration that may create new roles.",
+    "AI-assisted clinical pathology roles grew by 28%, suggesting job creation in AI‑augmented areas.",
+    "Manual radiology screening roles declined by 8%, showing some displacement but limited magnitude.",
+    "Overall job volatility is medium, implying moderate uncertainty about future changes."
+  ],
+  "key_drivers": [
+    "Growth of AI‑assisted clinical pathology and diagnostic AI adoption driving new job creation.",
+    "Decline in manual radiology screening roles representing AI‑related displacement risk."
+  ],
+  "uncertainties": [
+    "The net effect depends on the balance between AI‑created and AI‑displaced jobs, which is not fully quantified.",
+    "Observation period ends in Mar‑2026; trends beyond that to 2030 are uncertain.",
+    "Job volatility medium suggests potential fluctuations that could alter direction."
+  ],
+  "evidence_summary": "AI adoption in hospitals is rising (31% increase), AI‑assisted pathology jobs grew 28% while manual radiology screening fell 8%, against a backdrop of a 22.4% historical employment increase in the sector.",
+  "sources": [
+    {
+      "document": "medical___healthcare___hospital_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:34:46.706794Z"
+}

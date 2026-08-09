@@ -1,0 +1,35 @@
+{
+  "industry": "Chemicals / PetroChemical / Plastic / Rubber",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption rose 33% among firms, indicating a strong shift toward automation and digitalization.",
+    "Demand for AI\u2011augmented specialist roles grew 26%, suggesting new employment opportunities in high\u2011skill areas.",
+    "The historical trend shows a 12.6% growth rate and high job volatility, implying that the industry can absorb new roles while phasing out manual positions."
+  ],
+  "key_drivers": [
+    "Growth of AI\u2011augmented specialist roles and overall industry expansion",
+    "Decline in traditional manual roles and potential displacement of low\u2011skill jobs"
+  ],
+  "uncertainties": [
+    "Limited data on long\u2011term sustainability of AI roles",
+    "Potential regulatory or supply\u2011chain disruptions could alter hiring patterns",
+    "High job volatility may mask net employment changes"
+  ],
+  "evidence_summary": "AI adoption surged 33%, manual roles fell 30%, while AI\u2011augmented specialist roles grew 26%, pointing to a net shift toward higher\u2011skill employment in the sector.",
+  "sources": [
+    {
+      "document": "chemicals___petrochemical___plastic___rubber_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:39:36.074061Z",
+  "calibrated_probability": 86.92
+}

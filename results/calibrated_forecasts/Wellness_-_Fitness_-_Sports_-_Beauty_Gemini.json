@@ -1,0 +1,38 @@
+{
+  "industry": "Wellness / Fitness / Sports / Beauty",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a steady increasing trajectory with a 7.7% growth rate.",
+    "There is a significant shift toward AI-augmented specialist roles, which have seen a 19% growth.",
+    "High adoption rates of AI tools (42%) are driving a transformation in job functions rather than simple elimination.",
+    "The decline in manual roles is being offset by the growth in specialized, technology-integrated positions."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools across firms",
+    "High demand for AI-augmented specialist roles"
+  ],
+  "negative_drivers": [
+    "Decreasing demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The net impact depends on whether the growth in specialist roles can fully offset the 9% drop in manual roles",
+    "Medium job volatility suggests potential fluctuations in employment levels"
+  ],
+  "evidence_summary": "The industry is transitioning from manual labor to AI-augmented specialization, characterized by high AI tool adoption and a shift in demand from traditional roles to tech-integrated roles.",
+  "sources": [
+    {
+      "document": "wellness___fitness___sports___beauty_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:39:23.538506Z",
+  "calibrated_probability": 75.0
+}

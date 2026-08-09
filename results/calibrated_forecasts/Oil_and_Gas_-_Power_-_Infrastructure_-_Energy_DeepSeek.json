@@ -1,0 +1,37 @@
+{
+  "industry": "Oil and Gas / Power / Infrastructure / Energy",
+  "employment_direction": "Increase",
+  "probability": 60.0,
+  "confidence": 50.0,
+  "reasoning": [
+    "Historical employment trend shows an increasing trajectory with a 20.5% growth rate, indicating underlying demand expansion.",
+    "AI tools adoption rose 41% across firms, signaling significant transformation that may create new specialist roles.",
+    "Demand for AI-augmented specialist roles grew by 37%, directly adding to employment demand in the industry.",
+    "Traditional manual roles dropped by 14%, suggesting displacement, but the net impact on total employment is uncertain without absolute base sizes.",
+    "The conflicting signals of growth in specialist roles and decline in manual roles, combined with high job volatility, reduce certainty in the net direction."
+  ],
+  "key_drivers": [
+    "41% increase in AI tools adoption across firms, driving transformation and new job creation in AI-augmented roles.",
+    "37% growth in demand for AI-augmented specialist roles, directly boosting employment in advanced positions."
+  ],
+  "uncertainties": [
+    "Relative sizes of the declining manual workforce and expanding specialist workforce are unknown, making net impact ambiguous.",
+    "High job volatility (observed in the employment summary) suggests rapid shifts that could alter the direction before 2030.",
+    "The evidence covers only a short period and may not capture long-term equilibrium effects of AI adoption."
+  ],
+  "evidence_summary": "The employment data shows a historical increase (20.5% growth) with high volatility. Evidence points to a 41% rise in AI adoption, a 14% drop in traditional manual roles, and a 37% increase in AI-augmented specialist roles, indicating a transformation rather than a simple expansion or contraction.",
+  "sources": [
+    {
+      "document": "oil_and_gas___power___infrastructure___energy_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:10:34.207026Z",
+  "calibrated_probability": 81.88
+}

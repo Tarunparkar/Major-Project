@@ -1,0 +1,36 @@
+{
+  "industry": "Accounting / Taxation / Finance",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption increased 20% indicating growing integration in the industry.",
+    "Manual role demand fell 29% while AI-augmented specialist demand grew 32%, showing net creation of new roles.",
+    "Historical trend shows consistent 13.7% growth, suggesting resilience to automation.",
+    "High volatility indicates potential short-term fluctuations but overall upward trajectory."
+  ],
+  "key_drivers": [
+    "Positive: AI adoption, specialist role growth, industry growth rate",
+    "Negative: Manual role decline, displacement risk"
+  ],
+  "uncertainties": [
+    "Skill development lag may slow transition to AI-augmented roles",
+    "Regulatory constraints could limit AI deployment",
+    "Adoption uneven across firms may cause regional disparities"
+  ],
+  "evidence_summary": "AI adoption rising, manual roles shrinking, specialist roles expanding, overall growth trend",
+  "sources": [
+    {
+      "document": "accounting___taxation___finance_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:15:13.345679Z",
+  "calibrated_probability": 86.92
+}

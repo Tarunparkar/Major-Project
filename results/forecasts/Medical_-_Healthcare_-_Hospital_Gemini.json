@@ -1,0 +1,38 @@
+{
+  "industry": "Medical / Healthcare / Hospital",
+  "employment_direction": "Increase",
+  "probability": 78.5,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a strong upward trajectory with a 22.4% growth rate.",
+    "AI adoption in diagnostics is rapidly increasing, specifically by 31% in urban centers.",
+    "Job roles are shifting from manual screening to AI-assisted clinical pathology, which saw a 28% growth.",
+    "While some manual roles like radiology screening are declining, the overall industry trend remains positive."
+  ],
+  "key_drivers": [
+    "Rapid adoption of diagnostic AI in urban medical centers",
+    "Growth in AI-assisted clinical pathology roles",
+    "Strong historical employment growth rate of 22.4%"
+  ],
+  "negative_drivers": [
+    "Displacement of manual radiology screening roles"
+  ],
+  "uncertainties": [
+    "Medium job volatility may impact the stability of the growth trend",
+    "The rate of displacement in manual roles versus the rate of creation in new AI-assisted roles"
+  ],
+  "evidence_summary": "The industry shows a strong historical growth trend and significant AI integration, leading to a shift from manual roles to AI-assisted clinical roles.",
+  "sources": [
+    {
+      "document": "medical___healthcare___hospital_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:58:47.107981Z"
+}

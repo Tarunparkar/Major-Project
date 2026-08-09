@@ -1,0 +1,34 @@
+{
+  "industry": "Export / Import",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 60.0,
+  "reasoning": [
+    "The historical trend in the Export / Import industry shows a decreasing employment rate, indicating a potential ongoing decline.",
+    "The adoption of AI tools has increased by 38%, which may lead to automation of certain roles, potentially displacing traditional manual jobs.",
+    "The demand for traditional manual roles has dropped by 23%, while demand for AI-augmented specialist roles grew, suggesting a shift towards more specialized and potentially fewer jobs."
+  ],
+  "key_drivers": [
+    "Increased adoption of AI tools leading to automation",
+    "Shift towards AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "The impact of AI on job creation versus job displacement in the Export / Import industry is not fully understood and may vary depending on several factors.",
+    "The adaptability of the workforce to new technologies and roles is uncertain."
+  ],
+  "evidence_summary": "The evidence suggests a decline in traditional manual roles and an increase in AI-augmented specialist roles, indicating a potential decrease in overall employment demand.",
+  "sources": [
+    {
+      "document": "export___import_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:19:47.456986Z",
+  "calibrated_probability": 79.17
+}

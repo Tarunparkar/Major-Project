@@ -1,0 +1,16 @@
+{
+  ".json": "{\n  \"industry\": \"Semiconductors / Electronics\",\n  \"employment_direction\": \"Increase\",\n  \"probability\": 65.0,\n  \"confidence\": 60.0,\n  \"reasoning\": [\n    \"Historical employment trend is stable with low volatility, providing a baseline but not indicating decline.\",\n    \"AI tools adoption increased by 28% across firms, suggesting growing demand for AI-related roles.\",\n    \"Demand for AI-augmented specialist roles grew by 39%, directly offsetting the 18% drop in traditional manual roles.\",\n    \"The net shift from manual to specialist roles implies overall employment demand may increase as new roles are created.\",\n    \"Evidence shows a transformation rather than pure displacement, supporting a net positive direction.\"\n  ],\n  \"key_drivers\": [\n    \"28% increase in AI tools adoption driving demand for AI-augmented specialists.\",\n    \"39% growth in demand for AI-augmented specialist roles.\"\n  ],\n  \"negative_drivers\": [\n    \"18% decline in demand for traditional manual roles.\"\n  ],\n  \"uncertainties\": [\n    \"The magnitude of net job creation versus displacement is unclear from the evidence alone.\",\n    \"The time horizon to 2030 introduces potential for further automation or policy changes not captured.\",\n    \"The evidence does not specify whether the 39% growth in specialist roles fully compensates for the 18% decline in absolute numbers.\"\n  ],\n  \"evidence_summary\": \"Employment in Semiconductors/Electronics has been stable historically. Recent evidence shows a 28% increase in AI tools adoption, a 39% rise in demand for AI-augmented specialist roles, and an 18% drop in traditional manual roles, indicating a shift toward higher-skilled positions.\",\n  \"sources\": []\n}",
+  "sources": [
+    {
+      "document": "semiconductors___electronics_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:18:21.441326Z"
+}

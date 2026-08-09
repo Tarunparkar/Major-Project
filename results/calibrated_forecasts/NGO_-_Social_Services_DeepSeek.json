@@ -1,0 +1,37 @@
+{
+  "industry": "NGO / Social Services",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 58.0,
+  "reasoning": [
+    "Historical employment in NGO/Social Services increased by 12.6% and the latest job count is above the average, indicating a pre-existing upward trend.",
+    "AI tool adoption in the sector rose by 28%, suggesting expanding integration that likely drives demand for AI-augmented specialist roles.",
+    "Demand for AI-augmented specialist roles grew by 22%, while traditional manual roles fell by 6%, implying a shift toward higher-skill AI-related positions.",
+    "The net direction is likely an increase because growth in AI-augmented roles outweighs the decline in manual roles, though the actual net magnitude depends on relative job volumes."
+  ],
+  "key_drivers": [
+    "Positive: Rising AI adoption and strong growth in AI-augmented specialist roles contribute to higher employment demand.",
+    "Negative: Traditional manual roles are declining, and high job volatility poses a downside risk to net employment."
+  ],
+  "uncertainties": [
+    "The relative proportion of manual versus AI-augmented roles is unknown, making precise net effect uncertain.",
+    "The evidence covers a period ending in 2026, leaving uncertainty about trends extending to 2030.",
+    "Conflicting signals from rising AI adoption and declining manual roles require caution in forecasting.",
+    "High historical job volatility adds uncertainty to the long-term employment trajectory."
+  ],
+  "evidence_summary": "Employment in the sector has been historically increasing, while AI tools adoption is up 28%. Demand is shifting away from manual roles (-6%) toward AI-augmented specialists (+22%), suggesting a net positive but transformed employment outlook.",
+  "sources": [
+    {
+      "document": "ngo___social_services_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:13:01.393872Z",
+  "calibrated_probability": 84.7
+}

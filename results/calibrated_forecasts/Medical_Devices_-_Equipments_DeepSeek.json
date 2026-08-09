@@ -1,0 +1,37 @@
+{
+  "industry": "Medical Devices / Equipments",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical employment trend shows a 9.7% growth rate and increasing trajectory from March 2022 to March 2026, indicating underlying expansion.",
+    "AI tools adoption across firms increased by 14%, suggesting growing integration of AI that typically creates demand for new specialist roles.",
+    "Demand for AI-augmented specialist roles grew by 16%, directly contributing to employment growth in the transformed job categories.",
+    "Demand for traditional manual roles dropped by 29%, indicating significant displacement that could offset some gains.",
+    "The net effect is likely positive because the overall industry growth trend and the 16% specialist growth appear to outweigh the 29% manual decline, but the lack of absolute job counts introduces uncertainty."
+  ],
+  "key_drivers": [
+    "Positive: 14% increase in AI tools adoption and 16% growth in AI-augmented specialist roles drive new employment opportunities.",
+    "Negative: 29% decline in demand for traditional manual roles poses displacement risks."
+  ],
+  "uncertainties": [
+    "The relative sizes of the manual and specialist job categories are unknown, so the net employment change cannot be precisely calculated.",
+    "The historical growth rate (9.7%) may not fully capture the pace of AI-driven transformation or potential lag effects.",
+    "The observation period ends in 2026, leaving a gap to 2030 where further shifts in AI adoption and market conditions could alter the trajectory."
+  ],
+  "evidence_summary": "Employment in Medical Devices/Equipments has been increasing historically. AI adoption is rising (14% increase in tools), with a 16% growth in AI-augmented specialist roles but a 29% drop in traditional manual roles, indicating a transformation that likely results in net employment growth given the overall positive trend.",
+  "sources": [
+    {
+      "document": "medical_devices___equipments_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:26:40.569081Z",
+  "calibrated_probability": 86.98
+}

@@ -1,0 +1,38 @@
+{
+  "industry": "Textiles / Garments / Accessories",
+  "employment_direction": "Decrease",
+  "probability": 68.0,
+  "confidence": 68.0,
+  "reasoning": [
+    "Historical employment in textiles/garments/accessories has been decreasing at -5.3% over Mar 2022-Mar 2026.",
+    "AI tools adoption increased by 40% across firms, indicating growing integration of AI.",
+    "Demand for traditional manual roles fell by 17% while AI-augmented specialist roles rose by 36%.",
+    "The growth in specialist roles may offset some manual job losses, but without knowing relative base sizes, net effect remains uncertain.",
+    "Overall, the combination of a pre-existing declining trend and AI-driven displacement of manual work suggests a likely net decrease in employment demand by 2030."
+  ],
+  "key_drivers": [
+    "Positive: AI-augmented specialist role growth (+36%), AI tools adoption (+40%) enabling new skill demands.",
+    "Negative: decline in traditional manual roles (-17%), pre-existing decreasing employment trend (-5.3%)."
+  ],
+  "uncertainties": [
+    "Unknown proportion of manual vs specialist jobs in the workforce limits precise net impact estimation.",
+    "Future pace of AI adoption beyond the observed period could accelerate or mitigate job displacement.",
+    "Effectiveness of reskilling and upskilling programs for displaced workers is not documented.",
+    "Macroeconomic demand for textiles and apparel may influence employment independently of AI."
+  ],
+  "evidence_summary": "AI adoption rose 40%, manual roles declined 17%, AI-augmented specialist roles grew 36%, while overall employment trend shows a -5.3% decrease.",
+  "sources": [
+    {
+      "document": "textiles___garments___accessories_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:51:36.989559Z",
+  "calibrated_probability": 85.56
+}

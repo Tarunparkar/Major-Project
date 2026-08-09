@@ -1,0 +1,40 @@
+{
+  "industry": "Internet / Ecommerce",
+  "employment_direction": "Stable",
+  "probability": 60.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical trend shows increasing employment (8.9% growth rate), but adoption of AI tools (42% increase) signals transformation rather than straightforward growth.",
+    "Demand for traditional manual roles dropped 31%, while demand for AI-augmented specialist roles increased 13%, indicating a compositional shift rather than net job loss or gain.",
+    "The net effect of role losses and gains points toward overall employment numbers remaining similar, as losses in one category are offset by gains in another.",
+    "Job volatility is medium, and the observation period extends only to 2026, leaving uncertainty about long-term net changes by 2030.",
+    "Evidence shows opposing forces (declining manual roles vs. rising specialist roles) without clear net direction, supporting a stable aggregate forecast."
+  ],
+  "key_drivers": [
+    "Increased AI adoption (42% rise) drives demand for new specialist roles and skill transformation.",
+    "Growing Internet / Ecommerce sector (8.9% growth) provides baseline demand for employment."
+  ],
+  "negative_drivers": [
+    "Sharp decline (31%) in traditional manual roles due to automation and AI.",
+    "Transition creates temporary mismatches in skills and employment."
+  ],
+  "uncertainties": [
+    "The rate at which displaced manual workers can be reskilled into specialist roles is unknown.",
+    "Optimal period for evidence extends only to 2026, leaving seven years of uncertainty in AI adoption trajectory.",
+    "Net employment impact depends on whether AI-driven productivity reduces overall headcount or expands output and hiring."
+  ],
+  "evidence_summary": "AI adoption in Indian Internet/Ecommerce firms surged 42%, with manual role demand falling 31% and specialist AI-augmented role demand rising 13%. Historical employment grew 8.9% (Mar 2022–Mar 2026), but medium volatility suggests offsetting shifts.",
+  "sources": [
+    {
+      "document": "internet___ecommerce_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:25:57.004545Z"
+}

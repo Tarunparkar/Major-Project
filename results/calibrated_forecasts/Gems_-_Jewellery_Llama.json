@@ -1,0 +1,34 @@
+{
+  "industry": "Gems / Jewellery",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows an increasing employment rate in the Gems / Jewellery industry, with a growth rate of 24.9%, indicating a strong demand for professionals.",
+    "The adoption of AI tools in Gems / Jewellery firms has increased by 31%, which may lead to the creation of new job opportunities in AI-augmented specialist roles.",
+    "The demand for traditional manual roles has dropped by 10%, but the demand for AI-augmented specialist roles has grown by 21%, suggesting a transformation in the industry towards more skilled and technology-driven jobs."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and technology",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the industry, which may affect employment stability",
+    "Potential displacement of traditional manual roles due to automation"
+  ],
+  "evidence_summary": "The Gems / Jewellery industry in India has shown an increasing employment trend, with a growth rate of 24.9%. The adoption of AI tools and the growth of AI-augmented specialist roles are expected to drive employment growth, despite the potential displacement of traditional manual roles.",
+  "sources": [
+    {
+      "document": "gems___jewellery_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:13:52.256033Z",
+  "calibrated_probability": 79.17
+}

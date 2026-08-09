@@ -1,0 +1,36 @@
+{
+  "industry": "Defence / Government",
+  "employment_direction": "Increase",
+  "probability": 72.0,
+  "confidence": 68.0,
+  "reasoning": [
+    "Historical employment trend shows increasing demand with a 14.1% growth rate, indicating baseline growth.",
+    "AI tools adoption rose 15% across Defence/Government firms, suggesting increased integration of AI.",
+    "Demand for AI-augmented specialist roles grew 25% while traditional manual roles fell 11%, indicating a shift toward higher-skilled positions.",
+    "The growth in specialist roles outweighs the decline in manual roles, supporting net employment increase.",
+    "High job volatility observed in the sector introduces uncertainty about the stability of these trends."
+  ],
+  "key_drivers": [
+    "Rising AI adoption and growth in AI-augmented specialist roles",
+    "Decline in traditional manual roles and high job volatility"
+  ],
+  "uncertainties": [
+    "Unknown relative size of manual vs specialist roles limits precise net impact calculation",
+    "Potential constraints on AI adoption due to budget, security, or policy factors",
+    "Skill gaps and reskilling challenges may affect transition speed"
+  ],
+  "evidence_summary": "AI adoption increased 15% in Defence/Government firms, with specialist AI-augmented roles up 25% and manual roles down 11%, against a backdrop of historically increasing employment (14.1% growth) but high volatility.",
+  "sources": [
+    {
+      "document": "defence___government_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:49:21.821302Z"
+}

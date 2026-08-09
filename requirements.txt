@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+transformers
+torch
+pypdf
+pandas
+numpy
+tqdm
+python-dotenv

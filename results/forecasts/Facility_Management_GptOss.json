@@ -1,0 +1,35 @@
+{
+  "industry": "Facility Management",
+  "employment_direction": "Stable",
+  "probability": 55.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "AI tools adoption increased 29% indicating a significant shift toward automation.",
+    "Demand for manual roles fell 31% while AI‑augmented specialist roles grew 22%, showing a transformation rather than a simple decline.",
+    "Historical employment trend has been decreasing, but the rise in specialist roles may offset some losses.",
+    "The net effect is likely neutral, balancing out the decline in traditional roles with new AI‑driven positions."
+  ],
+  "key_drivers": [
+    "Positive: growth of AI‑augmented specialist roles, increased operational efficiency, new service offerings.",
+    "Negative: displacement of manual roles, potential skill mismatch, reduced need for routine labor."
+  ],
+  "uncertainties": [
+    "Exact proportion of new AI roles relative to lost manual roles is unknown.",
+    "Speed and extent of AI adoption across firms may vary.",
+    "Training and upskilling capacity could limit the creation of new specialist positions."
+  ],
+  "evidence_summary": "AI tools adoption rose 29%, manual roles fell 31%, AI‑augmented specialist roles grew 22%.",
+  "sources": [
+    {
+      "document": "facility_management_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:47:56.453439Z"
+}

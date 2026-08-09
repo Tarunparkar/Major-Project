@@ -1,0 +1,35 @@
+{
+  "industry": "Construction / Engineering / Cement / Metals",
+  "employment_direction": "Increase",
+  "probability": 78.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "AI tools adoption increased by 29% across firms, indicating growing integration of AI technologies.",
+    "Demand for AI-augmented specialist roles grew by 40% while traditional manual roles declined by 6%, showing a shift toward higher‑skill positions.",
+    "Historical employment trend for the sector has been increasing at a 23.7% growth rate over the observation period.",
+    "High job volatility suggests that while the overall direction is positive, short‑term fluctuations could affect the magnitude of change."
+  ],
+  "key_drivers": [
+    "Positive: rising AI adoption, growth in AI‑augmented specialist roles, historical increasing employment trend.",
+    "Negative: decline in demand for traditional manual roles, high job volatility."
+  ],
+  "uncertainties": [
+    "Continued pace of AI adoption beyond the observed 29% increase is uncertain.",
+    "Potential skill mismatches could limit the uptake of new specialist roles.",
+    "High job volatility introduces uncertainty in short‑term employment fluctuations."
+  ],
+  "evidence_summary": "AI adoption rose 29%, manual roles fell 6% while specialist roles rose 40%, and the sector’s employment has been increasing at 23.7% historically.",
+  "sources": [
+    {
+      "document": "construction___engineering___cement___metals_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:42:13.390206Z"
+}

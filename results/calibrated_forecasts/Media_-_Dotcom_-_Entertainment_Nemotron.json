@@ -1,0 +1,38 @@
+{
+  "industry": "Media / Dotcom / Entertainment",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical employment trend shows a 24.1% growth rate, indicating an increasing baseline demand for professionals in the industry.",
+    "AI tools adoption rose by 51% across firms, suggesting heightened integration of AI technologies.",
+    "Demand for traditional manual roles fell by 26% while demand for AI\u2011augmented specialist roles rose by 29%, showing a shift toward AI\u2011enhanced positions.",
+    "High job volatility observed in the data introduces uncertainty about the stability of employment changes.",
+    "The combined growth in AI\u2011augmented roles and overall industry increase points to a net rise in employment demand by 2030."
+  ],
+  "key_drivers": [
+    "AI tools adoption increase (+51%)",
+    "Growth in AI\u2011augmented specialist roles (+29%)",
+    "Historical increasing employment trend (+24.1%)"
+  ],
+  "uncertainties": [
+    "High job volatility may cause fluctuations that offset net gains.",
+    "Limited observation period (Mar\u20112022 to Mar\u20112026) may not capture long\u2011term effects.",
+    "Potential plateauing of AI adoption could reduce future role creation."
+  ],
+  "evidence_summary": "AI adoption surged 51%, manual role demand dropped 26% while AI\u2011augmented specialist demand grew 29%, set against a 24.1% historical employment increase and high volatility.",
+  "sources": [
+    {
+      "document": "media___dotcom___entertainment_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:36:52.579314Z",
+  "calibrated_probability": 85.56
+}

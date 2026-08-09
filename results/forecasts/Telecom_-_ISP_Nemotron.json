@@ -1,0 +1,36 @@
+{
+  "industry": "Telecom / ISP",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical employment trend shows increasing demand with a 19.9% growth rate.",
+    "AI tools adoption rose 19% across Telecom/ISP firms, indicating greater AI integration.",
+    "Demand for AI-augmented specialist roles grew 28%, reflecting new job creation.",
+    "Demand for traditional manual roles fell 12%, showing displacement of routine jobs.",
+    "High job volatility introduces uncertainty about the net outcome despite positive signals."
+  ],
+  "key_drivers": [
+    "Positive: AI tools adoption and growth in AI-augmented specialist roles.",
+    "Negative: Decline in traditional manual roles due to automation."
+  ],
+  "uncertainties": [
+    "High job volatility in the sector.",
+    "Limited evidence timeframe and potential skill mismatches.",
+    "Pace of AI adoption versus workforce reskilling capabilities."
+  ],
+  "evidence_summary": "AI adoption increased 19% in Telecom/ISP, driving a 28% rise in demand for AI-augmented specialist roles while traditional manual roles fell 12%, set against a historically increasing employment trend with high volatility.",
+  "sources": [
+    {
+      "document": "telecom___isp_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:38:29.008175Z"
+}

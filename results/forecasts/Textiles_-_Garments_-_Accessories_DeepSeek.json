@@ -1,0 +1,35 @@
+{
+  "industry": "Textiles / Garments / Accessories",
+  "employment_direction": "Decrease",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical employment trend shows a decreasing pattern with a -7.3% growth rate over the observation period.",
+    "Demand for traditional manual roles dropped by 24%, while AI-augmented specialist roles grew by only 16%, indicating a net negative shift.",
+    "AI tools adoption increased by 28%, but the evidence suggests this transformation is reducing overall employment rather than creating enough new roles to offset losses.",
+    "The net impact by 2030 is likely to continue the declining trajectory given the larger magnitude of manual role reduction compared to specialist role growth."
+  ],
+  "key_drivers": [
+    "Growth in demand for AI-augmented specialist roles (16% increase) as firms adopt AI tools.",
+    "Decline in traditional manual roles (24% drop) driven by automation and AI adoption."
+  ],
+  "uncertainties": [
+    "The relative size of manual versus specialist role segments is unknown, which affects the net employment change calculation.",
+    "The pace of AI adoption and potential emergence of entirely new job categories not captured in the evidence.",
+    "The observation period ends in 2026, and extrapolation to 2030 introduces additional uncertainty about trend continuity."
+  ],
+  "evidence_summary": "Historical data shows decreasing employment in textiles/garments/accessories. Recent evidence indicates a 28% rise in AI tool adoption, with a 24% drop in manual roles and a 16% rise in AI-augmented specialist roles, suggesting a net negative employment impact.",
+  "sources": [
+    {
+      "document": "textiles___garments___accessories_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:17:29.611622Z"
+}

@@ -1,0 +1,34 @@
+{
+  "industry": "Internet / Ecommerce",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption rose 34%, indicating new opportunities for AI\u2011augmented roles",
+    "Demand for manual roles fell 31% while specialist roles grew 29%, showing a shift rather than a total loss",
+    "The industry\u2019s 22.9% growth rate and high job volatility suggest overall expansion with transformation"
+  ],
+  "key_drivers": [
+    "Positive: rapid AI adoption, rising specialist demand, strong industry growth",
+    "Negative: displacement of manual roles, high volatility indicating potential short\u2011term job losses"
+  ],
+  "uncertainties": [
+    "Skill mismatch may slow specialist hiring",
+    "Economic or regulatory changes could affect e\u2011commerce growth"
+  ],
+  "evidence_summary": "AI adoption up 34%; manual roles down 31%; specialist roles up 29%",
+  "sources": [
+    {
+      "document": "internet___ecommerce_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:49:23.536759Z",
+  "calibrated_probability": 86.92
+}

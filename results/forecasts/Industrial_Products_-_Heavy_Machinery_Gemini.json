@@ -1,0 +1,35 @@
+{
+  "industry": "Industrial Products / Heavy Machinery",
+  "employment_direction": "Increase",
+  "probability": 78.5,
+  "confidence": 72.0,
+  "reasoning": [
+    "Historical data shows a strong upward trend with a 22.8% growth rate.",
+    "Rapid adoption of AI tools (38% increase) is driving a shift toward high-value roles.",
+    "Demand for AI-augmented specialist roles is growing significantly at 43%.",
+    "The decline in manual roles is being offset by the surge in specialized technical demand."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools across firms",
+    "High demand for AI-augmented specialist roles",
+    "Reduction in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "High job volatility observed in recent employment trends",
+    "Potential mismatch between declining manual roles and rising specialist roles"
+  ],
+  "evidence_summary": "The industry is experiencing a transition from manual labor to AI-augmented specialized roles, characterized by high historical growth and increasing AI tool adoption.",
+  "sources": [
+    {
+      "document": "industrial_products___heavy_machinery_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:05:31.481825Z"
+}

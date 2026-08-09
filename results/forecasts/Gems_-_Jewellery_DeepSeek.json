@@ -1,0 +1,36 @@
+{
+  "industry": "Gems / Jewellery",
+  "employment_direction": "Stable",
+  "probability": 55.0,
+  "confidence": 50.0,
+  "reasoning": [
+    "Historical employment trend shows increasing growth of 15.5%, but high volatility indicates instability.",
+    "AI tools adoption increased by 43%, suggesting automation that could displace manual roles.",
+    "Demand for traditional manual roles dropped 25%, while AI-augmented specialist roles grew 28%, indicating a shift but net effect unclear.",
+    "The conflicting signals from declining manual roles and growing specialist roles create uncertainty about net employment direction.",
+    "Without data on absolute numbers, the net impact cannot be precisely determined, leading to a moderate probability of stability."
+  ],
+  "key_drivers": [
+    "Growth in AI-augmented specialist roles (28% increase) and historical increasing trend.",
+    "Decline in traditional manual roles (25% drop) and increased AI tools adoption automating tasks."
+  ],
+  "uncertainties": [
+    "Relative proportion of manual versus specialist roles in total employment is unknown.",
+    "Future pace of AI adoption and its impact on job creation versus displacement beyond 2026.",
+    "High job volatility in the industry makes long-term prediction uncertain."
+  ],
+  "evidence_summary": "AI tools adoption in Gems/Jewellery firms increased by 43%; demand for traditional manual roles fell 25% while AI-augmented specialist roles rose 28%; historical employment trend is increasing but volatile.",
+  "sources": [
+    {
+      "document": "gems___jewellery_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:34:11.901820Z"
+}

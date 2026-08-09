@@ -1,0 +1,36 @@
+{
+  "industry": "NGO / Social Services",
+  "employment_direction": "Decrease",
+  "probability": 58.0,
+  "confidence": 52.0,
+  "reasoning": [
+    "AI tool adoption has increased by 37% across NGOs in India, showing strong technological penetration.",
+    "Demand for traditional manual roles has fallen by 26% while AI‑augmented specialist roles have risen by 15%.",
+    "The decline in manual roles outweighs the growth in specialist roles, suggesting a net reduction in overall employment demand driven by AI.",
+    "Historical employment in the sector has been increasing at 11.4% annually, which could partially offset AI‑related losses.",
+    "Medium job volatility and limited data on the baseline mix of roles introduce uncertainty about the exact magnitude of AI’s net effect."
+  ],
+  "key_drivers": [
+    "Growth in AI‑augmented specialist roles (+15%) driven by rising AI adoption.",
+    "Decline in traditional manual roles (‑26%) as AI automates routine tasks."
+  ],
+  "uncertainties": [
+    "Unknown baseline share of manual versus specialist roles makes it hard to quantify net job change.",
+    "Sector‑wide growth (11.4% historical increase) may counteract AI‑induced job losses.",
+    "Evidence covers only a short observation period and may not capture long‑term equilibrium effects."
+  ],
+  "evidence_summary": "AI adoption is rising sharply in Indian NGOs, leading to a notable shift from manual roles to AI‑augmented specialist positions, with losses in manual work outpacing gains in specialist work.",
+  "sources": [
+    {
+      "document": "ngo___social_services_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:22:42.067301Z"
+}

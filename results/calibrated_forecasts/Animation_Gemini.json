@@ -1,0 +1,39 @@
+{
+  "industry": "Animation",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a strong upward trajectory with a 16.8% growth rate.",
+    "The shift from manual roles to AI-augmented specialist roles is driving new demand.",
+    "Rapid adoption of AI tools (48%) is transforming the industry structure rather than shrinking it.",
+    "The growth in specialist roles (32%) outweighs the decline in traditional manual roles (30%)."
+  ],
+  "key_drivers": [
+    "High demand for AI-augmented specialist roles",
+    "Rapid adoption of AI tools across animation firms",
+    "Strong historical growth rate in employment"
+  ],
+  "negative_drivers": [
+    "Significant decline in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the sector",
+    "The speed at which manual roles are displaced versus the rate of specialist role creation"
+  ],
+  "evidence_summary": "The industry is experiencing a structural shift where traditional manual roles are declining, but this is being offset by a significant rise in demand for AI-augmented specialists and a strong historical growth trend.",
+  "sources": [
+    {
+      "document": "animation_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:14:16.721004Z",
+  "calibrated_probability": 75.0
+}

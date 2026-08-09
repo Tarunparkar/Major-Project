@@ -1,0 +1,34 @@
+{
+  "industry": "Telecom / ISP",
+  "employment_direction": "Increase",
+  "probability": 60.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "AI tools adoption rose 24%, indicating a shift toward automation and new roles.",
+    "Manual role demand fell 15% while AI-augmented specialist demand grew 30%, suggesting net creation of new positions.",
+    "Historical trend shows modest 2.6% growth, supporting a slight increase in overall employment."
+  ],
+  "key_drivers": [
+    "AI-driven specialist roles expansion",
+    "Automation of manual tasks leading to job displacement"
+  ],
+  "uncertainties": [
+    "Limited data on long-term skill development and adoption rates",
+    "Potential regulatory or market disruptions"
+  ],
+  "evidence_summary": "AI adoption up 24%; manual roles down 15%; specialist roles up 30%",
+  "sources": [
+    {
+      "document": "telecom___isp_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:28:07.810167Z",
+  "calibrated_probability": 82.18
+}

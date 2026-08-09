@@ -1,0 +1,37 @@
+{
+  "industry": "Real Estate / Property",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical employment trend shows increasing growth at 13.8% over the observed period, indicating baseline upward momentum.",
+    "AI tools adoption rose by 17% across firms, signaling growing integration of technology that can create new skill demands.",
+    "Demand for AI-augmented specialist roles increased by 20%, suggesting job creation in higher\u2011value positions.",
+    "Demand for traditional manual roles fell by 29%, highlighting displacement risk for lower\u2011skill jobs.",
+    "High job volatility in the sector adds uncertainty to the net outcome of these opposing forces."
+  ],
+  "key_drivers": [
+    "AI adoption driving demand for AI\u2011augmented specialist roles and overall sector growth",
+    "Decline in traditional manual roles due to automation"
+  ],
+  "uncertainties": [
+    "Relative size of manual versus specialist roles is unknown, affecting net job impact",
+    "Future pace of AI adoption beyond the current 17% increase is uncertain",
+    "Economic fluctuations in real estate could alter employment trends independent of AI"
+  ],
+  "evidence_summary": "AI adoption is rising in Indian real estate firms, boosting demand for AI\u2011augmented specialist roles while reducing demand for traditional manual roles, against a backdrop of historically increasing employment but high volatility.",
+  "sources": [
+    {
+      "document": "real_estate___property_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:37:10.438940Z",
+  "calibrated_probability": 85.56
+}

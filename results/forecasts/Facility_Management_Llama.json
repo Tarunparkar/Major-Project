@@ -1,0 +1,34 @@
+{
+  "industry": "Facility Management",
+  "employment_direction": "Increase",
+  "probability": 72.0,
+  "confidence": 80.0,
+  "reasoning": [
+    "The adoption of AI tools in Facility Management firms in India has increased by 46%, indicating a growing need for professionals who can work with these technologies.",
+    "The demand for AI-augmented specialist roles has grown by 18%, suggesting a shift towards more technology-intensive jobs in the industry.",
+    "The historical trend of stable employment with a growth rate of 3.3% provides a foundation for potential increase in employment demand as the industry adapts to technological changes."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools",
+    "Growing demand for AI-augmented specialist roles",
+    "Drop in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The impact of AI on job displacement in traditional manual roles may affect the overall employment growth.",
+    "The rate at which Facility Management firms adopt and integrate AI technologies could influence employment demand."
+  ],
+  "evidence_summary": "The evidence suggests a positive trend towards increased adoption of AI and a shift in job demand towards more specialized, technology-augmented roles, which could lead to an increase in employment demand in the Facility Management industry.",
+  "sources": [
+    {
+      "document": "facility_management_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:21:51.507844Z"
+}

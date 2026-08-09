@@ -1,0 +1,33 @@
+{
+  "industry": "Shipping / Marine",
+  "employment_direction": "Increase",
+  "probability": 72.0,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows an increasing employment rate in the Shipping / Marine industry, indicating a strong foundation for growth.",
+    "The adoption of AI tools has increased by 28%, which could lead to the creation of new job roles that are augmented by AI, as seen in the 42% growth of demand for AI-augmented specialist roles.",
+    "Despite the drop in demand for traditional manual roles, the overall growth in AI-augmented roles suggests a transformation rather than a net loss in employment opportunities."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and technologies",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the industry, which could impact the stability of employment growth",
+    "Potential for AI to displace certain traditional roles, as indicated by the 22% drop in demand for manual roles"
+  ],
+  "evidence_summary": "The Shipping / Marine industry in India is experiencing growth, with increasing adoption of AI tools and a shift towards AI-augmented specialist roles, suggesting a positive outlook for employment despite some uncertainties.",
+  "sources": [
+    {
+      "document": "shipping___marine_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:17:06.301083Z"
+}

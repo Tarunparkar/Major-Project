@@ -1,0 +1,34 @@
+{
+  "industry": "Security / Law Enforcement",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Manual security guard demand fell 22% while AI video monitoring specialist roles grew 11%",
+    "Adoption of AI computer vision and biometric access control rose 36% in commercial facilities",
+    "Historical growth rate of 1.5% indicates a modest upward trend in overall employment"
+  ],
+  "key_drivers": [
+    "Positive: rising AI surveillance adoption and remote monitoring specialist demand",
+    "Negative: declining manual guard demand and potential task automation"
+  ],
+  "uncertainties": [
+    "Extent of AI penetration across all sectors of security",
+    "Availability of training to shift workforce to AI roles",
+    "Regulatory and policy changes affecting security staffing"
+  ],
+  "evidence_summary": "AI-driven surveillance adoption is increasing, leading to a shift from manual guard roles to AI specialist positions, with overall employment showing a slight upward trend.",
+  "sources": [
+    {
+      "document": "security___law_enforcement_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:44:45.390900Z"
+}

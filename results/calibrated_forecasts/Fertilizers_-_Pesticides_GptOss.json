@@ -1,0 +1,37 @@
+{
+  "industry": "Fertilizers / Pesticides",
+  "employment_direction": "Increase",
+  "probability": 60.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "Historical trend shows 5.6% growth and increasing jobs, indicating a positive baseline.",
+    "21% AI adoption suggests firms are integrating AI, likely creating new AI\u2011augmented specialist roles.",
+    "Manual roles dropped 30% while AI specialist roles grew 33%, indicating a shift rather than a net loss.",
+    "The net effect of AI adoption appears to replace some manual jobs but also generate new specialized positions, leading to overall stable or modest increase.",
+    "However, the magnitude of new AI specialist jobs relative to displaced manual roles is uncertain, so the net impact may be neutral."
+  ],
+  "key_drivers": [
+    "Positive: AI adoption creating specialist roles, improving efficiency, potential market expansion.",
+    "Negative: Displacement of manual roles, skill mismatch, possible short\u2011term job losses."
+  ],
+  "uncertainties": [
+    "Actual number of new AI specialist jobs relative to displaced manual roles.",
+    "Training capacity to upskill existing workforce.",
+    "Regulatory and market demand for AI\u2011driven fertilizer solutions."
+  ],
+  "evidence_summary": "AI adoption rising, manual roles declining, AI specialist roles growing, indicating a shift in employment composition.",
+  "sources": [
+    {
+      "document": "fertilizers___pesticides_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:34:19.276230Z",
+  "calibrated_probability": 82.18
+}

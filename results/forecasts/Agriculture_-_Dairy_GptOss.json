@@ -1,0 +1,33 @@
+{
+  "industry": "Agriculture / Dairy",
+  "employment_direction": "Stable",
+  "probability": 55.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Precision agriculture and IoT AI adoption rose 12% in rural dairy and farming cooperatives, indicating a shift toward technology-enabled roles.",
+    "Manual harvesting labor demand fell 4% while agricultural AI data analyst roles grew 15%, suggesting displacement of some jobs but creation of new ones.",
+    "Historical employment data shows a stable trend with a 6.2% growth rate, supporting a balanced net effect."
+  ],
+  "key_drivers": [
+    "Positive: Increased AI adoption and new analyst positions",
+    "Negative: Decline in manual harvesting labor"
+  ],
+  "uncertainties": [
+    "Uncertain how quickly rural infrastructure will support sustained AI adoption",
+    "Policy and subsidy changes could accelerate or slow the transition"
+  ],
+  "evidence_summary": "Precision agriculture adoption up 12%; manual labor down 4%; AI analyst roles up 15%.",
+  "sources": [
+    {
+      "document": "agriculture___dairy_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:44:05.435624Z"
+}

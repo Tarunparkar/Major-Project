@@ -1,0 +1,36 @@
+{
+  "industry": "Courier / Transportation / Freight",
+  "employment_direction": "Decrease",
+  "probability": 65.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical trend shows a slight decline with a negative growth rate of -3.5% over the observation period.",
+    "Adoption of AI autonomous route optimization and robotic warehouse sorting grew by 40%, indicating strong automation replacing manual roles.",
+    "Manual parcel sorting and traditional dispatch coordinator roles declined by 28%, directly reducing demand for those job categories.",
+    "Automated fleet tracking roles increased by 9%, but this growth is insufficient to offset the larger decline in manual roles.",
+    "The conflicting signals (decline in manual roles vs. increase in automated roles) introduce uncertainty, but the net effect leans toward overall employment decrease."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI and robotics for route optimization and warehouse sorting (40% growth).",
+    "Significant decline in manual parcel sorting and dispatch coordinator roles (-28%)."
+  ],
+  "uncertainties": [
+    "The increase in automated fleet tracking roles (9%) may partially offset job losses, but the magnitude is unclear.",
+    "The historical trend is based on a limited observation period (Mar-2022 to Mar-2026) and may not fully capture long-term dynamics.",
+    "The evidence does not specify whether new job creation in other areas (e.g., AI system maintenance) will emerge to counterbalance declines."
+  ],
+  "evidence_summary": "The courier/transportation/freight industry shows a historical slight decline (-3.5% growth rate) with medium volatility. AI and robotics adoption is surging (40% growth), leading to a 28% drop in manual sorting and dispatch roles, while automated fleet tracking roles grow modestly (9%). The net effect points to a decrease in overall employment demand.",
+  "sources": [
+    {
+      "document": "courier___transportation___freight_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:15:53.642203Z"
+}

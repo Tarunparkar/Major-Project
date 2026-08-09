@@ -1,0 +1,39 @@
+{
+  "industry": "Industrial Products / Heavy Machinery",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical employment trend shows a 10.6% growth rate and increasing direction from Mar-2022 to Mar-2026, indicating a strong pre-existing upward trajectory.",
+    "AI tools adoption increased by 42% across firms, suggesting significant investment and integration that typically drives demand for new specialist roles.",
+    "Demand for AI-augmented specialist roles grew by 34%, directly counterbalancing the 14% drop in traditional manual roles and indicating net positive transformation.",
+    "The net effect of a 34% increase in specialist roles versus a 14% decline in manual roles implies overall employment demand is shifting upward, not downward.",
+    "Medium job volatility and the observation period ending in 2026 limit certainty about long-term trends to 2030, reducing confidence."
+  ],
+  "key_drivers": [
+    "34% growth in demand for AI-augmented specialist roles",
+    "42% increase in AI tools adoption driving new job creation"
+  ],
+  "negative_drivers": [
+    "14% drop in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The evidence does not specify whether the 34% growth in specialist roles fully offsets the 14% decline in absolute job numbers.",
+    "Medium job volatility and a short observation period (2022-2026) make extrapolation to 2030 uncertain.",
+    "The balance between automation-driven displacement and new role creation may shift unpredictably over time."
+  ],
+  "evidence_summary": "Historical data shows increasing employment with 10.6% growth. Recent evidence indicates a 42% rise in AI adoption, a 14% decline in manual roles, and a 34% increase in AI-augmented specialist roles, suggesting net positive transformation.",
+  "sources": [
+    {
+      "document": "industrial_products___heavy_machinery_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:12:31.463815Z"
+}

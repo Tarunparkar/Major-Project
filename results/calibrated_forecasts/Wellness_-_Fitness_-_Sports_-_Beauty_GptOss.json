@@ -1,0 +1,34 @@
+{
+  "industry": "Wellness / Fitness / Sports / Beauty",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "The industry has shown a sustained 18.8% growth rate over the past four years, indicating a strong upward trend in overall demand.",
+    "AI tools adoption has risen 28%, suggesting that firms are increasingly investing in technology to enhance services and efficiency.",
+    "While traditional manual roles have declined by 18%, the demand for AI\u2011augmented specialist roles has grown 25%, offsetting the loss of manual positions and creating new employment opportunities."
+  ],
+  "key_drivers": [
+    "Positive: Rapid AI adoption, growth of AI\u2011augmented specialist roles, overall industry expansion.",
+    "Negative: Decline in traditional manual roles, potential skill mismatch for existing workforce."
+  ],
+  "uncertainties": [
+    "High job volatility may lead to short\u2011term disruptions.",
+    "The pace of AI integration and the ability of workers to upskill remain uncertain."
+  ],
+  "evidence_summary": "AI adoption is rising sharply, manual roles are falling, but AI\u2011augmented specialist roles are growing, supporting net employment growth.",
+  "sources": [
+    {
+      "document": "wellness___fitness___sports___beauty_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:23:59.298168Z",
+  "calibrated_probability": 86.92
+}

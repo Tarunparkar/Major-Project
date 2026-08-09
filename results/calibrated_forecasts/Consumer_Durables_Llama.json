@@ -1,0 +1,34 @@
+{
+  "industry": "Consumer Durables",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The adoption of AI tools across Consumer Durables firms in India has increased by 26%, indicating a potential for job transformation and growth in AI-augmented specialist roles.",
+    "The demand for AI-augmented specialist roles has grown by 42%, suggesting a positive impact of AI on employment demand in the industry.",
+    "The historical trend of stable employment with a growth rate of 3.1% and low job volatility suggests a relatively stable foundation for potential growth."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and growth in AI-augmented specialist roles",
+    "Potential job displacement in traditional manual roles due to AI adoption"
+  ],
+  "uncertainties": [
+    "The extent to which AI adoption will continue to drive growth in AI-augmented specialist roles is uncertain.",
+    "The impact of AI on traditional manual roles could lead to job displacement, affecting the overall employment direction."
+  ],
+  "evidence_summary": "Evidence suggests a positive impact of AI on employment demand due to increased adoption of AI tools and growth in AI-augmented specialist roles, despite potential job displacement risks.",
+  "sources": [
+    {
+      "document": "consumer_durables_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:20:08.941014Z",
+  "calibrated_probability": 79.17
+}

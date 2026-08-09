@@ -1,0 +1,36 @@
+{
+  "industry": "Publishing",
+  "employment_direction": "Stable",
+  "probability": 62.0,
+  "confidence": 58.0,
+  "reasoning": [
+    "AI tools adoption increased by 13% across Indian publishing firms, indicating growing integration of AI.",
+    "Demand for traditional manual roles fell by 30% while demand for AI\u2011augmented specialist roles rose by 30%.",
+    "The equal magnitude of decline and growth suggests a potential offset in overall employment levels.",
+    "Without data on the baseline sizes of each role category, the net effect on total jobs remains uncertain."
+  ],
+  "key_drivers": [
+    "Growth in AI\u2011augmented specialist roles driven by AI tools adoption",
+    "Decline in traditional manual roles due to automation and AI substitution"
+  ],
+  "uncertainties": [
+    "Unknown baseline numbers of traditional versus specialist roles prevent precise net\u2011job calculation.",
+    "Future AI advancements could further reduce overall headcount beyond role shifting.",
+    "The observation period ends in 2026; trends may evolve differently by 2030."
+  ],
+  "evidence_summary": "AI adoption in Indian publishing rose 13%, accompanied by a 30% drop in demand for traditional manual roles and a 30% rise in demand for AI\u2011augmented specialist roles.",
+  "sources": [
+    {
+      "document": "publishing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:24:37.360592Z",
+  "calibrated_probability": 82.12
+}

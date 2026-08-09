@@ -1,0 +1,36 @@
+{
+  "industry": "Other",
+  "employment_direction": "Increase",
+  "probability": 55.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "AI tools adoption rose 33% across Other firms, indicating a strong push toward automation and digital transformation.",
+    "Demand for traditional manual roles fell 12% while AI-augmented specialist roles grew 21%, suggesting new job creation offsets some displacement.",
+    "The historical trend shows a decline, but the recent evidence points to a shift rather than a continued drop.",
+    "Overall, the net effect is likely a modest increase in employment as new roles emerge.",
+    ""
+  ],
+  "key_drivers": [
+    "Positive: Rapid AI tools adoption; growth of AI-augmented specialist roles; potential for new service offerings.",
+    "Negative: Displacement of manual roles; skill gaps; possible automation of existing tasks."
+  ],
+  "uncertainties": [
+    "Limited data on total employment; unclear if specialist growth fully compensates manual losses.",
+    "Uncertainty about the speed of AI adoption and workforce reskilling.",
+    "Policy or regulatory changes could alter the trajectory."
+  ],
+  "evidence_summary": "AI adoption up 33%; manual roles down 12%; specialist roles up 21%.",
+  "sources": [
+    {
+      "document": "other_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:53:11.234612Z"
+}

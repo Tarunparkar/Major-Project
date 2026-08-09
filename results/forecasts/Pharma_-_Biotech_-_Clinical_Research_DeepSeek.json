@@ -1,0 +1,36 @@
+{
+  "industry": "Pharma / Biotech / Clinical Research",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical employment trend shows a 21.4% growth rate, indicating an expanding industry.",
+    "AI tools adoption increased by 18%, signaling growing integration of AI in the sector.",
+    "Demand for traditional manual roles dropped by 26%, indicating job displacement in conventional areas.",
+    "Demand for AI-augmented specialist roles grew by 42%, suggesting strong creation of new high-skill positions.",
+    "The higher growth rate of AI-augmented roles compared to the decline of traditional roles supports a net increase in employment demand."
+  ],
+  "key_drivers": [
+    "Positive: Growth in AI-augmented specialist roles (42%) and overall industry growth rate (21.4%)",
+    "Negative: Decline in traditional manual roles (-26%)"
+  ],
+  "uncertainties": [
+    "The exact net impact on total employment count is uncertain as we lack absolute job numbers for each category.",
+    "High volatility in employment data adds to prediction uncertainty.",
+    "The timeline of the evidence relative to 2030 is not specified, so extrapolation is uncertain."
+  ],
+  "evidence_summary": "Employment in Pharma/Biotech/Clinical Research in India has historically increased. AI adoption is rising (18% increase in tools adoption). Traditional roles are declining (-26%) while AI-augmented specialist roles are growing strongly (42%). The net effect is expected to be positive overall.",
+  "sources": [
+    {
+      "document": "pharma___biotech___clinical_research_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:06:27.902241Z"
+}

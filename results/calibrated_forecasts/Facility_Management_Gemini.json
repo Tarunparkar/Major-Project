@@ -1,0 +1,39 @@
+{
+  "industry": "Facility Management",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a consistent increasing trajectory with a 9.2% growth rate.",
+    "Rapid adoption of AI tools (51% increase) is driving a shift toward high-value specialist roles.",
+    "The growth in AI-augmented specialist roles (25%) significantly outweighs the decline in manual roles (9%).",
+    "The industry is undergoing a structural transformation rather than a simple reduction in workforce size."
+  ],
+  "key_drivers": [
+    "High demand for AI-augmented specialist roles",
+    "Rapid adoption of AI tools across firms",
+    "Ongoing historical growth in the sector"
+  ],
+  "negative_drivers": [
+    "Decreasing demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The rate at which manual role displacement might accelerate",
+    "The speed of workforce retraining to meet specialist role demands"
+  ],
+  "evidence_summary": "The industry is transitioning from manual labor to AI-augmented specialist roles, characterized by a strong historical growth trend and high AI adoption rates.",
+  "sources": [
+    {
+      "document": "facility_management_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:36:13.696602Z",
+  "calibrated_probability": 75.0
+}

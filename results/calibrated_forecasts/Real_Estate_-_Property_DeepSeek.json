@@ -1,0 +1,39 @@
+{
+  "industry": "Real Estate / Property",
+  "employment_direction": "Stable",
+  "probability": 60.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "Historical trend shows increasing employment (18.7% growth), but volatility is high and observation period ends in 2026, leaving uncertainty for 2030.",
+    "AI tool adoption increased by 24%, which may create new AI-specialist roles but also displace traditional manual roles, as evidenced by a 31% drop in manual role demand.",
+    "Demand for AI-augmented specialist roles grew by 19%, indicating transformation rather than net job loss, but the net effect on total employment is ambiguous from the evidence.",
+    "The conflicting signals\u2014growth in specialist roles versus decline in manual roles\u2014suggest a potential offset, leading to stable overall employment rather than a clear increase or decrease.",
+    "The evidence does not provide net employment change figures for the entire workforce, so a balanced direction with moderate probability is warranted."
+  ],
+  "key_drivers": [
+    "Increased AI adoption driving demand for AI-augmented specialist roles (19% growth)",
+    "Historical employment growth trend of 18.7%",
+    "Declining demand for traditional manual roles (31% drop) reduces overall job counts"
+  ],
+  "uncertainties": [
+    "The observation period ends in 2026, limiting visibility on trends to 2030.",
+    "Volatility is high, making extrapolation unreliable.",
+    "Evidence does not quantify net employment change across all roles.",
+    "No data on how AI adoption will scale or affect specific sub-sectors by 2030."
+  ],
+  "evidence_summary": "Real Estate employment has grown historically (18.7%) but with high volatility. AI tool adoption rose 24%, leading to a 31% drop in manual role demand yet a 19% increase in AI-augmented specialist roles, suggesting job transformation but unclear net impact.",
+  "sources": [
+    {
+      "document": "real_estate___property_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:09:14.457844Z",
+  "calibrated_probability": 81.88
+}

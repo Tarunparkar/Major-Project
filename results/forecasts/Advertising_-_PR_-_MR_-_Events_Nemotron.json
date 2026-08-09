@@ -1,0 +1,36 @@
+{
+  "industry": "Advertising / PR / MR / Events",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 62.0,
+  "reasoning": [
+    "AI tools adoption has risen sharply (32% increase) across firms, indicating strong technological uptake.",
+    "Demand for AI-augmented specialist roles is growing (+17%) while traditional manual roles are declining (-8%).",
+    "The net effect of these shifts suggests more new AI‑related positions than jobs lost to automation.",
+    "Historical employment data shows a decreasing trend (‑6.4% growth rate) prior to the recent AI surge, creating uncertainty about future direction.",
+    "Overall, the evidence points to a likely increase in total employment demand driven by AI‑enabled roles."
+  ],
+  "key_drivers": [
+    "Positive: Rising AI adoption and growth in AI‑augmented specialist roles.",
+    "Negative: Decline in traditional manual roles and pre‑existing decreasing employment trend."
+  ],
+  "uncertainties": [
+    "The pace of AI adoption may slow or accelerate beyond current observations.",
+    "Workforce reskilling challenges could limit the uptake of new AI‑augmented roles.",
+    "Broader economic or industry‑specific factors (e.g., ad spend fluctuations) could offset AI‑driven job gains."
+  ],
+  "evidence_summary": "AI adoption is increasing rapidly, leading to higher demand for AI‑augmented roles and lower demand for traditional manual roles, signaling a shift in employment composition within the industry.",
+  "sources": [
+    {
+      "document": "advertising___pr___mr___events_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:41:54.636579Z"
+}

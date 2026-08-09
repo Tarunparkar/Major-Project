@@ -1,0 +1,36 @@
+{
+  "industry": "Aviation / Aerospace Firms",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Employment trend historically stable with a slight decline of -1.8% from Mar-2022 to Mar-2026, indicating a baseline flat to slightly decreasing demand.",
+    "AI tools adoption increased by 37% across firms, showing heightened investment in AI capabilities.",
+    "Demand for AI-augmented specialist roles grew by 23%, indicating new job creation linked to AI.",
+    "Demand for traditional manual roles fell by 14%, showing displacement risk for certain job categories.",
+    "Given that the growth in specialist roles outpaces the decline in manual roles, net employment demand may rise, though absolute role sizes and timing are uncertain."
+  ],
+  "key_drivers": [
+    "Positive: Growth in AI-augmented specialist roles (+23%) and increased AI tools adoption (+37%)",
+    "Negative: Decline in traditional manual roles (-14%)"
+  ],
+  "uncertainties": [
+    "Unclear proportion of manual versus specialist roles in the existing workforce",
+    "Potential lag between AI adoption and actual hiring of new roles",
+    "Other external factors (e.g., macroeconomic conditions, regulatory changes) not captured in the provided evidence"
+  ],
+  "evidence_summary": "AI adoption rose 37% while AI-augmented specialist roles grew 23% and traditional manual roles fell 14%, set against a historically stable employment trend with a -1.8% growth rate.",
+  "sources": [
+    {
+      "document": "aviation___aerospace_firms_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:58:26.581437Z"
+}

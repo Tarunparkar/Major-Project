@@ -1,0 +1,36 @@
+{
+  "industry": "Export / Import",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical employment in the sector has been increasing at an 11.7% growth rate, indicating a baseline upward trend.",
+    "AI tools adoption across Export/Import firms rose by 32%, suggesting greater integration of technology that can boost productivity and create new roles.",
+    "Demand for AI-augmented specialist roles grew by 16%, reflecting emerging job categories that offset some losses.",
+    "Demand for traditional manual roles declined by 17%, highlighting a displacement risk for certain occupations."
+  ],
+  "key_drivers": [
+    "Positive drivers: rising AI adoption (32% increase), growth in AI-augmented specialist roles (+16%), and the sector's historical upward trend (+11.7% growth).",
+    "Negative drivers: decline in demand for traditional manual roles (-17%), indicating potential job displacement."
+  ],
+  "uncertainties": [
+    "The net balance between job losses in manual roles and gains in specialist roles is not quantified, making the magnitude of change uncertain.",
+    "Medium job volatility and a limited observation period (Mar-2022 to Mar-2026) introduce variability in future trends.",
+    "External factors such as global trade conditions or skill\u2011gap challenges could alter AI\u2019s impact beyond the observed patterns."
+  ],
+  "evidence_summary": "AI adoption increased 32%, traditional manual roles fell 17% while AI\u2011augmented specialist roles rose 16%, and the sector has historically grown at 11.7% annually.",
+  "sources": [
+    {
+      "document": "export___import_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:23:07.043804Z",
+  "calibrated_probability": 85.56
+}

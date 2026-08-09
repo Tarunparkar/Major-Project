@@ -1,0 +1,34 @@
+{
+  "industry": "Education / Teaching / Training",
+  "employment_direction": "Stable",
+  "probability": 55.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "AI tutoring platforms and automated grading adoption grew 33%, indicating significant technology penetration.",
+    "Administrative grading and manual lesson planning workloads fell 21%, suggesting displacement of routine teaching tasks.",
+    "AI‑augmented personalized learning educator roles increased 19%, creating new employment opportunities.",
+    "The net effect of displacement and new role creation appears balanced, pointing to a stable employment outlook."
+  ],
+  "key_drivers": [
+    "Positive: Growth of AI‑augmented personalized learning educator roles and widespread AI tutoring adoption.",
+    "Negative: Reduction in administrative grading and manual lesson planning workloads leading to potential job displacement."
+  ],
+  "uncertainties": [
+    "Extent to which new AI‑augmented roles will fully replace displaced positions remains unclear.",
+    "Policy, training, and adoption rates in India could accelerate or slow the observed trends."
+  ],
+  "evidence_summary": "AI adoption is expanding in education, displacing routine tasks while simultaneously creating new AI‑augmented teaching roles, resulting in a balanced net employment impact.",
+  "sources": [
+    {
+      "document": "education___teaching___training_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:17:29.880407Z"
+}

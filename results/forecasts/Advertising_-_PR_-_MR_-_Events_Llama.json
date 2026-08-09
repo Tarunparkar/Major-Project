@@ -1,0 +1,33 @@
+{
+  "industry": "Advertising / PR / MR / Events",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend of a -4.7% growth rate indicates a declining employment demand in the industry.",
+    "The adoption of AI tools has increased by 23%, which may lead to automation of traditional manual roles, further decreasing employment demand.",
+    "The demand for traditional manual roles has already dropped by 19%, while demand for AI-augmented specialist roles grew, suggesting a shift towards more specialized and potentially fewer jobs."
+  ],
+  "key_drivers": [
+    "Increased adoption of AI tools leading to automation",
+    "Shift towards AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "The extent to which AI will replace human workers versus augment their capabilities is uncertain",
+    "The rate at which the industry will adapt to new technologies and create new job opportunities is unclear"
+  ],
+  "evidence_summary": "The industry is experiencing a decline in employment demand, with a shift towards AI-augmented specialist roles and increased adoption of AI tools.",
+  "sources": [
+    {
+      "document": "advertising___pr___mr___events_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:10:54.784532Z"
+}

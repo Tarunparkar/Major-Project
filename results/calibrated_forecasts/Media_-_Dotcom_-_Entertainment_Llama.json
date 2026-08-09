@@ -1,0 +1,34 @@
+{
+  "industry": "Media / Dotcom / Entertainment",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows an increasing employment rate in the industry with a growth rate of 23.6%, indicating a strong foundation for future growth.",
+    "The adoption of AI tools across Media / Dotcom / Entertainment firms in India has increased by 28%, which could lead to the creation of new job roles and augmentation of existing ones.",
+    "Demand for AI-augmented specialist roles has grown by 15%, suggesting a shift towards more skilled and technology-oriented jobs in the industry."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and technologies",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the industry, which could impact the stability of employment trends",
+    "Potential displacement of traditional manual roles due to AI adoption"
+  ],
+  "evidence_summary": "The industry is experiencing growth, with increasing adoption of AI tools and a shift towards AI-augmented specialist roles, but faces uncertainties due to job volatility and potential job displacement.",
+  "sources": [
+    {
+      "document": "media___dotcom___entertainment_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:08:55.922481Z",
+  "calibrated_probability": 79.17
+}

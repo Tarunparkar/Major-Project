@@ -1,0 +1,35 @@
+{
+  "industry": "Legal",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows a moderate increase in employment with a growth rate of 9.1%, indicating a positive trajectory for the industry.",
+    "The adoption of AI legal contract review and document discovery tools has grown by 27%, which could lead to increased efficiency and demand for legal professionals with expertise in these areas.",
+    "The rise of legal tech compliance consultants by 22% suggests a transformation in the industry towards more technology-oriented roles, potentially creating new job opportunities."
+  ],
+  "key_drivers": [
+    "Adoption of AI legal tools",
+    "Growth of legal tech compliance consulting",
+    "Decline of junior paralegal manual document review roles"
+  ],
+  "uncertainties": [
+    "The impact of AI on job displacement versus job creation in the legal industry is not fully understood and may vary by role and firm size.",
+    "The rate of technological change and its effects on legal employment could be influenced by factors not captured in the provided evidence."
+  ],
+  "evidence_summary": "The legal industry in India has seen a moderate increase in employment, with a growth rate of 9.1%. The adoption of AI tools and the rise of legal tech compliance consultants suggest a shift towards more technology-oriented roles, which could lead to increased demand for certain legal professionals.",
+  "sources": [
+    {
+      "document": "legal_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:17:43.334461Z",
+  "calibrated_probability": 79.17
+}

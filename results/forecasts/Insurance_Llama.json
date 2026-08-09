@@ -1,0 +1,33 @@
+{
+  "industry": "Insurance",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 60.0,
+  "reasoning": [
+    "The historical trend shows a decreasing employment rate in the insurance industry, indicating a potential ongoing decline.",
+    "The adoption of AI tools across insurance firms in India has increased, which may lead to automation of certain roles, potentially displacing traditional manual jobs.",
+    "The demand for traditional manual roles in insurance has dropped significantly, while the demand for AI-augmented specialist roles has grown, suggesting a shift towards more specialized and potentially fewer jobs."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools leading to automation",
+    "Shift towards AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "The extent to which AI adoption will displace versus augment existing jobs",
+    "The pace at which the industry will adapt to new technologies and create new job opportunities"
+  ],
+  "evidence_summary": "The insurance industry in India is experiencing a decline in traditional manual roles and an increase in AI adoption, which may lead to a decrease in overall employment demand.",
+  "sources": [
+    {
+      "document": "insurance_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:07:35.376063Z"
+}

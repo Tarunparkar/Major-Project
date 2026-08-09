@@ -1,0 +1,36 @@
+{
+  "industry": "Export / Import",
+  "employment_direction": "Stable",
+  "probability": 60.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "AI tools adoption rose 29%, indicating significant integration into operations.",
+    "Manual role demand fell 25% while AI\u2011augmented specialist demand grew 16%, showing a shift rather than a net loss.",
+    "Historical trend shows 19.7% growth, suggesting the sector can absorb new roles.",
+    "High volatility indicates short\u2011term fluctuations but long\u2011term equilibrium is likely."
+  ],
+  "key_drivers": [
+    "Positive: growth of AI\u2011augmented specialist roles, increased operational efficiency, new service offerings",
+    "Negative: decline in manual roles, potential skill mismatch and displacement risk"
+  ],
+  "uncertainties": [
+    "Skill gap between existing workforce and AI\u2011augmented roles",
+    "Regulatory or policy changes affecting trade and AI deployment",
+    "Market demand fluctuations for export/import services"
+  ],
+  "evidence_summary": "AI adoption is rising, manual roles are declining, specialist roles are growing, leading to a likely stable net employment outcome.",
+  "sources": [
+    {
+      "document": "export___import_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:42:20.932159Z",
+  "calibrated_probability": 82.18
+}

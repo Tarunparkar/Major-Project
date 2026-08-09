@@ -1,0 +1,36 @@
+{
+  "industry": "Auto / Auto Ancillary",
+  "employment_direction": "Decrease",
+  "probability": 65.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "Historical employment trend shows a consistent decrease of -5.1% from March 2022 to March 2026, indicating a baseline of declining demand.",
+    "Demand for traditional manual roles dropped by 13%, while AI-augmented specialist roles grew by 27%, but the relative scale of these role categories is unknown, implying a likely net negative impact.",
+    "A 42% increase in AI tools adoption across firms suggests ongoing automation that may further displace manual roles, reinforcing the decreasing trend.",
+    "The observation period ends in 2026, and the projection to 2030 introduces uncertainty; however, the available evidence points to continuation of the decline."
+  ],
+  "key_drivers": [
+    "Positive: 27% growth in demand for AI-augmented specialist roles driven by increased AI tool adoption.",
+    "Negative: 13% decline in traditional manual roles and historical employment decrease of -5.1% annually, indicating net job displacement."
+  ],
+  "uncertainties": [
+    "The relative proportions of manual vs. specialist roles are not provided, making it unclear whether the 27% growth can offset the 13% decline in absolute terms.",
+    "The historical trend data ends in March 2026; extrapolation to 2030 may be affected by unobserved changes in technology adoption or economic conditions.",
+    "The evidence does not specify whether the 42% adoption increase translates into proportional job creation or if it primarily replaces existing roles."
+  ],
+  "evidence_summary": "Employment in the Auto/Auto Ancillary industry has been declining at -5.1% annually. Recent evidence shows a 42% increase in AI tool adoption, a 13% drop in traditional manual roles, and a 27% rise in AI-augmented specialist roles. The net impact is likely a continued decrease in overall employment demand.",
+  "sources": [
+    {
+      "document": "auto___auto_ancillary_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:11:20.341603Z",
+  "calibrated_probability": 84.7
+}

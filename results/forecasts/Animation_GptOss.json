@@ -1,0 +1,35 @@
+{
+  "industry": "Animation",
+  "employment_direction": "Stable",
+  "probability": 55.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "AI tools adoption rose 50% indicating a shift toward AI-enabled workflows.",
+    "Demand for manual animation roles fell 18%, showing displacement of traditional positions.",
+    "Demand for AI-augmented specialist roles grew 33%, creating new employment opportunities.",
+    "Historical employment trend has been decreasing, but the rise in AI specialist roles may offset the decline.",
+    "The net effect appears to balance out, leading to a stable employment outlook by 2030."
+  ],
+  "key_drivers": [
+    "Positive: Growth of AI-augmented specialist roles and increased AI tool adoption",
+    "Negative: Decline of manual animation roles and potential displacement"
+  ],
+  "uncertainties": [
+    "Uncertainty about the absolute size of new AI specialist roles relative to displaced manual roles",
+    "Uncertainty about skill development and training to fill AI-augmented positions"
+  ],
+  "evidence_summary": "AI adoption surged, manual roles declined, but AI-augmented specialist roles grew, suggesting a shift rather than a net loss in animation employment.",
+  "sources": [
+    {
+      "document": "animation_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:45:34.758823Z"
+}

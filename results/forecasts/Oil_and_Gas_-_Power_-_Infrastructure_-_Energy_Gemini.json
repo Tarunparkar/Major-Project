@@ -1,0 +1,38 @@
+{
+  "industry": "Oil and Gas / Power / Infrastructure / Energy",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical data shows a strong upward trend with an 11.7% growth rate.",
+    "Rapid adoption of AI tools (50% increase) is driving a shift toward specialized roles.",
+    "While manual roles are declining, the growth in AI-augmented specialist roles offsets traditional job losses.",
+    "The industry is undergoing a structural transformation rather than a simple contraction."
+  ],
+  "key_drivers": [
+    "High adoption rate of AI tools across firms",
+    "Growing demand for AI-augmented specialist roles",
+    "Strong historical employment growth rate"
+  ],
+  "negative_drivers": [
+    "Significant decline in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The net impact depends on whether the growth in specialist roles can fully compensate for the 31% drop in manual roles",
+    "Medium job volatility suggests potential fluctuations in employment levels"
+  ],
+  "evidence_summary": "The industry shows a historical increasing trend with 11.7% growth, but is experiencing a shift where manual role demand is falling while AI-augmented specialist roles are rising amidst high AI tool adoption.",
+  "sources": [
+    {
+      "document": "oil_and_gas___power___infrastructure___energy_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:03:59.474642Z"
+}

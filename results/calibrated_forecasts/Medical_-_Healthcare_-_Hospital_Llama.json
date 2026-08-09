@@ -1,0 +1,35 @@
+{
+  "industry": "Medical / Healthcare / Hospital",
+  "employment_direction": "Increase",
+  "probability": 78.5,
+  "confidence": 82.1,
+  "reasoning": [
+    "The historical trend shows a significant increase in employment with a growth rate of 22.4%, indicating a strong demand for professionals in the medical industry.",
+    "The adoption of diagnostic AI in hospitals has increased, but it has also led to the growth of AI-assisted clinical pathology roles by 28%, suggesting that AI is creating new job opportunities.",
+    "While manual radiology screening roles dropped by 8%, the overall growth in AI-assisted roles and the increasing demand for healthcare services suggest a net positive impact on employment."
+  ],
+  "key_drivers": [
+    "Increasing demand for healthcare services",
+    "Growth of AI-assisted clinical pathology roles",
+    "Job displacement in manual radiology screening roles"
+  ],
+  "uncertainties": [
+    "The impact of AI on job displacement in other medical roles is uncertain",
+    "The rate of adoption of AI in hospitals and its effect on employment is difficult to predict"
+  ],
+  "evidence_summary": "The evidence suggests that while AI may displace some jobs, it is also creating new opportunities in AI-assisted roles, leading to a net increase in employment in the medical industry.",
+  "sources": [
+    {
+      "document": "medical___healthcare___hospital_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:06:55.656264Z",
+  "calibrated_probability": 100.0
+}

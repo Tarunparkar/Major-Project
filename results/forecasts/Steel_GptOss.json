@@ -1,0 +1,34 @@
+{
+  "industry": "Steel",
+  "employment_direction": "Stable",
+  "probability": 60.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "AI tools adoption rose 20% across Indian steel firms, indicating a shift toward technology-enabled roles.",
+    "Demand for traditional manual roles fell 31%, while AI-augmented specialist roles grew 18%, suggesting a partial offset of job losses.",
+    "Historical employment data shows a stable trend with a slight negative growth rate, implying limited net change.",
+    "The net effect of increased specialist roles and decreased manual roles likely balances out, leading to overall stability."
+  ],
+  "key_drivers": [
+    "Positive: Rising AI adoption and growth of AI-augmented specialist roles",
+    "Negative: Decline in manual labor demand and potential displacement of existing workers"
+  ],
+  "uncertainties": [
+    "Uncertainty about the pace of AI adoption and skill development among the workforce",
+    "Economic and regulatory factors that could accelerate or slow the transition"
+  ],
+  "evidence_summary": "20% increase in AI tools adoption; 31% drop in manual roles; 18% rise in AI-augmented specialist roles",
+  "sources": [
+    {
+      "document": "steel_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:54:30.284569Z"
+}

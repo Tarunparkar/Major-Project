@@ -1,0 +1,38 @@
+{
+  "industry": "Export / Import",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "The industry shows a strong historical growth trend with a 16.4% growth rate.",
+    "There is a significant shift toward AI-augmented specialist roles, which have seen a 38% increase in demand.",
+    "High adoption of AI tools (49%) is driving a transformation in job requirements rather than a total reduction in workforce.",
+    "While manual roles are declining, the growth in specialized roles compensates for the displacement."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools across firms",
+    "High demand for AI-augmented specialist roles",
+    "Historical upward trend in employment growth"
+  ],
+  "negative_drivers": [
+    "Significant decline in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "High job volatility observed in the historical trend",
+    "The rate at which manual role displacement is offset by new specialist roles"
+  ],
+  "evidence_summary": "The industry is experiencing a structural shift where traditional manual roles are decreasing, but this is being countered by a significant rise in demand for AI-augmented specialists and a strong historical growth trend.",
+  "sources": [
+    {
+      "document": "export___import_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:12:07.976929Z"
+}

@@ -1,0 +1,34 @@
+{
+  "industry": "IT-Hardware & Networking",
+  "employment_direction": "Increase",
+  "probability": 72.0,
+  "confidence": 80.0,
+  "reasoning": [
+    "The 46% increase in AI tools adoption across IT-Hardware & Networking firms in India suggests a growing need for professionals who can work with AI technologies.",
+    "The 42% growth in demand for AI-augmented specialist roles indicates a shift towards jobs that require AI skills, potentially increasing employment demand in the industry.",
+    "The historical stable trend with a low job volatility and a growth rate of 2.2% provides a solid foundation for future growth, especially with the integration of AI."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "Potential job displacement due to automation",
+    "Insufficient data on long-term effects of AI adoption on employment"
+  ],
+  "evidence_summary": "The industry is experiencing an increase in AI adoption and a shift towards AI-augmented roles, suggesting potential employment growth.",
+  "sources": [
+    {
+      "document": "it-hardware_and_networking_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:12:42.631515Z",
+  "calibrated_probability": 100.0
+}

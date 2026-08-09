@@ -1,0 +1,35 @@
+{
+  "industry": "Media / Dotcom / Entertainment",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical employment trend shows an increasing trend with a 12.8% growth rate, supporting continued demand.",
+    "Adoption of AI tools in the industry has risen by 19%, indicating investment in AI-augmented roles that may offset manual role declines.",
+    "Demand for AI-augmented specialist roles grew by 25%, suggesting net positive transformation in employment composition.",
+    "Traditional manual roles dropped by 16%, but this decline is smaller in magnitude than the growth in specialist roles, implying a net increase overall.",
+    "High job volatility introduces uncertainty, but the balance of evidence favors overall employment growth by 2030."
+  ],
+  "key_drivers": [
+    "19% increase in AI tools adoption driving creation of new specialist roles.",
+    "25% growth in demand for AI-augmented specialist positions."
+  ],
+  "uncertainties": [
+    "The observed period (Mar-2022 to Mar-2026) may not fully capture long-term adjustments beyond 2026.",
+    "The pace of automation and role displacement could accelerate beyond current trends, narrowing net gains."
+  ],
+  "evidence_summary": "Employment in Media/Dotcom/Entertainment has been increasing at 12.8% growth, with strong adoption of AI tools (19% increase) and a 25% rise in AI-augmented specialist roles, partially offset by a 16% decline in traditional manual roles. High volatility suggests some risk, but net direction points to growth.",
+  "sources": [
+    {
+      "document": "media___dotcom___entertainment_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:33:42.125050Z"
+}

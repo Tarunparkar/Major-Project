@@ -1,0 +1,34 @@
+{
+  "industry": "Semiconductors / Electronics",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The adoption of AI tools across Semiconductors / Electronics firms in India has increased by 19%, indicating a growing need for professionals who can work with AI technologies.",
+    "The demand for AI-augmented specialist roles has grown by 19%, suggesting a shift towards more specialized and technology-augmented jobs in the industry.",
+    "Despite a 28% drop in demand for traditional manual roles, the overall growth rate of 2.4% and low job volatility suggest a stable foundation for employment in the industry, with potential for growth in AI-related areas."
+  ],
+  "key_drivers": [
+    "Increased adoption of AI tools",
+    "Growing demand for AI-augmented specialist roles",
+    "Decline in traditional manual roles"
+  ],
+  "uncertainties": [
+    "The extent to which AI adoption will continue to drive demand for new skills and roles",
+    "The potential for job displacement in traditional manual roles"
+  ],
+  "evidence_summary": "The industry is experiencing a shift towards AI adoption and specialized roles, with a potential for employment growth in areas related to AI and technology.",
+  "sources": [
+    {
+      "document": "semiconductors___electronics_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:19:25.815573Z"
+}

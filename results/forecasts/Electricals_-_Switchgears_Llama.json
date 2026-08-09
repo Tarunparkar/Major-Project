@@ -1,0 +1,33 @@
+{
+  "industry": "Electricals / Switchgears",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend in the Electricals / Switchgears industry shows a decreasing employment rate, with a growth rate of -2.9%.",
+    "The adoption of AI tools has increased by 48%, which may lead to automation of traditional manual roles, contributing to a decrease in employment demand.",
+    "The demand for traditional manual roles has dropped by 25%, while the demand for AI-augmented specialist roles has grown by 13%, indicating a shift towards more specialized and potentially fewer jobs."
+  ],
+  "key_drivers": [
+    "Negative: Increased adoption of AI tools and automation of traditional manual roles",
+    "Positive: Growth in demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "The impact of AI on employment demand may vary depending on the specific applications and implementations within the industry",
+    "The rate of adoption and the extent of automation may influence the overall employment trend"
+  ],
+  "evidence_summary": "The evidence suggests a shift towards automation and specialized roles in the Electricals / Switchgears industry, potentially leading to a decrease in overall employment demand.",
+  "sources": [
+    {
+      "document": "electricals___switchgears_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:21:41.418413Z"
+}

@@ -1,0 +1,33 @@
+{
+  "industry": "Architecture / Interior Designing",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 60.0,
+  "reasoning": [
+    "The historical trend shows a decreasing employment rate in the Architecture / Interior Designing industry, with a growth rate of -3.2%.",
+    "The adoption of AI tools has increased by 31%, which may lead to automation of traditional manual roles, contributing to job displacement.",
+    "The demand for traditional manual roles has dropped by 24%, while the demand for AI-augmented specialist roles has grown by 11%, indicating a shift towards more specialized and potentially fewer jobs."
+  ],
+  "key_drivers": [
+    "Increased adoption of AI tools leading to automation of manual roles",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "The impact of AI on employment may vary depending on the specific segments within the Architecture / Interior Designing industry",
+    "The ability of the workforce to adapt to new technologies and acquire necessary skills for AI-augmented roles is uncertain"
+  ],
+  "evidence_summary": "The industry is experiencing a decline in traditional manual roles and an increase in AI-augmented specialist roles, driven by the adoption of AI tools.",
+  "sources": [
+    {
+      "document": "architecture___interior_designing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:19:02.073750Z"
+}

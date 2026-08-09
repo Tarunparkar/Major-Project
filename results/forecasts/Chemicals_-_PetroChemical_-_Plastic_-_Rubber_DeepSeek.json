@@ -1,0 +1,39 @@
+{
+  "industry": "Chemicals / PetroChemical / Plastic / Rubber",
+  "employment_direction": "Increase",
+  "probability": 68.5,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical employment trend shows a -6.6% decline, but this is not necessarily representative of professional roles specifically.",
+    "AI adoption in the industry rose 21%, and AI-augmented specialist roles grew 37%, indicating expanding professional-level demand.",
+    "Manual roles dropped 17%, suggesting AI is replacing lower-skilled tasks while increasing demand for higher-skilled professionals.",
+    "The net effect on professional employment is likely positive because the growth in specialist roles is more than double the decline in manual roles in proportional terms.",
+    "However, the overall industry trend remains declining, adding uncertainty to long-term net professional demand."
+  ],
+  "key_drivers": [
+    "Positive: Increased AI adoption (21% growth) is creating new demand for AI-augmented specialist roles.",
+    "Positive: AI-augmented specialist role demand grew by 37%, showing strong growth in professional/technical positions.",
+    "Negative: Manual role demand dropped by 17%, indicating job displacement in lower-skilled segments.",
+    "Negative: The industry's overall employment is on a decreasing trend (-6.6%), which may dampen overall professional hiring."
+  ],
+  "uncertainties": [
+    "The evidence does not provide separate headcount forecasts for professionals versus manual workers by 2030.",
+    "The historical declining trend may continue, potentially offsetting growth in specialist roles.",
+    "The exact definition of 'professionals' in the evidence is not specified, making it difficult to map the role shift to this category.",
+    "Adoption growth and role growth rates may not translate linearly into net employment due to productivity gains and offshoring."
+  ],
+  "evidence_summary": "The industry has been experiencing declining employment overall, but AI adoption is rising rapidly. Evidence shows a clear shift: manual roles are decreasing by 17% while AI-augmented specialist roles are growing by 37%, suggesting that AI is transforming the workforce toward more professional and technical roles.",
+  "sources": [
+    {
+      "document": "chemicals___petrochemical___plastic___rubber_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:17:00.213586Z"
+}

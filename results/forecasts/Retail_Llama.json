@@ -1,0 +1,33 @@
+{
+  "industry": "Retail",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 60.0,
+  "reasoning": [
+    "The historical trend in the Retail industry shows a decreasing employment rate, indicating a potential ongoing decline.",
+    "The adoption of AI tools in Retail firms has increased, which may lead to automation of certain roles, potentially displacing traditional manual jobs.",
+    "The demand for traditional manual roles has dropped, while the demand for AI-augmented specialist roles has grown, suggesting a shift in the type of jobs available rather than an overall increase."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools leading to automation",
+    "Shift in demand towards AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "The extent to which AI adoption will continue to displace traditional jobs versus creating new ones",
+    "The pace at which the workforce can adapt to the changing demands of the Retail industry"
+  ],
+  "evidence_summary": "The Retail industry in India is experiencing a decline in employment, with a historical trend showing a decrease. The increase in AI tool adoption and the shift in job demand towards AI-augmented roles may exacerbate this decline.",
+  "sources": [
+    {
+      "document": "retail_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:09:34.472692Z"
+}

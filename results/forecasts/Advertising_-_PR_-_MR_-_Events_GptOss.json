@@ -1,0 +1,36 @@
+{
+  "industry": "Advertising / PR / MR / Events",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption rose 37% across firms, indicating a strong shift toward technology-enabled work.",
+    "Demand for manual roles fell 29% while AI‑augmented specialist roles grew 33%, showing a net creation of new positions.",
+    "The industry has a 4.1% historical growth rate and medium volatility, suggesting resilience to transformation.",
+    "The overall trend of increasing jobs (latest 4,841 vs average 4,909) supports a continued upward trajectory.",
+    "The rise in specialist roles likely offsets the decline in manual roles, leading to net employment growth."
+  ],
+  "key_drivers": [
+    "Positive: AI adoption, new specialist roles, industry growth",
+    "Negative: Displacement of manual roles, potential automation of routine tasks"
+  ],
+  "uncertainties": [
+    "Extent of skill development to fill new specialist roles",
+    "Regulatory or economic shifts that could slow AI integration",
+    "Potential overestimation of AI adoption impact"
+  ],
+  "evidence_summary": "AI adoption is increasing, manual roles are declining, but AI‑augmented specialist roles are growing, suggesting a net rise in employment demand.",
+  "sources": [
+    {
+      "document": "advertising___pr___mr___events_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:29:54.898476Z"
+}

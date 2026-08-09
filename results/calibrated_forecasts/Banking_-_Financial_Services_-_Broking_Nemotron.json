@@ -1,0 +1,36 @@
+{
+  "industry": "Banking / Financial Services / Broking",
+  "employment_direction": "Increase",
+  "probability": 78.0,
+  "confidence": 80.0,
+  "reasoning": [
+    "Historical employment trend shows increasing demand with a 14.3% growth rate.",
+    "AI adoption for algorithmic risk assessment and fraud detection rose 38% in Indian private sector banks.",
+    "Quantitative AI risk analyst roles increased 33% while branch teller manual transaction roles decreased 12%.",
+    "The growth in AI\u2011related specialist roles outweighs the decline in routine teller positions.",
+    "Medium job volatility indicates some fluctuation but overall upward trajectory."
+  ],
+  "key_drivers": [
+    "Increased AI adoption in risk assessment and fraud detection; growth in quantitative AI risk analyst roles; historical increasing employment trend.",
+    "Decline in branch teller manual transaction roles due to automation."
+  ],
+  "uncertainties": [
+    "Evidence limited to private sector banks and specific roles; may not reflect entire industry.",
+    "Future pace of AI adoption and potential creation of new roles beyond those observed is uncertain."
+  ],
+  "evidence_summary": "AI adoption in risk and fraud detection grew 38%, AI risk analyst jobs rose 33% while teller roles fell 12%, alongside a historical 14.3% employment increase.",
+  "sources": [
+    {
+      "document": "banking___financial_services___broking_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:35:28.609693Z",
+  "calibrated_probability": 89.64
+}

@@ -1,0 +1,33 @@
+{
+  "industry": "Mining",
+  "employment_direction": "Stable",
+  "probability": 58.0,
+  "confidence": 52.0,
+  "reasoning": [
+    "AI tools adoption increased 34% indicating a shift toward automation and new skill sets",
+    "Demand for manual roles fell 24% while AI-augmented specialist roles grew 35%, showing a structural change in job types",
+    "Historical employment trend has been decreasing, but the rise in specialist roles may offset some losses",
+    "Medium job volatility suggests the industry is in a transitional phase rather than a steady decline"
+  ],
+  "key_drivers": [
+    "Positive: growing AI adoption, expanding AI-augmented specialist roles",
+    "Negative: declining manual roles, overall industry contraction"
+  ],
+  "uncertainties": [
+    "Limited evidence on total employment impact, potential skill gaps, regulatory and economic factors may alter the trajectory"
+  ],
+  "evidence_summary": "AI adoption is rising, manual roles are shrinking, and AI specialist roles are expanding, indicating a structural shift that could stabilize overall employment despite a historical decline",
+  "sources": [
+    {
+      "document": "mining_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:52:23.804574Z"
+}

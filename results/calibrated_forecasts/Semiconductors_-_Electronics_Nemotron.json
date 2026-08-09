@@ -1,0 +1,37 @@
+{
+  "industry": "Semiconductors / Electronics",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical employment trend shows a decreasing pattern with -2.4% growth, indicating baseline pressure on jobs.",
+    "AI tools adoption increased by 27% across firms, signaling growing AI integration.",
+    "Demand for AI-augmented specialist roles grew by 32%, reflecting job creation in higher-skilled areas.",
+    "Demand for traditional manual roles dropped by 17%, indicating displacement risk for lower-skilled positions.",
+    "Given the larger growth in specialist roles relative to the decline in manual roles, AI may drive a net employment increase."
+  ],
+  "key_drivers": [
+    "Positive: AI-augmented specialist role growth (+32%); increased AI tools adoption (27%).",
+    "Negative: decline in traditional manual roles (-17%); baseline decreasing trend (-2.4%)."
+  ],
+  "uncertainties": [
+    "The relative size of manual versus specialist roles in the workforce is unknown, affecting net impact.",
+    "Speed of worker reskilling and transition to AI-augmented roles is uncertain.",
+    "Future AI adoption rates beyond the current 27% could shift the balance."
+  ],
+  "evidence_summary": "AI adoption is rising, leading to growth in AI-augmented specialist roles and a decline in traditional manual roles.",
+  "sources": [
+    {
+      "document": "semiconductors___electronics_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:53:00.146958Z",
+  "calibrated_probability": 85.56
+}

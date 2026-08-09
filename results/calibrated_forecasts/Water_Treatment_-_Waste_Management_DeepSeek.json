@@ -1,0 +1,37 @@
+{
+  "industry": "Water Treatment / Waste Management",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Evidence shows a 27% increase in demand for AI-augmented specialist roles, directly indicating growth for professionals.",
+    "AI adoption in the industry increased by 41%, likely driving further demand for skilled professionals.",
+    "The historical employment trend is stable with low growth, but the shift towards AI-augmented roles suggests a compositional change favoring professionals.",
+    "The decline in manual roles (14%) does not affect professionals, as they are distinct.",
+    "Uncertainties remain about the relative scale of specialist roles and the pace of transformation, but the direction is positive."
+  ],
+  "key_drivers": [
+    "Positive: AI adoption and growth in demand for AI-augmented specialist roles, increasing need for professionals.",
+    "Negative: Decline in traditional manual roles, though this primarily affects non-professionals."
+  ],
+  "uncertainties": [
+    "Lack of data on absolute numbers of specialist vs manual roles prevents precise net effect calculation.",
+    "Potential for AI to also automate some specialist tasks over time, reducing demand growth.",
+    "Timeframe of evidence (not specified) and pace of adoption to 2030 may vary."
+  ],
+  "evidence_summary": "AI tools adoption in Water Treatment/Waste Management firms increased by 41%; demand for traditional manual roles dropped 14% while demand for AI-augmented specialist roles grew 27%.",
+  "sources": [
+    {
+      "document": "water_treatment___waste_management_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:29:42.651878Z",
+  "calibrated_probability": 88.84
+}

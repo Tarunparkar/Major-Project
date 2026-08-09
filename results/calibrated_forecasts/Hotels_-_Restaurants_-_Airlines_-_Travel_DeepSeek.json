@@ -1,0 +1,37 @@
+{
+  "industry": "Hotels / Restaurants / Airlines / Travel",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical employment trend shows a 10.4% growth rate and increasing direction from March 2022 to March 2026.",
+    "AI tools adoption increased by 44% across firms in this industry, indicating investment in technology that can augment roles.",
+    "Demand for AI-augmented specialist roles grew by 25%, offsetting the 13% decline in traditional manual roles.",
+    "The net effect of a 25% increase in specialist roles versus a 13% decline in manual roles suggests overall employment growth.",
+    "Job volatility is medium, implying some uncertainty but not enough to reverse the positive trend."
+  ],
+  "key_drivers": [
+    "Rising adoption of AI tools (44% increase) driving demand for AI-augmented specialist roles.",
+    "Historical growth rate of 10.4% and increasing employment trend."
+  ],
+  "uncertainties": [
+    "The 13% drop in traditional manual roles could accelerate if AI replaces more tasks than expected.",
+    "Medium job volatility indicates potential fluctuations in hiring patterns.",
+    "The evidence does not specify the net number of jobs created versus displaced, only percentage changes."
+  ],
+  "evidence_summary": "Employment in Hotels/Restaurants/Airlines/Travel has been increasing historically (10.4% growth). AI adoption is rising (44% increase), leading to a 25% growth in AI-augmented specialist roles but a 13% decline in manual roles. The net direction is likely positive.",
+  "sources": [
+    {
+      "document": "hotels___restaurants___airlines___travel_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:06:07.131549Z",
+  "calibrated_probability": 84.7
+}

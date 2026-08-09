@@ -1,0 +1,36 @@
+{
+  "industry": "Insurance",
+  "employment_direction": "Increase",
+  "probability": 80.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical employment in the insurance industry has been increasing at a 17.1% growth rate from Mar-2022 to Mar-2026, indicating a baseline of expansion.",
+    "AI tools adoption increased by 16% across insurance firms in India, signaling growing integration of AI.",
+    "Demand for traditional manual roles dropped 17%, but demand for AI-augmented specialist roles grew 43%, suggesting net job creation if the growth in new roles exceeds the decline.",
+    "The faster growth rate of specialist roles compared to the decline in traditional roles points to a net positive effect on employment.",
+    "High job volatility and limited data on absolute job counts introduce uncertainty, but the overall evidence supports an increasing trend."
+  ],
+  "key_drivers": [
+    "Increased AI tools adoption driving demand for specialist roles",
+    "Strong growth (43%) in AI-augmented specialist positions"
+  ],
+  "uncertainties": [
+    "Relative sizes of traditional versus specialist roles are unknown, affecting net impact magnitude",
+    "High job volatility could disrupt trends",
+    "Long time horizon to 2030 may see additional changes not captured by current evidence"
+  ],
+  "evidence_summary": "The insurance industry has shown historical employment growth of 17.1%. Recent evidence indicates a 16% rise in AI adoption, a 17% decline in traditional manual roles, and a 43% increase in AI-augmented specialist roles, suggesting a shift toward higher-skilled positions that likely results in net employment increase.",
+  "sources": [
+    {
+      "document": "insurance_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:05:57.711580Z"
+}

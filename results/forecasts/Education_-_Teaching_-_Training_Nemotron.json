@@ -1,0 +1,36 @@
+{
+  "industry": "Education / Teaching / Training",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Adoption of adaptive AI tutoring and automated grading software increased by 33%, indicating growing integration of AI in education.",
+    "Administrative grading and manual lesson planning workloads decreased by 21%, showing automation of routine tasks.",
+    "AI-augmented personalized learning educator roles grew by 19%, reflecting new job creation linked to AI.",
+    "Overall trend in the sector has been a moderate increase (8.7% growth) with low volatility, suggesting a baseline demand increase.",
+    "Combined evidence points to net job growth as AI creates new educator roles while reducing some administrative burden."
+  ],
+  "key_drivers": [
+    "Positive: Growth of AI tutoring/grading adoption (+33%) and rise in AI-augmented personalized learning educator roles (+19%).",
+    "Negative: Automation reducing administrative grading and manual lesson planning workloads (-21%)."
+  ],
+  "uncertainties": [
+    "Extent to which AI-driven efficiency gains may offset new role creation over the longer term.",
+    "Variability in adoption rates across different educational institutions and regions.",
+    "Potential policy or funding changes affecting AI integration in education."
+  ],
+  "evidence_summary": "AI adoption in Indian education is rising sharply, automating routine tasks while simultaneously creating demand for AI‑augmented teaching roles, alongside a pre‑existing moderate increase in overall education employment.",
+  "sources": [
+    {
+      "document": "education___teaching___training_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:34:02.171595Z"
+}

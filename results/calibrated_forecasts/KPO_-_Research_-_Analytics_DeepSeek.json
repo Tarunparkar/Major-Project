@@ -1,0 +1,43 @@
+{
+  "industry": "KPO / Research / Analytics",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical trend shows increasing employment with a growth rate of 11.9% over the observation period.",
+    "AI adoption is rising (15% increase in adoption), which typically drives demand for new specialist roles.",
+    "Demand for AI-augmented specialist roles grew by 23%, offsetting the 23% decline in manual roles, indicating a net positive shift.",
+    "The net effect of role transformation appears positive, as the growth in specialist roles matches the decline in manual roles, but the overall trend is upward.",
+    "The evidence is limited to a single snapshot and does not provide a clear net quantitative change, so the probability is moderate."
+  ],
+  "key_drivers": [
+    "Growth in AI-augmented specialist roles (23% increase) suggests higher demand for skilled professionals.",
+    "Historical growth rate of 11.9% indicates a sustained upward trend in employment.",
+    "AI adoption (15% increase) likely creates new job categories and enhances productivity, driving demand for advanced analytics and research roles."
+  ],
+  "negative_drivers": [
+    "Decline in traditional manual roles (23% drop) may reduce demand for lower-skill positions.",
+    "Automation may displace some existing roles, but the evidence does not specify the magnitude of net job loss."
+  ],
+  "uncertainties": [
+    "The evidence does not provide a net employment change figure; the 23% increase and 23% decrease could cancel out or not, depending on the base sizes.",
+    "The observation period ends in 2026, but the forecast is for 2030, introducing time-lag uncertainty.",
+    "The impact of AI on employment may vary by sub-sector within KPO/Research/Analytics, but the evidence is aggregated.",
+    "The evidence is based on a single study and may not capture broader market dynamics."
+  ],
+  "evidence_summary": "The KPO/Research/Analytics industry has shown an increasing employment trend (11.9% growth) with medium volatility. AI adoption is rising (15% increase), and while traditional manual roles have declined by 23%, AI-augmented specialist roles have grown by 23%, suggesting a shift toward higher-skilled roles. The net effect is likely positive but uncertain due to lack of net figures.",
+  "sources": [
+    {
+      "document": "kpo___research___analytics_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:36:20.119980Z",
+  "calibrated_probability": 84.7
+}

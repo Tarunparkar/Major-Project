@@ -1,0 +1,26 @@
+{
+  "industry": "Printing / Packaging",
+  "employment_direction": "Decrease",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical trend shows a consistent decline in jobs over the past four years.",
+    "Manual print press operators and packaging sorting workers have dropped 38% in recent data.",
+    "AI automated workflow technician roles have grown only 5%, far less than the 45% rise in AI layout software adoption.",
+    "High job volatility suggests a fragile employment environment."
+  ],
+  "sources": [
+    {
+      "document": "printing___packaging_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:36:58.679485Z",
+  "calibrated_probability": 86.92
+}

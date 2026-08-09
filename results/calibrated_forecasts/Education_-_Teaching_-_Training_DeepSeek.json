@@ -1,0 +1,39 @@
+{
+  "industry": "Education / Teaching / Training",
+  "employment_direction": "Increase",
+  "probability": 72.5,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical employment trend shows a moderate increase of 8.7% with low volatility, indicating a stable growth trajectory.",
+    "Adoption of adaptive AI tutoring and automated grading grew by 33%, suggesting institutional investment in AI that may create new roles.",
+    "AI-augmented personalized learning educator roles grew by 19%, directly indicating new job creation in the sector.",
+    "Administrative workload reduction (21%) may free up educators for higher-value tasks, potentially increasing demand for specialized teaching roles.",
+    "The evidence does not show direct job losses, only workload shifts, supporting a net positive employment direction."
+  ],
+  "key_drivers": [
+    "Growth in AI-augmented personalized learning roles (19% increase) directly adds new educator positions.",
+    "Increased adoption of AI tools (33% growth) may drive demand for educators skilled in AI integration and curriculum design.",
+    "Reduction in administrative workload could allow institutions to hire more educators for student-facing activities."
+  ],
+  "uncertainties": [
+    "The evidence does not specify whether the 19% growth in AI-augmented roles fully offsets any potential displacement from automation.",
+    "The impact of AI on teaching quality and student outcomes is not assessed, which could influence future hiring.",
+    "The observation period ends in 2026, leaving a gap to 2030 where adoption rates may change.",
+    "The evidence focuses on adoption and workload changes, not on net employment numbers, limiting direct inference."
+  ],
+  "evidence_summary": "The education sector has shown moderate employment growth (8.7%) with low volatility. AI adoption in tutoring and grading increased by 33%, while administrative workloads decreased by 21%. Concurrently, AI-augmented personalized learning educator roles grew by 19%, indicating a shift toward new, AI-integrated teaching roles rather than outright job losses.",
+  "sources": [
+    {
+      "document": "education___teaching___training_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:04:54.052029Z",
+  "calibrated_probability": 87.96
+}

@@ -1,0 +1,42 @@
+{
+  "industry": "Export / Import",
+  "employment_direction": "Stable",
+  "probability": 45.0,
+  "confidence": 40.0,
+  "reasoning": [
+    "Historical employment in Export/Import has been decreasing at -3.8% with low volatility, suggesting a baseline decline.",
+    "However, AI adoption is increasing (24% increase in AI tools adoption), which may offset job losses by creating new AI-augmented roles.",
+    "Traditional manual roles have dropped by 17%, but AI-augmented specialist roles have grown by 22%, indicating a shift in skill composition rather than a net loss.",
+    "The net effect is uncertain because the growth in AI-augmented roles may not fully compensate for the decline in manual roles, and the overall job numbers remain small (2512 latest jobs).",
+    "Given the conflicting signals (declining historical trend vs. AI-driven role transformation), a stable net employment direction is most plausible, but with low confidence due to limited evidence."
+  ],
+  "key_drivers": [
+    "Increased adoption of AI tools (24% increase) may improve productivity and create demand for AI-augmented specialist roles.",
+    "Growth in AI-augmented specialist roles (22%) suggests new job opportunities in the industry."
+  ],
+  "negative_drivers": [
+    "Historical employment trend is decreasing (-3.8% growth rate).",
+    "Demand for traditional manual roles has dropped by 17%, indicating job displacement in those roles."
+  ],
+  "uncertainties": [
+    "The magnitude of job creation from AI-augmented roles relative to the decline in manual roles is not quantified.",
+    "The overall employment numbers are small, making percentage changes potentially misleading.",
+    "The observation period ends in Mar-2026, but the forecast is for 2030, introducing temporal uncertainty.",
+    "The evidence does not specify whether AI adoption will lead to net job creation or just task transformation within existing roles."
+  ],
+  "evidence_summary": "The Export/Import industry in India has seen a historical decline in employment (-3.8% growth rate) with low volatility. However, recent evidence shows a 24% increase in AI tool adoption, a 17% drop in traditional manual roles, and a 22% growth in AI-augmented specialist roles. These conflicting signals suggest a transformation in job composition rather than a clear net increase or decrease.",
+  "sources": [
+    {
+      "document": "export___import_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:18:32.958793Z",
+  "calibrated_probability": 68.51
+}

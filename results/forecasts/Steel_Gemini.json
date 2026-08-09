@@ -1,0 +1,35 @@
+{
+  "industry": "Steel",
+  "employment_direction": "Decrease",
+  "probability": 65.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a consistent decrease in employment with a negative growth rate of 2.5%.",
+    "Manual role demand has experienced a significant decline of 21%.",
+    "While AI-augmented specialist roles are growing, they are currently offset by the sharp drop in traditional roles.",
+    "The overall job count is trending downwards from historical averages."
+  ],
+  "key_drivers": [
+    "Growth in AI-augmented specialist roles",
+    "Increased adoption of AI tools across firms",
+    "Significant displacement of traditional manual roles"
+  ],
+  "uncertainties": [
+    "The rate at which AI-augmented role growth will scale relative to manual role displacement",
+    "The potential for AI adoption to stabilize the overall workforce size"
+  ],
+  "evidence_summary": "The industry is seeing a shift from manual labor to AI-augmented roles, with a 21% drop in manual roles and an 11% rise in specialist roles, amidst a broader historical decline in total employment.",
+  "sources": [
+    {
+      "document": "steel_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:38:35.202252Z"
+}

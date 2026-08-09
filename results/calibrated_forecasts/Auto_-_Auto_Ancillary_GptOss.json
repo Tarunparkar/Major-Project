@@ -1,0 +1,35 @@
+{
+  "industry": "Auto / Auto Ancillary",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "14% rise in AI tools adoption signals a shift toward technology-enabled roles",
+    "Demand for manual roles fell 10% while AI-augmented specialist roles grew 35%, indicating net creation of new positions",
+    "Historical trend shows low volatility and modest 1.1% growth, supporting a gradual upward shift"
+  ],
+  "key_drivers": [
+    "Positive: AI adoption creating specialist roles",
+    "Negative: Automation reducing traditional manual roles"
+  ],
+  "uncertainties": [
+    "Scale and speed of AI adoption across firms",
+    "Availability of training to fill specialist roles",
+    "Potential regulatory or policy changes affecting automation"
+  ],
+  "evidence_summary": "AI adoption up 14%; manual roles down 10%; AI-augmented specialist roles up 35%",
+  "sources": [
+    {
+      "document": "auto___auto_ancillary_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:28:51.757301Z",
+  "calibrated_probability": 86.92
+}

@@ -1,0 +1,36 @@
+{
+  "industry": "Animation",
+  "employment_direction": "Increase",
+  "probability": 60.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical employment trend in Animation has been stable with low volatility and a 0.3% growth rate, indicating minimal net change.",
+    "Adoption of AI tools in Animation firms increased by 41%, signaling significant technological transformation.",
+    "Demand for traditional manual roles decreased by 7%, while demand for AI-augmented specialist roles increased by 18%, suggesting a net positive shift if the base of AI-augmented roles is comparable or larger.",
+    "The net employment direction is uncertain due to lack of data on the relative sizes of traditional vs. AI-augmented roles, but the larger percentage growth in AI-augmented roles points toward an overall increase.",
+    "The evidence does not provide absolute job numbers, so the probability of increase is moderate."
+  ],
+  "key_drivers": [
+    "AI-augmented specialist roles growing 18%",
+    "Increased AI tools adoption (41% rise)"
+  ],
+  "uncertainties": [
+    "Relative proportion of traditional vs. AI-augmented roles unknown",
+    "Historical stable trend may persist despite transformation",
+    "AI adoption could lead to productivity gains reducing overall demand"
+  ],
+  "evidence_summary": "AI adoption in Indian animation firms is rising rapidly, leading to a shift from traditional manual roles to AI-augmented specialist roles, with the latter growing at a higher rate than the former's decline.",
+  "sources": [
+    {
+      "document": "animation_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:22:04.269587Z"
+}

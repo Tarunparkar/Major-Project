@@ -1,0 +1,37 @@
+{
+  "industry": "Architecture / Interior Designing",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical employment trend shows stability with a 3.9% growth rate, indicating a baseline increase in demand.",
+    "AI tools adoption has risen 44% across firms, suggesting increased integration of technology that can create new role requirements.",
+    "Demand for traditional manual roles has fallen 10% while AI-augmented specialist roles have risen 16%, indicating a shift toward higher-skilled, AI‑supported positions.",
+    "The net shift (+6% in AI‑augmented vs –10% in manual) combined with baseline growth points to an overall rise in employment demand.",
+    "However, the magnitude of future AI adoption and workforce reskilling remains uncertain, which could affect the net outcome."
+  ],
+  "key_drivers": [
+    "Positive: AI tools adoption growth (+44%), rise in AI-augmented specialist roles (+16%), baseline industry growth (3.9%).",
+    "Negative: Decline in traditional manual roles (‑10%), potential skill mismatch and displacement."
+  ],
+  "uncertainties": [
+    "Future pace of AI adoption beyond current 44% increase.",
+    "Effectiveness and speed of workforce reskilling to AI‑augmented roles.",
+    "Potential for further automation to displace additional roles.",
+    "Broader economic fluctuations affecting industry demand."
+  ],
+  "evidence_summary": "AI adoption is rising sharply (44%); traditional manual roles are declining (‑10%) while AI‑augmented specialist roles are growing (+16%), set against a historically stable industry with 3.9% growth.",
+  "sources": [
+    {
+      "document": "architecture___interior_designing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:52:29.924536Z"
+}

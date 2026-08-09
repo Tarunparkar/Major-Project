@@ -1,0 +1,37 @@
+{
+  "industry": "FMCG / Foods / Beverage",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "AI tools adoption increased by 27% across firms, indicating growing integration of technology.",
+    "Demand for AI-augmented specialist roles rose by 40%, suggesting new job creation in higher\u2011skill areas.",
+    "Traditional manual roles declined by 12%, showing displacement risk for low\u2011skill positions.",
+    "Historical industry employment trend is increasing at 21.3% growth, supporting overall expansion.",
+    "High job volatility introduces uncertainty about the net balance of gains and losses."
+  ],
+  "key_drivers": [
+    "AI adoption growth, rising demand for AI\u2011augmented specialist roles, overall industry growth trend",
+    "Decline in traditional manual roles, high job volatility"
+  ],
+  "uncertainties": [
+    "Speed at which displaced workers can transition to AI\u2011augmented roles",
+    "Extent to which AI productivity gains will translate into net job creation versus further automation",
+    "Variability in adoption across sub\u2011sectors within FMCG"
+  ],
+  "evidence_summary": "AI adoption rose 27%, manual roles fell 12% while AI\u2011augmented specialist roles grew 40%; the sector\u2019s historical employment trend is up 21.3% but with high volatility.",
+  "sources": [
+    {
+      "document": "fmcg___foods___beverage_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:22:14.830025Z",
+  "calibrated_probability": 85.56
+}

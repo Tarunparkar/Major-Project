@@ -1,0 +1,35 @@
+{
+  "industry": "IT-Software / Software Services",
+  "employment_direction": "Increase",
+  "probability": 72.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend of increasing employment in the IT-Software industry, with a growth rate of 18.5%, suggests a strong foundation for continued growth.",
+    "The adoption of AI developer tools has increased by 42%, indicating a shift towards more automated and efficient software development processes, which could lead to the creation of new job roles.",
+    "The growth of AI software engineering roles by 35% while manual QA testing demand dropped by 18% suggests a transformation in the industry towards more AI-driven positions, potentially increasing overall employment demand."
+  ],
+  "key_drivers": [
+    "Increased adoption of AI developer tools",
+    "Growth of AI software engineering roles",
+    "Transformation of job roles towards AI-driven positions"
+  ],
+  "uncertainties": [
+    "High job volatility in the industry, which could impact the stability of employment trends",
+    "Potential for job displacement due to automation in certain roles like manual QA testing"
+  ],
+  "evidence_summary": "The industry is experiencing a shift towards AI-driven software development, with increased adoption of AI tools and growth in AI-related job roles, indicating a potential increase in employment demand.",
+  "sources": [
+    {
+      "document": "it-software___software_services_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:06:26.925666Z",
+  "calibrated_probability": 100.0
+}

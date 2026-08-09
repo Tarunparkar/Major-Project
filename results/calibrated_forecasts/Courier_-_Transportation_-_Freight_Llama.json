@@ -1,0 +1,34 @@
+{
+  "industry": "Courier / Transportation / Freight",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 60.0,
+  "reasoning": [
+    "The historical trend shows a fluctuating but slight decline in employment, indicating potential challenges in the industry.",
+    "The adoption of AI autonomous route optimization and robotic warehouse sorting has grown significantly, which could lead to job displacement in manual roles.",
+    "The decline in manual parcel sorting and traditional dispatch coordinator roles, alongside the increase in automated fleet tracking roles, suggests a shift towards automation that may reduce overall employment demand."
+  ],
+  "key_drivers": [
+    "Automation and AI adoption in logistics and transportation",
+    "Decline in manual roles due to technological advancements"
+  ],
+  "uncertainties": [
+    "The pace and extent of automation adoption across the industry",
+    "Potential creation of new job roles that we cannot anticipate with the given evidence"
+  ],
+  "evidence_summary": "The industry is experiencing a shift towards automation with AI and robotic technologies being increasingly adopted, leading to a decline in certain job roles.",
+  "sources": [
+    {
+      "document": "courier___transportation___freight_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:15:56.930344Z",
+  "calibrated_probability": 79.17
+}

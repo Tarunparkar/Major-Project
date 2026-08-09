@@ -1,0 +1,37 @@
+{
+  "industry": "KPO / Research / Analytics",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption rose 31%, indicating rapid integration of AI in the sector.",
+    "Demand for manual KPO roles fell 11% while AI\u2011augmented specialist roles grew 18%, showing a net shift toward higher\u2011skill positions.",
+    "The historical growth rate of 19.7% over four years suggests overall expansion, which AI adoption is likely to sustain.",
+    "High job volatility implies that while some roles may disappear, new AI\u2011focused roles are emerging.",
+    "The net effect of these trends points to a modest increase in employment demand by 2030."
+  ],
+  "key_drivers": [
+    "Positive: Rapid AI adoption and growth of AI\u2011augmented specialist roles",
+    "Negative: Decline in traditional manual roles and potential displacement of low\u2011skill workers"
+  ],
+  "uncertainties": [
+    "High volatility may accelerate or dampen the transition rate",
+    "Skill gaps and training availability could limit the speed of new role creation",
+    "Economic or regulatory changes could alter the adoption trajectory"
+  ],
+  "evidence_summary": "AI adoption up 31%; manual roles down 11%; AI\u2011augmented roles up 18%",
+  "sources": [
+    {
+      "document": "kpo___research___analytics_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:23:21.687867Z",
+  "calibrated_probability": 86.92
+}

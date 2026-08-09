@@ -1,0 +1,38 @@
+{
+  "industry": "Medical Devices / Equipments",
+  "employment_direction": "Increase",
+  "probability": 78.5,
+  "confidence": 72.0,
+  "reasoning": [
+    "Historical data shows a strong upward trend with a 19.3% growth rate.",
+    "AI adoption in the sector is rising significantly, with a 24% increase in tool usage.",
+    "There is a clear shift from manual roles to AI-augmented specialist roles, with the latter growing by 16%.",
+    "The high job volatility suggests a rapid transformation in the types of roles required."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools across firms",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "negative_drivers": [
+    "Decline in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "High job volatility may lead to unpredictable employment shifts",
+    "The speed of transition from manual to specialist roles"
+  ],
+  "evidence_summary": "The industry is experiencing significant growth and a technological shift, characterized by increasing AI adoption and a transition from manual labor to specialized AI-augmented roles.",
+  "sources": [
+    {
+      "document": "medical_devices___equipments_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:37:27.983989Z",
+  "calibrated_probability": 75.0
+}

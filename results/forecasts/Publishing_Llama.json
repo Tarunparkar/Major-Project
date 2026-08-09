@@ -1,0 +1,33 @@
+{
+  "industry": "Publishing",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows an increasing growth rate of 14.9% in the Publishing industry, indicating a strong foundation for potential future growth.",
+    "The adoption of AI tools has increased by 27% across Publishing firms in India, suggesting a transformation towards more technology-augmented roles.",
+    "Demand for AI-augmented specialist roles has grown by 19%, while traditional manual roles have decreased, indicating a shift towards jobs that require working with AI."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and growth of AI-augmented specialist roles",
+    "Decline in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the industry, which could impact the stability of employment trends",
+    "Potential for unforeseen changes in technology adoption rates or industry demands"
+  ],
+  "evidence_summary": "The Publishing industry in India has seen growth, with increasing adoption of AI tools and a shift towards AI-augmented roles, despite high job volatility.",
+  "sources": [
+    {
+      "document": "publishing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:24:26.054757Z"
+}

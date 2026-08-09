@@ -1,0 +1,37 @@
+{
+  "industry": "Agriculture / Dairy",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical employment trend shows a stable pattern with a positive growth rate of 6.2%, indicating underlying demand growth in the industry.",
+    "Evidence of a 12% increase in precision agriculture and IoT adoption, alongside a 15% rise in AI data analyst roles, points to new job creation from technological transformation.",
+    "Manual harvesting labor demand fell by 4%, reflecting job displacement, but the magnitude relative to the overall growth and new roles is uncertain.",
+    "The net effect is likely positive due to the combination of high growth rate and emerging AI-related roles, but conflicting signals reduce confidence in the direction."
+  ],
+  "key_drivers": [
+    "Precision agriculture and IoT adoption increased by 12% in rural dairy and farming cooperatives, driving demand for skilled roles.",
+    "Agricultural AI data analyst roles rose by 15%, indicating new employment opportunities in data-driven farming.",
+    "Overall industry growth rate of 6.2% suggests positive employment momentum."
+  ],
+  "uncertainties": [
+    "The extent to which the 4% decline in manual harvesting labor is offset by the 15% increase in AI analyst roles is not quantified in absolute terms.",
+    "Adoption pace of AI technologies may slow or accelerate, affecting the balance between displacement and creation.",
+    "The time horizon to 2030 introduces uncertainty in how current trends will evolve."
+  ],
+  "evidence_summary": "The employment trend for Agriculture/Dairy shows stable historical growth with a 6.2% growth rate. Evidence indicates a 12% increase in AI adoption (precision agriculture/IoT) and a 15% rise in AI data analyst roles, alongside a 4% decline in manual harvesting labor demand. These mixed signals suggest a net positive but uncertain employment impact.",
+  "sources": [
+    {
+      "document": "agriculture___dairy_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:34:47.028630Z",
+  "calibrated_probability": 84.7
+}

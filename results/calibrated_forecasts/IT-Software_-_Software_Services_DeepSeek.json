@@ -1,0 +1,38 @@
+{
+  "industry": "IT-Software / Software Services",
+  "employment_direction": "Increase",
+  "probability": 72.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical employment trend in IT software services is increasing with an 18.5% growth rate and high job volatility.",
+    "Adoption of AI developer tools across software firms has increased by 42%, indicating a transformative shift.",
+    "Demand for manual QA testing dropped by 18%, while AI software engineering roles grew by 35%, suggesting a net positive shift in job types.",
+    "The overall net effect is likely an increase in employment because the growth in AI-related roles outpaces the decline in manual QA, but the base sizes of these roles are unknown.",
+    "High job volatility and limited evidence (only two data points) introduce uncertainty regarding the magnitude and direction of the net impact."
+  ],
+  "key_drivers": [
+    "Positive: 35% growth in AI software engineering roles and 42% increase in AI developer tools adoption.",
+    "Negative: 18% decline in demand for manual QA testing roles."
+  ],
+  "uncertainties": [
+    "The relative sizes of the growing and declining job categories are not provided, making it difficult to quantify net change.",
+    "The overall industry growth rate of 18.5% may be influenced by factors beyond AI adoption.",
+    "High job volatility implies that short-term fluctuations could alter the trajectory by 2030.",
+    "The evidence does not cover other segments of IT employment (e.g., non-AI roles, support functions) that might be affected."
+  ],
+  "evidence_summary": "The IT software services industry has a historical increasing trend. Evidence shows a 42% rise in AI developer tool adoption, a 35% increase in AI software engineering roles, and an 18% drop in manual QA testing. This suggests a transformation towards AI-driven roles, with net employment likely to increase, though uncertainty remains due to limited data and high volatility.",
+  "sources": [
+    {
+      "document": "it-software___software_services_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:04:10.877896Z",
+  "calibrated_probability": 87.77
+}

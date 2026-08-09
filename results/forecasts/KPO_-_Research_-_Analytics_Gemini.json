@@ -1,0 +1,37 @@
+{
+  "industry": "KPO / Research / Analytics",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a consistent increasing trajectory with a 6.1% growth rate.",
+    "Rapid adoption of AI tools (30% increase) is driving a shift toward high-value roles.",
+    "Significant growth in AI-augmented specialist roles (27%) outweighs the decline in manual roles (17%).",
+    "The industry is undergoing a structural transformation rather than a simple reduction in headcount."
+  ],
+  "key_drivers": [
+    "High demand for AI-augmented specialist roles",
+    "Increasing adoption of AI tools across firms"
+  ],
+  "negative_drivers": [
+    "Decline in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The rate at which manual roles are displaced versus the rate of specialist role creation",
+    "Medium job volatility in the historical data"
+  ],
+  "evidence_summary": "The industry shows an increasing historical trend with a 6.1% growth rate. While AI adoption is rising and manual roles are declining, there is a significant surge in demand for AI-augmented specialists, suggesting a shift in skill requirements rather than a net loss of employment.",
+  "sources": [
+    {
+      "document": "kpo___research___analytics_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:37:14.422942Z"
+}

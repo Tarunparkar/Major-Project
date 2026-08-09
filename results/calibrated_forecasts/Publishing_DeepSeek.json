@@ -1,0 +1,38 @@
+{
+  "industry": "Publishing",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical employment trend in publishing shows a 15.2% increase over the observation period (Mar-2022 to Mar-2026), indicating a baseline of growth.",
+    "AI tools adoption across publishing firms increased by 23%, suggesting expanding demand for technology-integrated roles.",
+    "Demand for AI-augmented specialist roles grew by 19%, while traditional manual roles declined by 15%, implying a net positive shift if specialist roles have a comparable or growing base.",
+    "High job volatility signals ongoing transformation, but the overall direction remains upward based on the historical trend and specialist role growth.",
+    "The lack of absolute employment numbers for manual versus specialist roles introduces uncertainty about the net magnitude of change."
+  ],
+  "key_drivers": [
+    "Positive: 23% increase in AI tools adoption driving demand for new skill sets.",
+    "Positive: 19% growth in demand for AI-augmented specialist roles.",
+    "Negative: 15% decline in demand for traditional manual roles."
+  ],
+  "uncertainties": [
+    "Relative sizes of manual and specialist role bases are unknown, making net employment impact unclear.",
+    "High job volatility may indicate rapid shifts that could reverse or accelerate by 2030.",
+    "Long-term adoption of AI may further automate tasks, potentially reducing overall headcount beyond the observed period."
+  ],
+  "evidence_summary": "Historical employment in publishing increased by 15.2% from 2022 to 2026. Recent evidence shows a 23% rise in AI tool adoption, a 19% increase in demand for AI-augmented specialist roles, and a 15% drop in traditional manual roles, indicating a transformation toward AI-integrated jobs.",
+  "sources": [
+    {
+      "document": "publishing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:27:53.161034Z",
+  "calibrated_probability": 84.7
+}

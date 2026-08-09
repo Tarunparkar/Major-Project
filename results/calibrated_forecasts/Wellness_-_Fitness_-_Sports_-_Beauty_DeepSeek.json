@@ -1,0 +1,40 @@
+{
+  "industry": "Wellness / Fitness / Sports / Beauty",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical employment trend is stable with low volatility, providing a solid baseline for modest growth.",
+    "Adoption of AI tools across firms in this industry increased by 25%, signaling investment in technology that can expand services and create new roles.",
+    "Demand for traditional manual roles dropped by 25%, but demand for AI-augmented specialist roles grew by 43%, indicating a net positive shift in employment composition.",
+    "The net effect of a 25% decline in manual jobs and a 43% growth in specialist roles suggests overall employment demand is likely to increase, albeit with significant job transformation.",
+    "The observed job volatility is low, reducing the risk of sharp reversals in the predicted direction by 2030."
+  ],
+  "key_drivers": [
+    "Rapid AI adoption (25% increase) enabling new specialized services and efficiency gains.",
+    "Strong growth (43%) in demand for AI-augmented specialist roles, offsetting declines in manual roles."
+  ],
+  "negative_drivers": [
+    "25% drop in demand for traditional manual roles, which may not be fully replaced by specialist hires."
+  ],
+  "uncertainties": [
+    "The extent to which displaced manual workers can reskill into AI-augmented roles is unknown.",
+    "The balance between automation and human augmentation may shift over time, altering net employment impact.",
+    "Long-term adoption rates and consumer acceptance of AI in wellness and beauty services remain uncertain beyond current evidence."
+  ],
+  "evidence_summary": "The industry has a stable historical employment trend. Recent evidence shows a 25% increase in AI tool adoption, a 25% decline in manual roles, but a 43% surge in AI-augmented specialist roles\u2014suggesting net employment growth driven by technological transformation.",
+  "sources": [
+    {
+      "document": "wellness___fitness___sports___beauty_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:30:50.503447Z",
+  "calibrated_probability": 86.98
+}

@@ -1,0 +1,36 @@
+{
+  "industry": "Legal",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a moderate increase in employment with a 9.1% growth rate.",
+    "AI adoption in contract review and document discovery is driving a shift toward specialized roles like legal tech compliance consultants.",
+    "While manual document review roles for junior paralegals are declining, the overall industry job volume has shown an upward trend.",
+    "The emergence of new tech-centric legal roles compensates for the displacement of traditional manual roles."
+  ],
+  "key_drivers": [
+    "Growth in legal tech compliance consulting roles",
+    "Increasing adoption of AI-driven contract review and discovery tools",
+    "Decline in manual document review roles for junior paralegals"
+  ],
+  "uncertainties": [
+    "The rate at which AI adoption will offset the decline in traditional paralegal roles",
+    "The speed of transformation from manual roles to tech-specialized roles"
+  ],
+  "evidence_summary": "The legal industry in India shows a historical upward trend in employment, though AI is causing a structural shift by reducing manual paralegal roles while increasing demand for legal tech compliance specialists.",
+  "sources": [
+    {
+      "document": "legal_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:08:41.184346Z",
+  "calibrated_probability": 75.0
+}

@@ -1,0 +1,36 @@
+{
+  "industry": "Legal",
+  "employment_direction": "Increase",
+  "probability": 72.0,
+  "confidence": 75.0,
+  "reasoning": [
+    "AI legal contract review and document discovery tools adoption grew by 27% in Indian corporate law firms, indicating rising AI integration.",
+    "Junior paralegal manual document review roles declined by 15%, showing displacement of routine tasks due to AI.",
+    "Legal tech compliance consultant roles rose by 22%, reflecting growth in new AI‑related positions.",
+    "Historical employment trend for the legal sector shows a moderate increase of 9.1% over the observation period.",
+    "Overall job volatility is low, suggesting a stable baseline from which changes can be assessed."
+  ],
+  "key_drivers": [
+    "AI adoption creating demand for legal tech compliance consultants and other tech‑enabled roles.",
+    "Automation of manual document review reducing demand for junior paralegal positions."
+  ],
+  "uncertainties": [
+    "The speed at which AI tools will be adopted across all law firm sizes and practice areas is unclear.",
+    "Potential for further automation beyond current contract review and discovery tools could affect additional roles.",
+    "Limited evidence on how AI impacts senior lawyers, litigation, and advisory functions."
+  ],
+  "evidence_summary": "AI tool adoption in Indian corporate law firms increased 27%; junior paralegal manual review jobs fell 15% while legal tech compliance consultant jobs rose 22%; the legal sector overall has shown a moderate 9.1% employment increase with low volatility.",
+  "sources": [
+    {
+      "document": "legal_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:50:51.838681Z"
+}

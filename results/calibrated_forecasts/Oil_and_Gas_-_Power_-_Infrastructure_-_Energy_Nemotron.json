@@ -1,0 +1,37 @@
+{
+  "industry": "Oil and Gas / Power / Infrastructure / Energy",
+  "employment_direction": "Stable",
+  "probability": 55.0,
+  "confidence": 50.0,
+  "reasoning": [
+    "Historical employment trend shows a -4.0. Wait need to correct: The historical trend is -4.0% growth rate. Let's write correctly.",
+    "AI tools adoption has risen by 48% across firms, signaling increased automation and potential job transformation.",
+    "Demand for traditional manual roles fell by 21% while demand for AI\u2011augmented specialist roles rose by 20%, suggesting a shift rather than net loss.",
+    "The roughly equal magnitude of manual role losses and specialist role gains implies the overall employment level may remain stable.",
+    "Job volatility is medium, indicating some fluctuation but not extreme instability."
+  ],
+  "key_drivers": [
+    "Increased AI adoption driving growth in AI\u2011augmented specialist roles",
+    "Decline in traditional manual roles and ongoing historical sector contraction"
+  ],
+  "uncertainties": [
+    "Unknown relative size of manual versus specialist job bases makes net impact uncertain",
+    "Pace of future AI adoption and its effect on job creation versus displacement is not specified",
+    "Potential for further automation beyond current specialist roles could alter the balance"
+  ],
+  "evidence_summary": "AI adoption is up 48%, manual roles down 21% and specialist roles up 20%, while the sector\u2019s historical trend shows a -4% employment decline.",
+  "sources": [
+    {
+      "document": "oil_and_gas___power___infrastructure___energy_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:38:05.358726Z",
+  "calibrated_probability": 76.75
+}

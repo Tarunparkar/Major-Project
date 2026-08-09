@@ -1,0 +1,37 @@
+{
+  "industry": "Chemicals / PetroChemical / Plastic / Rubber",
+  "employment_direction": "Stable",
+  "probability": 65.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "The historical trend shows a declining job count with a negative growth rate of 7.5%.",
+    "Rapid AI adoption (43% increase) is driving a significant shift from manual roles to specialist roles.",
+    "The decline in manual roles (-23%) is being countered by growth in AI-augmented specialist roles (+25%).",
+    "The net impact is a structural transformation where job losses in traditional sectors are offset by gains in technical sectors, leading to a stable overall headcount."
+  ],
+  "key_drivers": [
+    "High adoption rate of AI tools across firms",
+    "Increased demand for AI-augmented specialist roles"
+  ],
+  "negative_drivers": [
+    "Significant drop in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The net balance between manual role displacement and specialist role creation is highly dependent on the speed of workforce retraining.",
+    "The historical downward trend in employment may continue to exert downward pressure despite AI-driven growth."
+  ],
+  "evidence_summary": "The industry is experiencing a structural shift where traditional manual roles are declining, but this is being offset by a surge in demand for AI-augmented specialists, occurring alongside a general historical decline in total employment.",
+  "sources": [
+    {
+      "document": "chemicals___petrochemical___plastic___rubber_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:08:55.428254Z"
+}

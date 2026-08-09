@@ -1,0 +1,35 @@
+{
+  "industry": "Mining",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption across Mining firms increased by 52%, signaling growing integration of AI into operations.",
+    "Demand for AI-augmented specialist roles grew by 18%, indicating a positive shift in employment for professionals.",
+    "Traditional manual roles declined by 6%, but these are not professional roles, so the net effect on professionals is likely positive.",
+    "Historical employment trend shows a decrease of 8.4% overall, but this may be driven by non-professional roles and does not directly contradict the specialist growth."
+  ],
+  "key_drivers": [
+    "Increased AI adoption driving demand for AI-augmented specialist roles.",
+    "Shift from manual to technology-enabled roles creating new professional opportunities."
+  ],
+  "uncertainties": [
+    "The base numbers for manual and specialist roles are not provided, making it difficult to quantify net employment change.",
+    "The overall industry trend of declining employment may still affect professional roles indirectly.",
+    "The evidence does not specify the time frame for the 18% growth in specialist roles or its sustainability until 2030."
+  ],
+  "evidence_summary": "AI adoption in Mining firms has risen sharply, with a 52% increase in tools usage, leading to a 6% drop in manual roles but an 18% rise in demand for AI-augmented specialist roles, suggesting a net positive impact on professional employment.",
+  "sources": [
+    {
+      "document": "mining_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:26:56.144328Z"
+}

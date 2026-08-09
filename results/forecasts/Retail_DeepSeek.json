@@ -1,0 +1,35 @@
+{
+  "industry": "Retail",
+  "employment_direction": "Increase",
+  "probability": 60.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "Employment trend shows increasing jobs with a 12.9% growth rate over the observation period, suggesting underlying demand.",
+    "AI tools adoption in Retail firms increased by 52%, indicating investment in technology that can create new specialized roles.",
+    "Demand for AI-augmented specialist roles grew by 43%, directly supporting net employment growth in transformed positions.",
+    "Traditional manual roles dropped by 7%, but the 43% increase in specialist roles more than offsets this decline in magnitude.",
+    "High volatility and the displacement of manual roles create uncertainty, but the net effect based on provided numbers points toward overall job increase."
+  ],
+  "key_drivers": [
+    "52% increase in AI tools adoption across Retail firms driving demand for specialists",
+    "43% growth in demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "High job volatility during the observation period makes future trends less stable",
+    "Balance between displacement of manual roles and creation of specialist roles is not quantified in absolute job numbers"
+  ],
+  "evidence_summary": "Historical employment in retail is increasing (12.9% growth) with high volatility. AI adoption surged 52%, manual roles declined 7%, but specialist roles grew 43%, suggesting net positive transformation demand.",
+  "sources": [
+    {
+      "document": "retail_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:10:14.512026Z"
+}

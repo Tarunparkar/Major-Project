@@ -1,0 +1,38 @@
+{
+  "industry": "Legal",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "AI contract review tools grew 27% in corporate law firms, indicating expanding demand for tech\u2011enabled legal services.",
+    "Junior paralegal roles declined 15% while legal tech compliance consultants rose 22%, showing a shift rather than a total loss of jobs.",
+    "Historical trend shows a 9.1% growth rate and low volatility, supporting a net positive trajectory.",
+    "The rise in new compliance roles offsets the decline in manual review positions, suggesting overall employment will rise.",
+    "The moderate increase in jobs (950 vs. 910 average) over four years signals a sustained upward trend.",
+    ""
+  ],
+  "key_drivers": [
+    "Positive: Adoption of AI tools, growth of legal tech compliance consultants",
+    "Negative: Decline in junior paralegal manual review roles, potential displacement by AI"
+  ],
+  "uncertainties": [
+    "Extent of AI penetration beyond corporate law firms",
+    "Speed of skill adaptation among legal professionals",
+    "Regulatory or policy changes affecting legal tech deployment"
+  ],
+  "evidence_summary": "AI tools adoption is rising, manual paralegal roles are shrinking, but new tech\u2011focused legal roles are expanding, pointing to a net increase in legal employment.",
+  "sources": [
+    {
+      "document": "legal_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:38:35.346378Z",
+  "calibrated_probability": 86.12
+}

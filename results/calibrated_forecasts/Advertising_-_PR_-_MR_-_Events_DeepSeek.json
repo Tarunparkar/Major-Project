@@ -1,0 +1,36 @@
+{
+  "industry": "Advertising / PR / MR / Events",
+  "employment_direction": "Decrease",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical employment trend shows a decreasing pattern with a -7.2% growth rate over the observation period (Mar-2022 to Mar-2026).",
+    "AI tools adoption increased by 23% across firms, indicating automation and potential displacement of traditional roles.",
+    "Demand for traditional manual roles dropped by 24%, while AI-augmented specialist roles grew by 20%, but the net effect is likely negative given the larger base of traditional roles.",
+    "The shift from manual to AI-augmented roles suggests overall employment demand will continue to decline as automation reduces the need for human labor in traditional tasks."
+  ],
+  "key_drivers": [
+    "Growth in demand for AI-augmented specialist roles (20% increase) provides some positive offset.",
+    "Decline in traditional manual roles (24% drop) and widespread AI adoption (23% increase) drive net employment reduction."
+  ],
+  "uncertainties": [
+    "The relative sizes of traditional versus AI-augmented role categories are not provided, making it difficult to precisely quantify net change.",
+    "The pace of AI adoption and potential emergence of entirely new job categories could alter the net direction.",
+    "The observation period ends in 2026, and extrapolation to 2030 introduces additional uncertainty."
+  ],
+  "evidence_summary": "Historical employment in Advertising/PR/MR/Events is decreasing (-7.2% growth rate). AI tools adoption rose 23%, traditional manual roles fell 24%, and AI-augmented specialist roles rose 20%, indicating a transformation that likely reduces total employment demand.",
+  "sources": [
+    {
+      "document": "advertising___pr___mr___events_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:11:54.708585Z",
+  "calibrated_probability": 86.98
+}

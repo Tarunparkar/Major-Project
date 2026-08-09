@@ -1,0 +1,35 @@
+{
+  "industry": "Steel",
+  "employment_direction": "Increase",
+  "probability": 78.0,
+  "confidence": 72.0,
+  "reasoning": [
+    "Historical employment in the steel sector has been increasing at 15.1% over the observed period.",
+    "AI tool adoption across Indian steel firms has risen by 46%, indicating strong technological integration.",
+    "Demand for AI‑augmented specialist roles grew by 34% while traditional manual roles fell by 15%, suggesting a shift toward higher‑skill positions.",
+    "Overall job volatility is high, which introduces uncertainty about the stability of these trends.",
+    "If the growth in specialist roles outweighs the decline in manual positions, net employment demand is likely to rise."
+  ],
+  "key_drivers": [
+    "Increased AI adoption (46%) and growth in AI‑augmented specialist roles (+34%) combined with historical job growth (+15.1%)",
+    "Decline in traditional manual roles (‑15%) and high job volatility"
+  ],
+  "uncertainties": [
+    "Unclear ratio of manual to specialist jobs makes the net effect uncertain",
+    "High job volatility could disrupt the continuation of current trends"
+  ],
+  "evidence_summary": "AI adoption is rising sharply in Indian steel firms, driving growth in AI‑augmented specialist roles while reducing demand for traditional manual work; overall steel employment has been trending upward but with high volatility.",
+  "sources": [
+    {
+      "document": "steel_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:24:52.597488Z"
+}

@@ -1,0 +1,35 @@
+{
+  "industry": "Banking / Financial Services / Broking",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical data shows a strong increasing trend in employment with a 14.3% growth rate.",
+    "AI adoption in risk assessment and fraud detection is significantly increasing demand for specialized roles.",
+    "There is a clear structural shift from manual transaction roles to quantitative AI-driven analytical roles.",
+    "The surge in quantitative AI risk analyst roles (33%) outweighs the decline in manual teller roles (12%)."
+  ],
+  "key_drivers": [
+    "Increased adoption of algorithmic risk assessment and AI fraud detection",
+    "High demand for quantitative AI risk analysts",
+    "Displacement of manual branch teller roles due to automation"
+  ],
+  "uncertainties": [
+    "The rate of job displacement in manual roles versus the rate of new role creation",
+    "Volatility in job market trends as indicated by medium job volatility"
+  ],
+  "evidence_summary": "The industry is experiencing a transition where manual transaction roles are declining, but demand for high-skill AI-related analytical roles is surging, all within a broader historical context of increasing employment growth.",
+  "sources": [
+    {
+      "document": "banking___financial_services___broking_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:00:03.615130Z"
+}

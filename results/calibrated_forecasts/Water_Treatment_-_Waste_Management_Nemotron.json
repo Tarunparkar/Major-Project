@@ -1,0 +1,37 @@
+{
+  "industry": "Water Treatment / Waste Management",
+  "employment_direction": "Decrease",
+  "probability": 68.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical data shows a decreasing employment trend with a -4.3% growth rate.",
+    "AI tools adoption rose by 28% across Water Treatment / Waste Management firms in India.",
+    "Demand for traditional manual roles declined by 29% while demand for AI-augmented specialist roles increased by 24%.",
+    "The simultaneous decline in manual roles and growth in specialist roles suggests a net shift that may reduce overall employment.",
+    "Given the decreasing trend and AI-driven displacement, the net employment direction is likely to decrease by 2030."
+  ],
+  "key_drivers": [
+    "Growth in AI-augmented specialist roles and increased AI adoption creating new skill demands.",
+    "Decline in traditional manual roles due to automation and overall decreasing employment trend."
+  ],
+  "uncertainties": [
+    "Unclear proportion of manual vs specialist roles in the current workforce.",
+    "Future pace of AI adoption beyond the observed period may alter net impact.",
+    "Potential emergence of new AI-related job categories not captured in the data."
+  ],
+  "evidence_summary": "AI adoption is rising, manual roles are falling, and specialist AI-augmented roles are growing, while overall employment has been decreasing.",
+  "sources": [
+    {
+      "document": "water_treatment___waste_management_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:25:42.417378Z",
+  "calibrated_probability": 85.56
+}

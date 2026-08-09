@@ -1,0 +1,34 @@
+{
+  "industry": "Office Equipment / Automation",
+  "employment_direction": "Decrease",
+  "probability": 85.0,
+  "confidence": 80.0,
+  "reasoning": [
+    "Historical data shows a significant downward trend with a growth rate of -11.2%.",
+    "The adoption of paperless systems and AI document classification has increased by 52%, reducing the need for traditional equipment.",
+    "Manual roles such as filing clerks and traditional technicians have seen a substantial decline of 34%.",
+    "Growth in new roles like IT cloud maintenance (8%) is insufficient to offset the losses in traditional office equipment roles."
+  ],
+  "key_drivers": [
+    "Increased adoption of cloud paperless systems and AI document classification",
+    "Decline in traditional office equipment technician and manual filing clerk roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the sector",
+    "Slow growth rate of new IT cloud maintenance roles compared to the decline in traditional roles"
+  ],
+  "evidence_summary": "The industry is experiencing a significant decline driven by a shift toward paperless, AI-driven document classification, resulting in a sharp decrease in traditional technician and clerical roles that is not being fully compensated by new IT roles.",
+  "sources": [
+    {
+      "document": "office_equipment___automation_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:07:32.955541Z"
+}

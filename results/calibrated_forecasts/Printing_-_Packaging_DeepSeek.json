@@ -1,0 +1,36 @@
+{
+  "industry": "Printing / Packaging",
+  "employment_direction": "Decrease",
+  "probability": 85.0,
+  "confidence": 75.0,
+  "reasoning": [
+    "Historical employment trend shows a decreasing trajectory with a growth rate of -8.4% and high volatility.",
+    "Demand for manual print press operators and packaging sorting workers dropped by 38%, while AI technician roles grew only 5%.",
+    "Adoption of AI software increased by 45%, but the resulting job creation in new roles is minimal compared to the decline in manual jobs.",
+    "The net effect of automation and digital transformation is a significant reduction in overall employment demand in the industry."
+  ],
+  "key_drivers": [
+    "AI adoption creates limited new roles for automated workflow technicians (5% growth).",
+    "Rising automation and digital publishing reduce demand for manual press operators and sorting workers by 38%."
+  ],
+  "uncertainties": [
+    "The observation period ends in 2026; longer-term trends beyond that are uncertain.",
+    "The growth rate of AI technician roles may accelerate after 2026, but current evidence shows minimal increase.",
+    "High volatility in job numbers could indicate temporary fluctuations, but the overall direction is downward."
+  ],
+  "evidence_summary": "Employment in the printing/packaging industry is declining historically, with a -8.4% growth rate. AI adoption is rising sharply (45% increase in software use), but corresponding job creation in technician roles is very small (5% growth) while manual jobs are plummeting (38% drop). This indicates a net decrease in employment demand.",
+  "sources": [
+    {
+      "document": "printing___packaging_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:16:10.880536Z",
+  "calibrated_probability": 91.63
+}

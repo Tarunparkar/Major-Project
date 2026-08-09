@@ -1,0 +1,35 @@
+{
+  "industry": "NGO / Social Services",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a consistent upward trajectory in employment with a 4.9% growth rate.",
+    "Rapid adoption of AI tools (50% increase) is driving a shift toward specialized roles.",
+    "Growth in AI-augmented specialist roles (20%) is offsetting the decline in manual roles (23%).",
+    "The overall job volume is trending upwards from an average of 1078 to 1149."
+  ],
+  "key_drivers": [
+    "High adoption rate of AI tools within the sector",
+    "Rising demand for AI-augmented specialist roles",
+    "Decreasing demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The net impact depends on whether specialist role growth can fully compensate for manual role displacement",
+    "Medium job volatility suggests potential fluctuations in employment levels"
+  ],
+  "evidence_summary": "The sector is experiencing an increase in employment and a significant technological shift, where AI adoption is transforming the workforce from manual roles to specialized, AI-augmented positions.",
+  "sources": [
+    {
+      "document": "ngo___social_services_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:06:03.332422Z"
+}

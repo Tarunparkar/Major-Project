@@ -1,0 +1,36 @@
+{
+  "industry": "Printing / Packaging",
+  "employment_direction": "Decrease",
+  "probability": 68.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical employment trend shows a decreasing pattern with an -8.4% growth rate.",
+    "AI automated packaging layout software adoption increased by 45% in commercial printing firms.",
+    "Demand for manual print press operators and packaging sorting workers fell by 38%.",
+    "AI automated workflow technician roles grew only by 5%, indicating limited job creation relative to losses."
+  ],
+  "key_drivers": [
+    "AI adoption and digital publishing creating new technician roles.",
+    "Automation displacing manual print press and packaging sorting workers faster than new AI roles are added."
+  ],
+  "uncertainties": [
+    "Evidence based on limited documents may not capture full industry dynamics.",
+    "Potential for worker reskilling or new AI\u2011enabled roles not reflected in the data.",
+    "High job volatility suggests future trends could shift unexpectedly."
+  ],
+  "evidence_summary": "AI adoption is rising sharply, but manual job demand is dropping significantly while growth in AI technician roles remains modest, pointing to a net employment decline.",
+  "sources": [
+    {
+      "document": "printing___packaging_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:50:28.054657Z",
+  "calibrated_probability": 85.56
+}

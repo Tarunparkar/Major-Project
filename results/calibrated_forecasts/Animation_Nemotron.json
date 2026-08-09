@@ -1,0 +1,36 @@
+{
+  "industry": "Animation",
+  "employment_direction": "Increase",
+  "probability": 76.0,
+  "confidence": 68.0,
+  "reasoning": [
+    "Historical employment trend shows increasing growth at 15.6% over Mar-2022 to Mar-2026.",
+    "AI tools adoption across Animation firms in India rose by 35%, indicating strong technology integration.",
+    "Demand for AI-augmented specialist roles grew by 28% while traditional manual roles fell by 26%, suggesting a shift toward higher\u2011skill positions.",
+    "High job volatility indicates uncertainty but the net specialist growth outweighs the decline in manual roles."
+  ],
+  "key_drivers": [
+    "Positive: Rising AI tools adoption (35% increase) and growing demand for AI\u2011augmented specialist roles (+28%) alongside historical sector growth (+15.6%).",
+    "Negative: Declining demand for traditional manual roles (\u201126%) and high employment volatility."
+  ],
+  "uncertainties": [
+    "The balance between AI\u2011driven augmentation versus full automation remains unclear.",
+    "Skill transition challenges could limit uptake of new specialist roles.",
+    "External economic factors could affect overall industry growth beyond AI impacts."
+  ],
+  "evidence_summary": "AI adoption is accelerating in India's animation sector, shifting demand from manual to AI\u2011augmented roles while overall employment continues to rise.",
+  "sources": [
+    {
+      "document": "animation_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:58:10.399724Z",
+  "calibrated_probability": 88.96
+}

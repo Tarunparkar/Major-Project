@@ -1,0 +1,36 @@
+{
+  "industry": "Security / Law Enforcement",
+  "employment_direction": "Stable",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a stable industry with low job volatility and minimal growth.",
+    "Automation in surveillance and biometrics is displacing traditional manual guard roles.",
+    "The shift toward AI video monitoring is creating new specialized roles, offsetting some manual labor losses.",
+    "The net impact appears to be a structural transformation rather than a significant change in total employment volume."
+  ],
+  "key_drivers": [
+    "Growth in remote AI video monitoring specialist roles",
+    "Adoption of computer vision and automated biometric access control",
+    "Decreased demand for manual on-site security guard shifts"
+  ],
+  "uncertainties": [
+    "The rate at which AI technology will replace remaining manual roles versus creating new technical roles",
+    "The scale of the transition from manual to remote monitoring roles"
+  ],
+  "evidence_summary": "The industry is currently stable with low volatility. While AI-driven surveillance and biometrics are increasing, leading to a decline in manual guard shifts, there is a corresponding rise in specialized remote monitoring roles.",
+  "sources": [
+    {
+      "document": "security___law_enforcement_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:13:32.784082Z",
+  "calibrated_probability": 75.0
+}

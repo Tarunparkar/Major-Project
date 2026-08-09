@@ -1,0 +1,36 @@
+{
+  "industry": "Insurance",
+  "employment_direction": "Stable",
+  "probability": 65.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a decreasing employment rate of -7.8%, indicating a structural decline in traditional roles.",
+    "There is a significant shift in demand from manual roles toward AI-augmented specialist roles, which grew by 17%.",
+    "The 21% increase in AI tool adoption suggests a rapid transformation of the workforce rather than simple growth or decline.",
+    "The net impact is a tension between declining manual job demand and rising demand for specialized technical roles."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools across Indian insurance firms",
+    "High demand for AI-augmented specialist roles",
+    "Decreasing demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The net balance between manual job loss and specialist job creation is not explicitly quantified",
+    "The rate of AI adoption may outpace the speed of workforce retraining"
+  ],
+  "evidence_summary": "The industry is experiencing a structural shift where traditional manual roles are declining, but demand for AI-augmented specialists is rising significantly amidst high AI tool adoption.",
+  "sources": [
+    {
+      "document": "insurance_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:00:21.884921Z",
+  "calibrated_probability": 75.0
+}

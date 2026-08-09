@@ -1,0 +1,34 @@
+{
+  "industry": "Auto / Auto Ancillary",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The adoption of AI tools across Auto / Auto Ancillary firms in India has increased by 14%, indicating a potential shift towards more technology-driven roles.",
+    "Demand for AI-augmented specialist roles has grown by 28%, suggesting a positive impact on employment for professionals with skills adapted to AI technologies.",
+    "Despite a historical decreasing trend in employment with a growth rate of -7.0%, the growth in AI-augmented roles may offset traditional job losses, potentially leading to an overall increase in employment."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools",
+    "Growth in demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "The historical decreasing trend in employment may continue if AI adoption primarily displaces traditional jobs without creating sufficient new roles.",
+    "Insufficient data on how deeply AI will penetrate the industry and its overall impact on job creation versus displacement."
+  ],
+  "evidence_summary": "Evidence suggests a shift towards AI-driven technologies in the Auto / Auto Ancillary industry, with potential for job growth in AI-augmented roles.",
+  "sources": [
+    {
+      "document": "auto___auto_ancillary_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:10:39.834624Z",
+  "calibrated_probability": 79.17
+}

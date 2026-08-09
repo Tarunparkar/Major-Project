@@ -1,0 +1,33 @@
+{
+  "industry": "Consumer Durables",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "AI tools adoption rose 35%, indicating a strong shift toward automation and new skill sets",
+    "Demand for manual roles fell 26% while AI\u2011augmented specialist roles grew 40%, suggesting a net positive shift in employment categories",
+    "The industry\u2019s historical growth rate of 18.4% and high job volatility imply that new roles are likely to emerge to replace displaced ones"
+  ],
+  "key_drivers": [
+    "Positive: Rising demand for AI\u2011augmented specialists, continued industry growth",
+    "Negative: Displacement of traditional manual roles"
+  ],
+  "uncertainties": [
+    "Speed and depth of AI adoption across firms, availability of skilled talent, potential regulatory constraints on automation"
+  ],
+  "evidence_summary": "AI adoption increased 35%; manual roles declined 26%; AI\u2011augmented specialist roles grew 40%",
+  "sources": [
+    {
+      "document": "consumer_durables_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:43:11.445629Z",
+  "calibrated_probability": 84.79
+}

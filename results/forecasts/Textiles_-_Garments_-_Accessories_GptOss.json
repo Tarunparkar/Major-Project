@@ -1,0 +1,35 @@
+{
+  "industry": "Textiles / Garments / Accessories",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical trend shows a 7.2% growth rate and medium job volatility, indicating a resilient labor market.",
+    "AI tools adoption rose 20%, suggesting firms are investing in technology to enhance productivity.",
+    "Demand for manual roles fell 7% while AI‑augmented specialist roles grew 29%, indicating a shift rather than a net loss of jobs.",
+    "The net effect is a transformation that expands specialized positions, supporting overall employment growth.",
+    "The medium volatility and limited evidence introduce uncertainty, but the positive shift outweighs the displacement risk."
+  ],
+  "key_drivers": [
+    "Positive: Increased AI adoption, growth of AI‑augmented specialist roles",
+    "Negative: Decline in traditional manual roles"
+  ],
+  "uncertainties": [
+    "Limited data on long‑term adoption rates and skill transferability",
+    "Medium volatility could amplify short‑term job fluctuations"
+  ],
+  "evidence_summary": "AI adoption up 20%; manual roles down 7%; specialist roles up 29%.",
+  "sources": [
+    {
+      "document": "textiles___garments___accessories_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:40:00.850673Z"
+}

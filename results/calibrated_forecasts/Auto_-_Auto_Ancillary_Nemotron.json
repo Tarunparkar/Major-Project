@@ -1,0 +1,36 @@
+{
+  "industry": "Auto / Auto Ancillary",
+  "employment_direction": "Stable",
+  "probability": 55.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "Historical employment in Auto/Auto Ancillary in India showed an increasing trend with a 12.7% growth rate over Mar-2022 to Mar-2026.",
+    "AI tools adoption increased by 26% across firms in the sector, indicating growing integration of AI technologies.",
+    "Demand for traditional manual roles decreased by 30% while demand for AI\u2011augmented specialist roles increased by 29%, suggesting a shift in job composition.",
+    "The near\u2011offsetting changes in manual (\u201130%) and specialist (+29%) roles imply limited net employment change from AI\u2011driven substitution.",
+    "High job volatility in the sector adds uncertainty to projecting future employment trends."
+  ],
+  "key_drivers": [
+    "Historical increasing employment trend; growth in AI\u2011augmented specialist roles due to AI adoption.",
+    "Decline in traditional manual roles as AI automates routine tasks."
+  ],
+  "uncertainties": [
+    "Unclear relative size of manual versus specialist roles, making net impact ambiguous.",
+    "Future pace of AI adoption and potential for new job creation beyond current specialist roles."
+  ],
+  "evidence_summary": "AI tools adoption rose 26%, manual role demand fell 30% and AI\u2011augmented specialist role demand grew 29%, while the sector\u2019s employment historically increased 12.7% over the observed period.",
+  "sources": [
+    {
+      "document": "auto___auto_ancillary_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:39:01.402153Z",
+  "calibrated_probability": 76.75
+}

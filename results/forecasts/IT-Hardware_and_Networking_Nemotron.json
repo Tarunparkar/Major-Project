@@ -1,0 +1,36 @@
+{
+  "industry": "IT-Hardware & Networking",
+  "employment_direction": "Increase",
+  "probability": 78.0,
+  "confidence": 75.0,
+  "reasoning": [
+    "AI tools adoption increased by 39% across firms, indicating strong technology uptake.",
+    "Demand for AI-augmented specialist roles grew by 30% while traditional manual roles fell by 8%.",
+    "Historical industry trend shows a 10.4% increase in employment demand.",
+    "The growth in specialist roles likely outweighs losses in manual roles, suggesting net job creation.",
+    "Medium job volatility suggests some uncertainty in short-term fluctuations."
+  ],
+  "key_drivers": [
+    "Positive: Rising AI adoption (39%) and growth in AI-augmented specialist roles (+30%); overall industry growth trend (+10.4%).",
+    "Negative: Decline in traditional manual roles (-8%) due to automation."
+  ],
+  "uncertainties": [
+    "Whether AI adoption will lead to net job creation or displacement over the longer term.",
+    "Speed of workforce reskilling to fill new specialist roles.",
+    "Medium job volatility may cause fluctuations that obscure long-term trend."
+  ],
+  "evidence_summary": "AI adoption rose 39% in IT-Hardware & Networking firms, with traditional manual roles down 8% and AI-augmented specialist roles up 30%, set against a historical 10.4% industry employment increase.",
+  "sources": [
+    {
+      "document": "it-hardware_and_networking_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:42:49.327108Z"
+}

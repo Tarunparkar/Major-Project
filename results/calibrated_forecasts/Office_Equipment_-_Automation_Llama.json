@@ -1,0 +1,34 @@
+{
+  "industry": "Office Equipment / Automation",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 60.0,
+  "reasoning": [
+    "The historical trend in the Office Equipment / Automation industry shows a decreasing employment rate, with an 11.2% decline, indicating a potential ongoing downward trajectory.",
+    "The adoption of cloud paperless systems and AI document classification has increased significantly, which could lead to further automation of office tasks and reduced demand for traditional office equipment technicians and manual filing clerks.",
+    "The rise in IT cloud maintenance roles is not sufficient to offset the decline in traditional roles, suggesting a net loss of jobs in the industry."
+  ],
+  "key_drivers": [
+    "Negative: Increased adoption of automation technologies, such as cloud paperless systems and AI document classification",
+    "Negative: Insufficient growth in new roles, such as IT cloud maintenance, to replace traditional jobs"
+  ],
+  "uncertainties": [
+    "The pace and extent of automation adoption in the industry, which could influence the rate of job displacement",
+    "The potential for new job creation in areas related to AI and automation that are not yet evident"
+  ],
+  "evidence_summary": "The industry is experiencing a decline in employment, driven by the adoption of automation technologies and insufficient growth in new roles, leading to a likely decrease in employment demand by 2030.",
+  "sources": [
+    {
+      "document": "office_equipment___automation_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:15:12.270008Z",
+  "calibrated_probability": 79.17
+}

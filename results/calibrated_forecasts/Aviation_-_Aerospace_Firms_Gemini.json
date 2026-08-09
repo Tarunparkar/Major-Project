@@ -1,0 +1,36 @@
+{
+  "industry": "Aviation / Aerospace Firms",
+  "employment_direction": "Stable",
+  "probability": 65.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical data shows a slight downward trend in total employment with a growth rate of -4.8%.",
+    "There is a significant shift in job composition, with manual roles declining by 23% while AI-augmented specialist roles increase by 34%.",
+    "The 16% increase in AI tool adoption suggests a structural transformation rather than pure growth or decline.",
+    "The net impact is a tension between decreasing traditional roles and increasing specialized technical roles."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools (16% increase)",
+    "High demand for AI-augmented specialist roles (+34%)",
+    "Decline in demand for traditional manual roles (-23%)"
+  ],
+  "uncertainties": [
+    "The net effect of specialist growth versus manual role decline on total headcount is not explicitly quantified",
+    "The historical decreasing trend may continue or stabilize depending on the speed of AI integration"
+  ],
+  "evidence_summary": "The industry is undergoing a structural shift where AI adoption is driving a transition from manual labor to specialized AI-augmented roles, offsetting historical employment declines.",
+  "sources": [
+    {
+      "document": "aviation___aerospace_firms_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:35:08.588491Z",
+  "calibrated_probability": 75.0
+}

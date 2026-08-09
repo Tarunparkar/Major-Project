@@ -1,0 +1,37 @@
+{
+  "industry": "Medical Devices / Equipments",
+  "employment_direction": "Increase",
+  "probability": 78.0,
+  "confidence": 72.0,
+  "reasoning": [
+    "AI tools adoption increased by 26% across firms, indicating growing integration of AI technologies.",
+    "Demand for AI-augmented specialist roles rose by 42%, reflecting a strong need for skilled professionals.",
+    "Traditional manual roles declined by 7%, showing some displacement but a smaller magnitude than specialist growth.",
+    "Historical employment trend was stable with low volatility, providing a baseline that could be uplifted by AI-driven demand.",
+    "The combined evidence suggests net growth in professional employment demand despite some role displacement."
+  ],
+  "key_drivers": [
+    "AI adoption growth and rising demand for AI-augmented specialist roles",
+    "Decline in traditional manual roles due to automation"
+  ],
+  "uncertainties": [
+    "Evidence limited to adoption and role-specific demand changes, without direct net employment figures.",
+    "Short observation period may not capture long-term equilibrium effects.",
+    "Potential offsetting effects if specialist growth does not fully compensate for manual role losses."
+  ],
+  "evidence_summary": "AI adoption rose 26%; specialist role demand grew 42% while manual role demand fell 7%, against a historically stable employment trend with low volatility.",
+  "sources": [
+    {
+      "document": "medical_devices___equipments_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:23:26.585377Z",
+  "calibrated_probability": 89.64
+}

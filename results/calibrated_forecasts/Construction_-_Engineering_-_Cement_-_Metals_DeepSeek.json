@@ -1,0 +1,37 @@
+{
+  "industry": "Construction / Engineering / Cement / Metals",
+  "employment_direction": "Stable",
+  "probability": 60.0,
+  "confidence": 50.0,
+  "reasoning": [
+    "Historical employment trend in the industry has been stable with a low growth rate of 0.8% over the observation period, indicating no major net change.",
+    "Evidence shows a 28% increase in AI adoption, which is driving a shift from manual roles to AI-augmented specialist roles.",
+    "Demand for traditional manual roles dropped by 32%, while demand for AI-augmented specialist roles grew by 30%, indicating a transformation but not a clear net change in total employment.",
+    "The net impact on total employment demand by 2030 is uncertain due to unknown relative sizes of manual and specialist role segments.",
+    "Given the conflicting signals and stable historical trend, a net stable employment direction is most likely, but with moderate probability."
+  ],
+  "key_drivers": [
+    "Increased AI adoption leading to demand for AI-augmented specialist roles",
+    "Decline in demand for traditional manual roles due to automation"
+  ],
+  "uncertainties": [
+    "Relative proportion of manual vs specialist roles unknown",
+    "Time horizon to 2030 may see further changes in AI adoption and market dynamics",
+    "Other factors not provided in evidence may affect employment"
+  ],
+  "evidence_summary": "Historical employment in the industry is stable with 0.8% growth. A 28% increase in AI adoption is observed, accompanied by a 32% drop in traditional manual roles and a 30% growth in AI-augmented specialist roles, indicating a transformation but not a clear net change.",
+  "sources": [
+    {
+      "document": "construction___engineering___cement___metals_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:12:15.748481Z",
+  "calibrated_probability": 81.88
+}

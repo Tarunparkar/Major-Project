@@ -1,0 +1,34 @@
+{
+  "industry": "Banking / Financial Services / Broking",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "AI risk assessment and fraud detection adoption rose 38% in private banks, creating new demand for AI‑focused roles.",
+    "Quantitative AI risk analyst positions surged 33%, indicating a clear shift toward higher‑skill AI jobs.",
+    "Branch teller roles fell 12%, but the net creation of AI roles outweighs the displacement of manual positions.",
+    "Historical employment growth of 14.3% and medium volatility suggest a continued upward trend.",
+    "The evidence points to a net expansion of AI‑driven positions despite some role reductions."
+  ],
+  "key_drivers": [
+    "Increased AI risk assessment and fraud detection leading to new analyst roles; expansion of digital banking services",
+    "Displacement of manual teller roles and potential automation of other routine banking tasks"
+  ],
+  "uncertainties": [
+    "Limited evidence on other banking functions that may be automated; regulatory changes could alter AI adoption pace; macroeconomic factors may influence hiring"
+  ],
+  "evidence_summary": "AI adoption in Indian private banks has boosted risk assessment and fraud detection, creating new AI analyst roles while reducing manual teller positions, signaling a shift toward higher‑skill, AI‑driven employment.",
+  "sources": [
+    {
+      "document": "banking___financial_services___broking_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:19:15.500112Z"
+}

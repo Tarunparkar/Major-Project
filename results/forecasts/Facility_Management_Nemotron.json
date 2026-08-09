@@ -1,0 +1,36 @@
+{
+  "industry": "Facility Management",
+  "employment_direction": "Decrease",
+  "probability": 68.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical employment trend shows a decreasing pattern with an -8.1% growth rate.",
+    "AI tools adoption increased by 40% across Facility Management firms in India.",
+    "Demand for traditional manual roles fell by 31% while demand for AI-augmented specialist roles grew by 18%.",
+    "The decline in manual roles outweighs the growth in specialist roles, suggesting net job losses.",
+    "Unless specialist growth accelerates significantly, overall employment is likely to continue decreasing."
+  ],
+  "key_drivers": [
+    "AI-augmented specialist roles growth; AI tools adoption enabling new roles.",
+    "Decline in traditional manual roles; historical decreasing employment trend."
+  ],
+  "uncertainties": [
+    "Baseline proportion of manual versus specialist roles is unknown.",
+    "Future pace of AI adoption beyond the current 40% increase is uncertain.",
+    "Effectiveness of reskilling programs for displaced workers is not specified."
+  ],
+  "evidence_summary": "AI adoption is rising sharply in Indian Facility Management, reducing demand for manual roles while increasing demand for AI-augmented specialist roles, but historical data shows overall employment declining.",
+  "sources": [
+    {
+      "document": "facility_management_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:59:06.331950Z"
+}

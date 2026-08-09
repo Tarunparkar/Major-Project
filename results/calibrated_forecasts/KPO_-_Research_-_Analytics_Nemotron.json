@@ -1,0 +1,37 @@
+{
+  "industry": "KPO / Research / Analytics",
+  "employment_direction": "Increase",
+  "probability": 78.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "The industry has shown an increasing historical trend with a 9.2% growth rate in employment.",
+    "AI tools adoption increased by 25% across KPO/Research/Analytics firms in India.",
+    "Demand for AI-augmented specialist roles grew by 32% while demand for traditional manual roles declined by 23%.",
+    "The net shift toward AI-augmented roles suggests potential job creation despite losses in manual positions.",
+    "Medium job volatility indicates some fluctuation but does not overturn the overall upward trend."
+  ],
+  "key_drivers": [
+    "AI adoption creating demand for AI-augmented specialist roles; historical industry growth of 9.2%.",
+    "Decline in demand for traditional manual roles (-23%); potential skill gaps and automation displacing workers."
+  ],
+  "uncertainties": [
+    "Future pace of AI adoption beyond the observed 25% increase is uncertain.",
+    "Extent of workforce reskilling and ability to transition to AI-augmented roles is unclear.",
+    "Broader economic conditions could affect overall KPO demand independent of AI trends."
+  ],
+  "evidence_summary": "AI adoption rose 25%, manual roles fell 23% while AI-augmented roles rose 32%; the sector historically grew at 9.2%.",
+  "sources": [
+    {
+      "document": "kpo___research___analytics_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:27:32.542800Z",
+  "calibrated_probability": 89.64
+}

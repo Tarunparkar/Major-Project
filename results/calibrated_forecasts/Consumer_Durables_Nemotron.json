@@ -1,0 +1,37 @@
+{
+  "industry": "Consumer Durables",
+  "employment_direction": "Increase",
+  "probability": 78.0,
+  "confidence": 75.0,
+  "reasoning": [
+    "AI tools adoption rose 36% across Consumer Durables firms, indicating strong technology integration.",
+    "Demand for AI-augmented specialist roles grew 43% while traditional manual roles fell 8%, showing a shift toward higher\u2011skill jobs.",
+    "Historical employment in the sector has been increasing at a 10.2% growth rate, suggesting overall market expansion.",
+    "The combined effect of rising specialist demand and sector growth outweighs the modest decline in manual roles.",
+    "Medium job volatility implies some fluctuation but not enough to reverse the upward trend."
+  ],
+  "key_drivers": [
+    "AI-driven demand for specialist roles and ongoing sector growth",
+    "Decline in traditional manual roles due to automation"
+  ],
+  "uncertainties": [
+    "Exact share of manual versus specialist jobs in the workforce is unknown",
+    "Speed and extent of AI adoption may vary across firms",
+    "Ability of workers to reskill for new roles remains uncertain"
+  ],
+  "evidence_summary": "AI adoption increased 36%; manual roles declined 8% while AI\u2011augmented specialist roles rose 43%; sector employment has been growing at 10.2% historically.",
+  "sources": [
+    {
+      "document": "consumer_durables_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:57:05.107879Z",
+  "calibrated_probability": 89.64
+}

@@ -1,0 +1,33 @@
+{
+  "industry": "Education / Teaching / Training",
+  "employment_direction": "Increase",
+  "probability": 78.5,
+  "confidence": 82.0,
+  "reasoning": [
+    "The growth of adaptive AI tutoring platforms and automated grading software indicates a shift towards technology-augmented education, potentially increasing demand for professionals who can effectively integrate these tools.",
+    "The decrease in administrative grading and manual lesson planning workloads, coupled with the growth of AI-augmented personalized learning educator roles, suggests a transformation in the industry that could lead to new job opportunities.",
+    "The historical moderate increase in employment trend, combined with low job volatility, provides a stable foundation for potential future growth in the industry."
+  ],
+  "key_drivers": [
+    "Adoption of AI tutoring platforms and automated grading software",
+    "Transformation of educator roles to focus on personalized learning"
+  ],
+  "uncertainties": [
+    "The pace and extent of AI adoption in education institutions",
+    "Potential job displacement due to automation of certain tasks"
+  ],
+  "evidence_summary": "The evidence suggests a transformative impact of AI on the education industry, with potential for increased demand for professionals skilled in integrating technology and personalized learning.",
+  "sources": [
+    {
+      "document": "education___teaching___training_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:06:49.338568Z"
+}

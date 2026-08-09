@@ -1,0 +1,37 @@
+{
+  "industry": "Other",
+  "employment_direction": "Increase",
+  "probability": 78.5,
+  "confidence": 82.0,
+  "reasoning": [
+    "Historical trends show a consistent growth rate of 10.7% in the industry.",
+    "There is a significant shift in demand from manual roles toward AI-augmented specialist roles.",
+    "The rapid adoption of AI tools across firms in India acts as a catalyst for new role creation.",
+    "The growth in specialized roles outweighs the decline observed in traditional manual positions."
+  ],
+  "key_drivers": [
+    "High adoption rate of AI tools across firms",
+    "Rapidly growing demand for AI-augmented specialist roles"
+  ],
+  "negative_drivers": [
+    "Decreasing demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The net impact depends on whether the growth in specialist roles can fully offset the loss in manual roles",
+    "Medium job volatility suggests potential fluctuations in employment stability"
+  ],
+  "evidence_summary": "The industry is experiencing a structural shift where AI adoption is driving a 28% increase in specialist roles, despite a 9% decline in manual roles, supported by a historical growth trend of 10.7%.",
+  "sources": [
+    {
+      "document": "other_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:38:09.385541Z"
+}

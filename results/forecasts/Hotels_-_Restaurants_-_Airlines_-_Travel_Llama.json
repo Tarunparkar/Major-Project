@@ -1,0 +1,33 @@
+{
+  "industry": "Hotels / Restaurants / Airlines / Travel",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend of increasing employment in the industry, combined with a moderate growth rate, suggests a foundation for continued growth.",
+    "The adoption of AI tools across firms in the industry is likely to augment existing roles and create new specialist positions, as indicated by the 26% growth in demand for AI-augmented specialist roles.",
+    "While there is a risk of job displacement due to AI, with a 32% drop in demand for traditional manual roles, the overall impact is expected to be positive due to the creation of new roles and the transformation of existing ones."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and technologies",
+    "Growth in demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "The extent to which AI will displace traditional manual roles without creating sufficient new opportunities",
+    "The speed and effectiveness of workforce adaptation to new technologies and roles"
+  ],
+  "evidence_summary": "The industry is experiencing growth, with AI adoption leading to an increase in specialist roles, despite some displacement of traditional manual jobs.",
+  "sources": [
+    {
+      "document": "hotels___restaurants___airlines___travel_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:08:11.209532Z"
+}

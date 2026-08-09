@@ -1,0 +1,38 @@
+{
+  "industry": "Pharma / Biotech / Clinical Research",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Rapid adoption of AI tools in the Indian pharma sector is driving a shift toward specialized roles.",
+    "The growth in demand for AI-augmented specialist roles (19%) is outpacing the decline in traditional manual roles (13%).",
+    "Despite a historical decreasing trend in total employment, the shift toward high-value AI roles suggests a transformation rather than a simple decline.",
+    "The net impact is driven by the transition from manual labor to technology-integrated professional roles."
+  ],
+  "key_drivers": [
+    "High adoption rate of AI tools across firms",
+    "Rising demand for AI-augmented specialist roles"
+  ],
+  "negative_drivers": [
+    "Significant drop in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The historical trend shows a decreasing employment rate, making the transition to growth uncertain",
+    "The net impact depends on whether the growth in specialist roles can fully offset the loss in manual roles"
+  ],
+  "evidence_summary": "While historical data shows a decreasing employment trend, current evidence indicates a significant shift toward AI-augmented roles and a high adoption rate of AI tools, creating a tension between manual job loss and specialist job growth.",
+  "sources": [
+    {
+      "document": "pharma___biotech___clinical_research_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:02:17.145647Z",
+  "calibrated_probability": 75.0
+}

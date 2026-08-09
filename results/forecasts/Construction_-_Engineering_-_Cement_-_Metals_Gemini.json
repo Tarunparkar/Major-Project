@@ -1,0 +1,35 @@
+{
+  "industry": "Construction / Engineering / Cement / Metals",
+  "employment_direction": "Stable",
+  "probability": 65.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "The industry shows a historical increasing trend with a 10.6% growth rate, providing a baseline for job demand.",
+    "There is a significant shift in role composition, where manual role demand is declining sharply while AI-specialist roles are rising.",
+    "The rapid adoption of AI tools (38% increase) suggests a structural transformation rather than simple expansion or contraction.",
+    "The net impact is balanced between the loss of traditional manual positions and the gain of augmented specialist roles."
+  ],
+  "key_drivers": [
+    "Growth in demand for AI-augmented specialist roles",
+    "High adoption rate of AI tools across firms",
+    "Decline in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The net balance between manual job losses and specialist job gains is not explicitly quantified",
+    "The rate at which manual roles are displaced versus the rate at which new specialist roles are created"
+  ],
+  "evidence_summary": "The industry is experiencing a technological shift characterized by high AI adoption and a divergence in labor demand, where manual roles are decreasing while AI-specialist roles are increasing, set against a backdrop of historical growth.",
+  "sources": [
+    {
+      "document": "construction___engineering___cement___metals_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:05:10.869713Z"
+}

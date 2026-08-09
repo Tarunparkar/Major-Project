@@ -1,0 +1,33 @@
+{
+  "industry": "Oil and Gas / Power / Infrastructure / Energy",
+  "employment_direction": "Stable",
+  "probability": 45.0,
+  "confidence": 50.0,
+  "reasoning": [
+    "AI tools adoption rose 30%, indicating a shift toward automation and new skill sets.",
+    "Demand for manual roles fell 21% while AI‑augmented specialist roles grew 27%, suggesting a partial offset of job losses.",
+    "The overall employment trend remains downward, so the net change is likely modest rather than a clear increase."
+  ],
+  "key_drivers": [
+    "Positive: 30% rise in AI adoption and 27% growth in AI‑augmented specialist roles.",
+    "Negative: 21% decline in traditional manual roles and potential displacement of low‑skill jobs."
+  ],
+  "uncertainties": [
+    "Evidence covers only two documents and a short period; long‑term adoption rates are uncertain.",
+    "Macro‑economic and policy changes could alter the balance between automation and job creation."
+  ],
+  "evidence_summary": "AI adoption up 30%; manual roles down 21%; AI‑augmented specialist roles up 27%.",
+  "sources": [
+    {
+      "document": "oil_and_gas___power___infrastructure___energy_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:24:55.818907Z"
+}

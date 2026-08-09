@@ -1,0 +1,38 @@
+{
+  "industry": "Shipping / Marine",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a consistent increasing trajectory with a 14.3% growth rate.",
+    "There is a significant shift toward AI-augmented specialist roles, which grew by 26%.",
+    "The adoption of AI tools within the industry is accelerating, evidenced by a 20% increase in adoption.",
+    "While manual roles are declining, the growth in specialized technical roles appears to offset the loss in traditional employment."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools across firms",
+    "High demand for AI-augmented specialist roles"
+  ],
+  "negative_drivers": [
+    "Significant decline in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the sector",
+    "The rate at which manual role displacement is offset by new specialist role creation"
+  ],
+  "evidence_summary": "The industry shows an increasing employment trend with high volatility. While manual labor demand is dropping, there is a strong surge in demand for AI-augmented specialists and a rising adoption of AI technologies.",
+  "sources": [
+    {
+      "document": "shipping___marine_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:08:20.405425Z",
+  "calibrated_probability": 75.0
+}

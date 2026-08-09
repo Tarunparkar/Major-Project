@@ -1,0 +1,40 @@
+{
+  "industry": "Security / Law Enforcement",
+  "employment_direction": "Stable",
+  "probability": 55.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical employment trend is stable with low volatility and a modest growth rate of 1.5%, suggesting no major net change.",
+    "AI adoption in surveillance and access control increased by 36%, indicating automation of certain security functions.",
+    "Manual guard demand dropped by 22%, but remote AI monitoring specialist roles grew by 11%, showing a shift rather than a net loss.",
+    "The net effect of these opposing trends is uncertain, but the overall job numbers have remained stable historically.",
+    "Given the evidence, a stable net employment direction is more likely than a clear increase or decrease."
+  ],
+  "key_drivers": [
+    "Growth in remote AI video monitoring specialist roles (11% increase) supports demand for tech-enabled security professionals.",
+    "Increased adoption of AI computer vision and biometric access control (36% rise) may create new specialized roles in system management and oversight."
+  ],
+  "negative_drivers": [
+    "Decline in on-site manual security guard shift demand (22% drop) reduces traditional security jobs.",
+    "Automation of surveillance and access control may displace routine manual security tasks."
+  ],
+  "uncertainties": [
+    "The evidence does not specify the net number of jobs created vs. displaced, only percentage changes in different segments.",
+    "The time horizon to 2030 is longer than the observation period, and the pace of AI adoption may accelerate or slow.",
+    "The overall employment trend is stable, but the mix of roles is changing; the net impact on total professional demand is unclear."
+  ],
+  "evidence_summary": "AI adoption in security is increasing, leading to a decline in manual guard roles but a rise in remote monitoring specialist roles. Historical employment has been stable, suggesting a transformation rather than a net change in total demand.",
+  "sources": [
+    {
+      "document": "security___law_enforcement_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:20:38.633101Z"
+}

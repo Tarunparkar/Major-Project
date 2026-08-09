@@ -1,0 +1,36 @@
+{
+  "industry": "Strategy / Management Consulting Firms",
+  "employment_direction": "Decrease",
+  "probability": 65.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical employment trend shows a decreasing growth rate of -2.9% from March 2022 to March 2026, indicating a baseline decline.",
+    "Demand for traditional manual roles dropped by 20%, which is a larger absolute decline than the 8% growth in AI-augmented specialist roles.",
+    "A 33% increase in AI tools adoption suggests automation is replacing routine tasks, reducing overall headcount demand despite some new specialist roles.",
+    "The net effect of a 20% decline in manual roles versus an 8% increase in specialist roles points to a net decrease in total employment demand."
+  ],
+  "key_drivers": [
+    "Positive: 8% growth in demand for AI-augmented specialist roles, indicating transformation and new skill requirements.",
+    "Negative: 20% drop in demand for traditional manual roles, reflecting direct job displacement due to AI adoption."
+  ],
+  "uncertainties": [
+    "The magnitude of the 33% AI tools adoption increase may accelerate displacement beyond current trends.",
+    "The balance between manual role decline and specialist role growth could shift if AI-augmented roles scale faster than expected.",
+    "The observation period ends in March 2026, leaving uncertainty about trends extending to 2030."
+  ],
+  "evidence_summary": "Employment in Strategy/Management Consulting Firms in India has been decreasing historically (-2.9% growth). AI tools adoption surged 33%, leading to a 20% drop in manual roles but only an 8% rise in AI-augmented specialist roles, suggesting net employment decline.",
+  "sources": [
+    {
+      "document": "strategy___management_consulting_firms_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:29:21.137338Z",
+  "calibrated_probability": 84.7
+}

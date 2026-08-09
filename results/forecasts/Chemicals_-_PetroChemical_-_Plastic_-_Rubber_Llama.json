@@ -1,0 +1,33 @@
+{
+  "industry": "Chemicals / PetroChemical / Plastic / Rubber",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows a decreasing employment rate of -9.3%, indicating a downward trajectory in the industry.",
+    "The adoption of AI tools has increased by 40%, which may lead to automation and job displacement in traditional manual roles.",
+    "Demand for traditional manual roles has dropped by 13%, while demand for AI-augmented specialist roles grew by 14%, suggesting a shift towards more specialized and potentially fewer jobs."
+  ],
+  "key_drivers": [
+    "Negative: Increased AI adoption and automation",
+    "Negative: Decreasing demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The impact of AI on employment may vary depending on the specific sector within the industry",
+    "The growth of new job roles and industries related to AI and sustainability in the chemicals sector is uncertain"
+  ],
+  "evidence_summary": "The industry is experiencing a decline in employment, with increasing AI adoption and a shift towards more specialized roles, indicating a potential decrease in employment demand.",
+  "sources": [
+    {
+      "document": "chemicals___petrochemical___plastic___rubber_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:17:59.796553Z"
+}

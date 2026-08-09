@@ -1,0 +1,37 @@
+{
+  "industry": "Strategy / Management Consulting Firms",
+  "employment_direction": "Increase",
+  "probability": 73.5,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical employment trend shows a 17% growth rate from Mar-2022 to Mar-2026, indicating increasing demand.",
+    "AI tools adoption increased by 35% across consulting firms, suggesting greater integration of technology.",
+    "Demand for traditional manual roles fell by 26% while AI-augmented specialist roles rose by 28%, indicating a shift toward AI\u2011enabled positions.",
+    "The net change in role demand (+28% \u2013 26% = +2%) points to a slight overall increase in jobs requiring AI skills.",
+    "High job volatility introduces uncertainty about the stability of these trends."
+  ],
+  "key_drivers": [
+    "Positive drivers: rising AI tools adoption (35%) and growth in AI\u2011augmented specialist roles (+28%) alongside a historical increasing employment trend (+17%).",
+    "Negative drivers: decline in traditional manual roles (\u201126%) and high job volatility that may offset gains."
+  ],
+  "uncertainties": [
+    "Evidence is limited to two documents and a short observation period, limiting long\u2011term predictability.",
+    "The magnitude of future AI\u2011driven displacement versus creation remains uncertain.",
+    "External factors such as economic cycles or regulatory changes are not captured in the supplied data."
+  ],
+  "evidence_summary": "AI adoption is rising sharply in Indian strategy/management consulting firms, accompanied by a decline in traditional manual roles and growth in AI\u2011augmented specialist roles, while historical data shows an overall increasing employment trend.",
+  "sources": [
+    {
+      "document": "strategy___management_consulting_firms_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:25:25.665242Z",
+  "calibrated_probability": 88.02
+}

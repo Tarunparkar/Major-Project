@@ -1,0 +1,37 @@
+{
+  "industry": "Food Processing",
+  "employment_direction": "Decrease",
+  "probability": 65.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical employment trend shows a decreasing pattern with a negative growth rate of -3.4% over the observation period.",
+    "AI tools adoption increased by 24%, indicating automation is replacing manual tasks in the industry.",
+    "Demand for traditional manual roles dropped by 14%, directly reducing overall employment in conventional positions.",
+    "While AI-augmented specialist roles grew by 14%, this growth is insufficient to offset the larger decline in manual roles given the historical net decrease.",
+    "Low job volatility suggests the decline is steady and structural rather than cyclical, reinforcing a continued downward trajectory."
+  ],
+  "key_drivers": [
+    "Rising adoption of AI tools (24% increase) automating routine tasks and reducing need for manual labor.",
+    "Shift in demand toward AI-augmented specialist roles (14% growth) creating new but fewer positions compared to displaced manual jobs."
+  ],
+  "uncertainties": [
+    "The pace of AI adoption may accelerate or slow, affecting the rate of job displacement.",
+    "The actual number of jobs created by AI-augmented roles versus those lost in manual roles is not quantified, making net impact uncertain.",
+    "Government policies or industry retraining programs could mitigate job losses, altering the forecast."
+  ],
+  "evidence_summary": "The food processing industry in India has experienced a decreasing employment trend (-3.4% growth rate) from March 2022 to March 2026. During this period, AI tools adoption surged by 24%, while demand for traditional manual roles fell by 14% and demand for AI-augmented specialist roles rose by 14%. The net effect points to continued overall employment decline as automation replaces more jobs than it creates.",
+  "sources": [
+    {
+      "document": "food_processing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:24:42.743088Z",
+  "calibrated_probability": 84.7
+}

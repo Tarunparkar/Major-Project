@@ -1,0 +1,37 @@
+{
+  "industry": "Shipping / Marine",
+  "employment_direction": "Increase",
+  "probability": 78.0,
+  "confidence": 75.0,
+  "reasoning": [
+    "AI tools adoption increased by 40% across Shipping/Marine firms in India, indicating growing investment in AI technologies.",
+    "Demand for traditional manual roles decreased by 18% while demand for AI\u2011augmented specialist roles increased by 41%, showing a shift toward higher\u2011skill positions.",
+    "Historical employment trend for the industry is increasing with a 24.5% growth rate and high job volatility, suggesting a baseline expansion that can accommodate new AI\u2011related jobs.",
+    "The net effect of a larger percentage gain in specialist roles versus a smaller loss in manual roles points to overall employment growth, assuming the specialist base is not negligible.",
+    "Continued AI adoption is likely to create additional specialist roles that offset or exceed losses in manual positions."
+  ],
+  "key_drivers": [
+    "AI adoption increase (+40%) and growth in AI\u2011augmented specialist roles (+41%)",
+    "Decline in traditional manual roles (\u221218%)"
+  ],
+  "uncertainties": [
+    "High job volatility in the sector may amplify short\u2011term fluctuations.",
+    "Observation period limited to Mar\u20112022\u2013Mar\u20112026; long\u2011term effects beyond 2030 are unclear.",
+    "Exact base sizes of manual vs specialist roles are unknown, making precise net change uncertain."
+  ],
+  "evidence_summary": "AI tool adoption rose 40%; traditional manual role demand fell 18% while AI\u2011augmented specialist role demand rose 41%; historical employment is increasing at 24.5% growth.",
+  "sources": [
+    {
+      "document": "shipping___marine_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:50:40.249106Z",
+  "calibrated_probability": 89.64
+}

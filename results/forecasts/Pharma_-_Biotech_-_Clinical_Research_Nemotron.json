@@ -1,0 +1,36 @@
+{
+  "industry": "Pharma / Biotech / Clinical Research",
+  "employment_direction": "Increase",
+  "probability": 71.5,
+  "confidence": 66.0,
+  "reasoning": [
+    "Historical employment trend shows increasing demand with a 24.1% growth rate from Mar-2022 to Mar-2026.",
+    "AI tools adoption rose by 28% across firms, indicating growing integration of AI technologies.",
+    "Demand for AI-augmented specialist roles increased by 36%, reflecting new job creation linked to AI.",
+    "Demand for traditional manual roles decreased by 7%, showing some displacement but relatively modest.",
+    "Combined, the growth in AI-augmented roles outweighs the decline in manual roles, suggesting net employment increase."
+  ],
+  "key_drivers": [
+    "Growth in AI-augmented specialist roles (+36%) and rising AI tools adoption (+28%)",
+    "Decline in traditional manual roles (-7%) due to automation."
+  ],
+  "uncertainties": [
+    "High job volatility in the sector may amplify fluctuations.",
+    "Future pace of AI adoption and skill transition rates are uncertain.",
+    "Potential mismatch between displaced manual workers and new specialist roles could affect net outcome."
+  ],
+  "evidence_summary": "AI adoption increased 28% while AI-augmented specialist demand rose 36% and traditional manual demand fell 7%, set against a historically increasing employment trend with 24.1% growth.",
+  "sources": [
+    {
+      "document": "pharma___biotech___clinical_research_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:36:36.551471Z"
+}

@@ -1,0 +1,38 @@
+{
+  "industry": "Agriculture / Dairy",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "The industry shows a historical growth rate of 6.2% and a stable trend.",
+    "Adoption of precision agriculture and IoT AI is increasing in rural cooperatives.",
+    "There is a shift in job demand from manual harvesting labor toward specialized AI data analyst roles.",
+    "The rise in technical roles (15%) outweighs the decline in manual labor (4%) based on provided evidence."
+  ],
+  "key_drivers": [
+    "Increased adoption of precision agriculture and IoT AI in cooperatives",
+    "Rising demand for agricultural AI data analysts"
+  ],
+  "negative_drivers": [
+    "Decreasing demand for manual harvesting labor"
+  ],
+  "uncertainties": [
+    "The scale of job displacement versus job creation is not fully quantified",
+    "Potential mismatch between manual labor skills and new technical role requirements"
+  ],
+  "evidence_summary": "The industry is transitioning from manual labor toward technology-driven roles, with IoT adoption rising and data analyst roles growing significantly despite a slight decline in manual harvesting demand.",
+  "sources": [
+    {
+      "document": "agriculture___dairy_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:13:19.680750Z",
+  "calibrated_probability": 75.0
+}

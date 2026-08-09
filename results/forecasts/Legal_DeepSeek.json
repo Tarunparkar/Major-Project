@@ -1,0 +1,38 @@
+{
+  "industry": "Legal",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "The historical employment trend for the legal industry shows a moderate increase with a growth rate of 9.1% and low volatility, suggesting a stable expansion in overall demand.",
+    "Adoption of AI legal contract review and document discovery tools grew by 27% in Indian corporate law firms, indicating increased investment in legal technology that may create new roles for tech-savvy legal professionals.",
+    "While junior paralegal manual document review roles declined by 15%, legal tech compliance consultants rose by 22%, showing a shift in demand toward higher-skilled, AI-complementary positions rather than a net loss.",
+    "The net effect of AI appears to be a transformation of legal employment, with displacement in routine tasks offset by growth in compliance and technology-related roles, supporting an overall increase in professional demand.",
+    "The evidence is limited to a few specific sub-roles and does not cover the full legal sector, so the probability of an increase is moderate rather than high."
+  ],
+  "key_drivers": [
+    "Growth in legal tech adoption (27% increase in AI tools) drives demand for professionals who can manage, implement, and oversee these systems.",
+    "Rise in legal tech compliance consultants (22% increase) indicates new job categories emerging from AI integration.",
+    "Historical moderate growth (9.1%) and low volatility suggest a resilient industry that can absorb technological changes."
+  ],
+  "uncertainties": [
+    "The evidence focuses on corporate law firms and specific roles, not the entire legal industry, so broader impacts may differ.",
+    "The decline in junior paralegal roles (15%) could signal a larger displacement trend if AI expands to other routine legal tasks.",
+    "The timeline of the evidence (Mar-2022 to Mar-2026) may not fully capture long-term AI effects by 2030.",
+    "The balance between job creation and displacement is uncertain; if AI adoption accelerates, displacement could outweigh gains."
+  ],
+  "evidence_summary": "The legal industry has shown moderate employment growth (9.1%) with low volatility. AI adoption in corporate law firms is increasing (27% growth in AI tools), leading to a decline in junior paralegal manual review roles (-15%) but a rise in legal tech compliance consultants (+22%). This suggests a shift toward higher-skilled roles, but the overall net impact on professional employment is positive yet uncertain.",
+  "sources": [
+    {
+      "document": "legal_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:16:36.738251Z"
+}

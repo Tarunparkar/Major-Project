@@ -1,0 +1,36 @@
+{
+  "industry": "Publishing",
+  "employment_direction": "Increase",
+  "probability": 60.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "AI tools adoption rose 16%, indicating widespread integration of AI in publishing firms.",
+    "Demand for manual publishing roles fell 19% while AI‑augmented specialist roles grew 25%, showing a clear shift toward AI‑enabled positions.",
+    "The historical employment trend has been decreasing, but the rise in AI‑augmented roles suggests potential for net employment growth if skill development aligns.",
+    "Medium job volatility and recent AI adoption imply that new roles may emerge faster than manual roles disappear.",
+    "The magnitude of AI‑driven displacement versus creation remains uncertain, affecting net impact."
+  ],
+  "key_drivers": [
+    "Positive: Growth of AI‑augmented specialist roles, increased productivity, new content creation tools.",
+    "Negative: Automation of manual tasks, potential job displacement, skill mismatch."
+  ],
+  "uncertainties": [
+    "Rate of AI adoption and integration across firms.",
+    "Availability and speed of workforce upskilling for AI‑augmented roles.",
+    "Regulatory and economic factors that could influence hiring patterns."
+  ],
+  "evidence_summary": "AI tools adoption up 16%; manual roles down 19%; AI‑augmented specialist roles up 25%.",
+  "sources": [
+    {
+      "document": "publishing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:53:43.936745Z"
+}

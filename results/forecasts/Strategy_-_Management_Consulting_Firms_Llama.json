@@ -1,0 +1,33 @@
+{
+  "industry": "Strategy / Management Consulting Firms",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The adoption of AI tools across Strategy / Management Consulting Firms in India has increased by 21%, indicating a potential shift towards more technology-augmented roles.",
+    "The growth in demand for AI-augmented specialist roles by 24% suggests a positive impact of AI on employment in the industry.",
+    "Despite a historical decreasing trend in employment, the recent evidence points towards a transformation in job roles rather than a net decrease in employment opportunities."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and growth in AI-augmented specialist roles",
+    "Potential job displacement in traditional manual roles"
+  ],
+  "uncertainties": [
+    "The historical decreasing trend in employment may continue if the industry fails to adapt to AI-driven changes",
+    "Insufficient data on the long-term impact of AI on employment in the industry"
+  ],
+  "evidence_summary": "The evidence suggests a shift towards AI-augmented roles in Strategy / Management Consulting Firms in India, with a potential increase in employment opportunities despite historical declines.",
+  "sources": [
+    {
+      "document": "strategy___management_consulting_firms_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:25:10.686582Z"
+}

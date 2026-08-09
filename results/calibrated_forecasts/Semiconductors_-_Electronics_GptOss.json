@@ -1,0 +1,32 @@
+{
+  "industry": "Semiconductors / Electronics",
+  "employment_direction": "Stable",
+  "probability": 60.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "AI tools adoption rose 18%, indicating a shift toward automation and new skill sets.",
+    "Demand for manual roles fell 29% while AI\u2011augmented specialist roles grew 24%, showing a partial offset of job losses.",
+    "Historical trend over 2022\u20112026 shows a 3% annual decline, suggesting that any gains may be modest and balanced by broader industry contraction."
+  ],
+  "key_drivers": [
+    "Positive: Increased AI adoption creating specialist roles; Negative: Decline in manual roles and overall industry contraction."
+  ],
+  "uncertainties": [
+    "Limited data period (4 years) may not capture long\u2011term trends; potential for further automation to displace even specialist roles; macroeconomic factors not considered."
+  ],
+  "evidence_summary": "AI adoption is rising, manual roles are shrinking, but AI\u2011augmented specialist roles are growing, leading to a likely net neutral employment effect.",
+  "sources": [
+    {
+      "document": "semiconductors___electronics_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:41:35.796650Z",
+  "calibrated_probability": 82.18
+}

@@ -1,0 +1,36 @@
+{
+  "industry": "Wellness / Fitness / Sports / Beauty",
+  "employment_direction": "Decrease",
+  "probability": 68.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption increased by 35% across firms, indicating strong integration of technology.",
+    "Demand for traditional manual roles fell by 30% due to AI automation.",
+    "Demand for AI-augmented specialist roles rose by 17%, showing new skill-based opportunities.",
+    "The net effect of these shifts suggests a decline in overall employment demand.",
+    "Historical employment trend was stable with a slight negative growth rate (-1.4%), aligning with a potential decrease."
+  ],
+  "key_drivers": [
+    "Growth in AI-augmented specialist roles (+17%)",
+    "Decline in traditional manual roles (-30%) due to AI adoption"
+  ],
+  "uncertainties": [
+    "Limited evidence base (only two documents) may not capture full scope of job creation or loss.",
+    "Potential for AI to generate additional employment opportunities beyond specialist roles not reflected in current data."
+  ],
+  "evidence_summary": "AI adoption is rising sharply in the wellness/fitness/sports/beauty sector in India, displacing many manual roles while creating demand for AI\u2011augmented specialist positions; the net balance points to a modest overall employment decline.",
+  "sources": [
+    {
+      "document": "wellness___fitness___sports___beauty_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:26:19.623267Z",
+  "calibrated_probability": 85.56
+}

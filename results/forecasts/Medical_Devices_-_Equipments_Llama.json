@@ -1,0 +1,33 @@
+{
+  "industry": "Medical Devices / Equipments",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 60.0,
+  "reasoning": [
+    "The historical trend shows a decreasing employment rate of -9.4%, indicating a downward trajectory in the industry.",
+    "The adoption of AI tools has increased by 40%, which may lead to automation and job displacement in traditional manual roles.",
+    "The demand for traditional manual roles has dropped by 26%, while the demand for AI-augmented specialist roles has grown, suggesting a shift towards more specialized and potentially fewer jobs."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools leading to automation",
+    "Shift towards AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "The impact of AI on employment demand is uncertain and may vary depending on the specific applications and industry segments.",
+    "The growth of new job roles and industries related to AI and medical devices may offset some of the job losses."
+  ],
+  "evidence_summary": "The evidence suggests a decline in traditional manual roles and an increase in AI-augmented specialist roles, leading to a potential decrease in overall employment demand.",
+  "sources": [
+    {
+      "document": "medical_devices___equipments_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:23:25.977674Z"
+}

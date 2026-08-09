@@ -1,0 +1,33 @@
+{
+  "industry": "Fertilizers / Pesticides",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows an increasing employment rate in the Fertilizers / Pesticides industry, with a growth rate of 23.5%, indicating a strong demand for professionals.",
+    "The adoption of AI tools in the industry has increased by 26%, which could lead to the creation of new job roles that require AI-augmented specialist skills.",
+    "The demand for AI-augmented specialist roles has grown by 27%, while traditional manual roles have decreased, suggesting a transformation in the industry towards more skilled and technology-driven jobs."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and technology",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the industry, which could impact employment stability",
+    "Potential displacement of traditional manual roles due to automation"
+  ],
+  "evidence_summary": "The industry is experiencing growth, with increasing adoption of AI tools and a shift towards more skilled and technology-driven jobs.",
+  "sources": [
+    {
+      "document": "fertilizers___pesticides_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:14:31.986480Z"
+}

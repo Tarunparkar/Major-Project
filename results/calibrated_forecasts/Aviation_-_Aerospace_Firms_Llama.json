@@ -1,0 +1,35 @@
+{
+  "industry": "Aviation / Aerospace Firms",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows a 21.3% growth rate in employment, indicating a strong increasing trend in the industry.",
+    "The adoption of AI tools has increased by 39%, which could lead to the creation of new job roles and augmentation of existing ones.",
+    "The growth of AI-augmented specialist roles by 10% suggests a transformation in the job market, with a potential increase in demand for skilled professionals."
+  ],
+  "key_drivers": [
+    "Increased adoption of AI tools",
+    "Growth of AI-augmented specialist roles",
+    "Transformation of traditional manual roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the observation period",
+    "Potential displacement of traditional manual roles"
+  ],
+  "evidence_summary": "The evidence suggests a positive impact of AI on employment demand in the Aviation / Aerospace Firms industry, with increasing adoption of AI tools and growth of AI-augmented specialist roles.",
+  "sources": [
+    {
+      "document": "aviation___aerospace_firms_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:21:27.178848Z",
+  "calibrated_probability": 79.17
+}

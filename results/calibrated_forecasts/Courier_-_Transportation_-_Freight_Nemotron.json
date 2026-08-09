@@ -1,0 +1,37 @@
+{
+  "industry": "Courier / Transportation / Freight",
+  "employment_direction": "Decrease",
+  "probability": 62.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "Historical employment shows a fluctuating/slight decline with a -3.5% growth rate and latest jobs below average.",
+    "AI autonomous route optimization and robotic warehouse sorting adoption increased by 40% in logistics hubs, indicating technology uptake.",
+    "Manual parcel sorting and traditional dispatch coordinator roles declined by 28% while automated fleet tracking roles rose by 9%, showing job losses in manual areas outweigh gains in automated tracking.",
+    "The net effect of technology adoption appears to reduce demand for certain manual roles faster than it creates new automated roles.",
+    "Given limited evidence, the overall trend suggests a decrease in employment demand by 2030."
+  ],
+  "key_drivers": [
+    "Positive: Growth in AI-driven route optimization, robotic warehouse sorting, and automated fleet tracking creating new tech\u2011focused roles.",
+    "Negative: Decline in manual parcel sorting and traditional dispatch coordinator positions due to automation."
+  ],
+  "uncertainties": [
+    "Evidence does not quantify total job creation from AI adoption, only adoption growth percentages.",
+    "Time horizon to 2030 may allow for new job categories not captured in current data.",
+    "Regional variations and policy impacts in India are not addressed in the supplied sources."
+  ],
+  "evidence_summary": "Employment in the courier/transport/freight sector has been slightly declining; AI adoption is rising (40% growth in route optimization and robotic sorting), while manual sorting and dispatch roles fell 28% and automated tracking roles grew 9%.",
+  "sources": [
+    {
+      "document": "courier___transportation___freight_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:50:17.162198Z",
+  "calibrated_probability": 82.12
+}

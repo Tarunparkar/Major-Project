@@ -1,0 +1,36 @@
+{
+  "industry": "Other",
+  "employment_direction": "Decrease",
+  "probability": 68.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption rose 18% across Other firms in India, indicating growing AI integration.",
+    "Demand for traditional manual roles fell by 26% while AI-augmented specialist roles grew by 13%.",
+    "The net shift from manual to specialist roles suggests a reduction in overall employment demand.",
+    "Historical employment trend was stable with a modest 1.8% growth rate and low volatility.",
+    "Continued AI adoption could further accelerate the displacement of manual roles."
+  ],
+  "key_drivers": [
+    "Increase in AI tools adoption (18%) driving demand for AI-augmented specialist roles.",
+    "Decline in demand for traditional manual roles (-26%)."
+  ],
+  "uncertainties": [
+    "Evidence limited to two documents; broader job creation effects not captured.",
+    "Potential offset from new AI-related job categories not measured in the data.",
+    "Uncertainty about the pace of AI adoption beyond the observation period to 2030."
+  ],
+  "evidence_summary": "AI adoption is rising in Other firms, accompanied by a significant drop in traditional manual roles and a modest rise in AI-augmented specialist roles, pointing toward a net employment decline.",
+  "sources": [
+    {
+      "document": "other_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:24:09.472124Z"
+}

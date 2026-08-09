@@ -1,0 +1,35 @@
+{
+  "industry": "Industrial Products / Heavy Machinery",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows an increasing employment rate with a growth rate of 16.7%, indicating a strong demand for professionals in the industry.",
+    "The adoption of AI tools has increased by 47%, which could lead to the creation of new job roles and augmentation of existing ones, as seen in the 12% growth of AI-augmented specialist roles.",
+    "Although there is a drop in demand for traditional manual roles, the overall growth and transformation of jobs in the industry suggest a positive outlook for employment demand."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and technology",
+    "Growth of AI-augmented specialist roles",
+    "Decline of traditional manual roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the observation period, which could impact future employment trends",
+    "Potential for further automation of certain job roles, leading to displacement"
+  ],
+  "evidence_summary": "The industry is experiencing growth, with increasing adoption of AI tools and a shift towards AI-augmented specialist roles, despite some decline in traditional manual roles.",
+  "sources": [
+    {
+      "document": "industrial_products___heavy_machinery_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:12:10.387700Z",
+  "calibrated_probability": 79.17
+}

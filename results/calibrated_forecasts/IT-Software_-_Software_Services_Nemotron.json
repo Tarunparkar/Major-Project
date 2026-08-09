@@ -1,0 +1,37 @@
+{
+  "industry": "IT-Software / Software Services",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI developer tools adoption increased 42%, indicating broader AI integration that likely expands software engineering roles.",
+    "AI software engineering roles grew 35%, showing direct job creation in AI\u2011focused positions.",
+    "Manual QA testing demand fell 18%, reflecting displacement of some traditional testing jobs.",
+    "Overall growth in AI\u2011related roles outweighs the decline in manual QA, suggesting net employment increase.",
+    "High job volatility in the sector adds uncertainty to the magnitude of net change."
+  ],
+  "key_drivers": [
+    "Increased AI developer tools adoption",
+    "Growth in AI software engineering roles"
+  ],
+  "uncertainties": [
+    "High historical job volatility",
+    "Limited evidence scope (only two data points)",
+    "Potential offsetting effects not fully captured"
+  ],
+  "evidence_summary": "AI adoption and AI software engineering roles are rising sharply in India's IT\u2011software sector, while manual QA testing demand is declining.",
+  "sources": [
+    {
+      "document": "it-software___software_services_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:21:40.724277Z",
+  "calibrated_probability": 85.56
+}

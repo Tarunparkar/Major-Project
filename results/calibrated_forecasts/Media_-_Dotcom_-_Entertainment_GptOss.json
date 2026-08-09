@@ -1,0 +1,33 @@
+{
+  "industry": "Media / Dotcom / Entertainment",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption rose 52% indicating a strong shift toward automation and augmentation in the sector.",
+    "Demand for manual roles fell 14% while AI\u2011augmented specialist roles grew 12%, suggesting that new roles are emerging to replace many displaced positions.",
+    "The industry\u2019s historical growth rate of 24.7% over four years supports a continued upward trajectory despite role transformations."
+  ],
+  "key_drivers": [
+    "Positive: Rising demand for AI\u2011augmented specialists, continued digital content expansion, and high AI adoption rates.",
+    "Negative: Displacement of traditional manual roles and high job volatility that may temporarily reduce overall employment."
+  ],
+  "uncertainties": [
+    "Potential plateau in AI adoption as firms reach maturity, skill gaps that could slow specialist hiring, and regulatory or economic shocks that might alter industry growth."
+  ],
+  "evidence_summary": "AI adoption surged, manual roles declined, specialist roles increased, and the industry has historically grown, pointing to a net employment increase with transformation.",
+  "sources": [
+    {
+      "document": "media___dotcom___entertainment_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:22:35.379141Z",
+  "calibrated_probability": 86.92
+}

@@ -1,0 +1,35 @@
+{
+  "industry": "Water Treatment / Waste Management",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical employment trend shows a 4.6% annual growth and a medium volatility level, indicating a steady expansion of jobs in the sector.",
+    "The 14% rise in AI tools adoption signals a significant shift toward technology‑driven operations, creating new roles that require AI expertise.",
+    "Document 2 reports a 12% decline in manual roles but a 27% increase in AI‑augmented specialist roles, suggesting that overall demand for labor is shifting rather than shrinking.",
+    "The combination of industry growth and the creation of AI specialist positions points to a net increase in employment demand by 2030."
+  ],
+  "key_drivers": [
+    "Positive: increasing AI adoption, industry growth, rising demand for AI‑augmented specialists",
+    "Negative: displacement of traditional manual roles"
+  ],
+  "uncertainties": [
+    "The pace of AI adoption may vary regionally, affecting job creation rates",
+    "Skill gaps and training availability could limit the speed at which new specialist roles materialize",
+    "Regulatory or environmental changes could alter industry demand dynamics"
+  ],
+  "evidence_summary": "AI tools adoption rose 14%, manual roles fell 12%, AI‑augmented specialist roles grew 27%, while the sector has shown a 4.6% growth rate over the past four years.",
+  "sources": [
+    {
+      "document": "water_treatment___waste_management_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:23:44.616092Z"
+}

@@ -1,0 +1,34 @@
+{
+  "industry": "Real Estate / Property",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption rose 17% indicating a shift toward technology-enabled roles",
+    "Demand for manual roles fell 29% while AI-augmented specialist roles grew 33%, showing a net shift rather than a net loss",
+    "Historical growth of 9.7% and medium volatility suggest the sector remains resilient and likely to absorb new roles"
+  ],
+  "key_drivers": [
+    "Growth of AI-augmented specialist roles and digitalization of property services",
+    "Displacement of manual roles and potential skill mismatch"
+  ],
+  "uncertainties": [
+    "Rate of upskilling and training to meet new specialist demands",
+    "Economic or regulatory changes that could slow AI adoption"
+  ],
+  "evidence_summary": "AI adoption is increasing, manual roles are declining, but specialist roles are expanding, pointing to a net employment increase in the sector",
+  "sources": [
+    {
+      "document": "real_estate___property_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:23:04.864838Z",
+  "calibrated_probability": 86.92
+}

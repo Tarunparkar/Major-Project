@@ -1,0 +1,38 @@
+{
+  "industry": "Electricals / Switchgears",
+  "employment_direction": "Stable",
+  "probability": 65.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a declining job count with a negative growth rate of 5.3%.",
+    "There is a significant shift in demand from manual roles to AI-augmented specialist roles.",
+    "Rapid adoption of AI tools (24% increase) is transforming the nature of work rather than just the volume.",
+    "The high growth in specialist roles (41%) acts as a counterbalance to the decline in traditional roles (17%)."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools across firms",
+    "High demand for AI-augmented specialist roles"
+  ],
+  "negative_drivers": [
+    "Decreasing historical employment trend",
+    "Significant drop in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The net effect of specialist growth versus manual role decline on total headcount",
+    "The rate at which manual roles can be transitioned into specialist roles"
+  ],
+  "evidence_summary": "The industry is experiencing a structural shift where traditional manual employment is declining, but AI-augmented specialist roles are growing rapidly, amidst an overall historical downward trend in total jobs.",
+  "sources": [
+    {
+      "document": "electricals___switchgears_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:36:04.784628Z"
+}

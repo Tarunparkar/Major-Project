@@ -1,0 +1,37 @@
+{
+  "industry": "Printing / Packaging",
+  "employment_direction": "Decrease",
+  "probability": 85.0,
+  "confidence": 80.0,
+  "reasoning": [
+    "Historical data shows a significant downward trend in employment with a growth rate of -8.4%.",
+    "Manual roles such as print press operators and sorting workers are experiencing sharp declines.",
+    "AI-driven automation in layout software and workflows is rapidly replacing traditional manual processes.",
+    "The growth in new technical roles is insufficient to offset the loss of manual labor positions."
+  ],
+  "key_drivers": [
+    "Adoption of AI automated packaging layout software",
+    "Increased automation in commercial printing workflows",
+    "Decline in demand for manual print press operators",
+    "Reduction in manual packaging sorting workers"
+  ],
+  "uncertainties": [
+    "High job volatility in the sector may lead to unpredictable shifts",
+    "The limited growth rate of new AI-related technician roles compared to manual job losses"
+  ],
+  "evidence_summary": "The industry is experiencing a contraction in manual labor due to high adoption of AI layout software and automated workflows, which is not being adequately compensated by the growth of new technical roles.",
+  "sources": [
+    {
+      "document": "printing___packaging_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:08:07.387652Z",
+  "calibrated_probability": 75.0
+}

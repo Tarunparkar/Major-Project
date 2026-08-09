@@ -1,0 +1,35 @@
+{
+  "industry": "Construction / Engineering / Cement / Metals",
+  "employment_direction": "Stable",
+  "probability": 58.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "AI tools adoption rose 12% indicating a shift toward technology-enabled work",
+    "Demand for manual roles fell 9% while AI-augmented specialist roles grew 11%, showing displacement of some jobs but creation of new ones",
+    "Historical employment trend has been stable with low volatility, suggesting no large swings in total headcount",
+    "The net effect of declining manual roles and rising specialist roles balances out, pointing to a stable overall employment level"
+  ],
+  "key_drivers": [
+    "Positive: Growth of AI-augmented specialist roles and increased technology adoption",
+    "Negative: Decline in traditional manual roles and potential displacement of low-skill workers"
+  ],
+  "uncertainties": [
+    "Extent to which new specialist roles will absorb displaced workers depends on training and skill development",
+    "Future regulatory or economic factors could accelerate or slow AI adoption and its impact on employment"
+  ],
+  "evidence_summary": "AI adoption up 12%; manual roles down 9%; specialist roles up 11%; overall employment trend stable",
+  "sources": [
+    {
+      "document": "construction___engineering___cement___metals_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:30:28.192705Z",
+  "calibrated_probability": 80.98
+}

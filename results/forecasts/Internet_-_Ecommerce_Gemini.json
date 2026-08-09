@@ -1,0 +1,37 @@
+{
+  "industry": "Internet / Ecommerce",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a consistent increasing trajectory with a 6.2% growth rate.",
+    "There is a significant shift toward AI-augmented specialist roles, which have seen a 23% growth.",
+    "High adoption rates of AI tools (42%) are driving a transformation in job requirements.",
+    "The decline in manual roles is being offset by the growth in specialized technical roles."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools across firms",
+    "High demand for AI-augmented specialist roles"
+  ],
+  "negative_drivers": [
+    "Decreasing demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The net impact depends on whether the growth in specialist roles can fully offset the 18% drop in manual roles",
+    "Medium job volatility suggests potential fluctuations in the transition period"
+  ],
+  "evidence_summary": "The industry is experiencing a structural shift where manual role demand is declining while AI-specialist demand is rising, set against a backdrop of increasing historical employment growth and high AI tool adoption.",
+  "sources": [
+    {
+      "document": "internet___ecommerce_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:36:46.528004Z"
+}

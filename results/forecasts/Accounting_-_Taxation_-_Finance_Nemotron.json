@@ -1,0 +1,36 @@
+{
+  "industry": "Accounting / Taxation / Finance",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption rose by 48% across firms, indicating strong technological uptake.",
+    "Demand for AI-augmented specialist roles increased by 28%, showing new job creation.",
+    "Traditional manual role demand fell by 8%, suggesting some displacement.",
+    "Historical employment trend was stable with low volatility and a modest 3.3% growth rate.",
+    "The combined evidence points to a net shift toward higher‑skill AI‑supported positions, likely raising overall demand."
+  ],
+  "key_drivers": [
+    "Positive: 48% increase in AI tools adoption; Positive: 28% growth in demand for AI‑augmented specialist roles",
+    "Negative: 8% decline in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "Evidence limited to two documents; lacks broader macroeconomic or sector‑wide data.",
+    "Unclear how the 28% growth in specialist roles offsets the 8% decline in manual roles across the entire workforce.",
+    "Potential skill‑gap barriers could slow the transition to AI‑augmented jobs."
+  ],
+  "evidence_summary": "AI adoption is rising sharply in Indian accounting/tax/finance firms, boosting demand for AI‑augmented specialist roles while reducing demand for traditional manual tasks.",
+  "sources": [
+    {
+      "document": "accounting___taxation___finance_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:33:20.841551Z"
+}

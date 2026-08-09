@@ -1,0 +1,39 @@
+{
+  "industry": "IT-Hardware & Networking",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical data shows a strong upward trend with a 20.7% growth rate.",
+    "Rapid adoption of AI tools (32% increase) is driving a shift toward specialized roles.",
+    "The growth in AI-augmented specialist roles (18%) offsets the decline in manual roles (19%).",
+    "High job volatility suggests a significant structural transformation in the workforce."
+  ],
+  "key_drivers": [
+    "High demand for AI-augmented specialist roles",
+    "Rapid adoption of AI tools across firms",
+    "Historical sustained growth in the sector"
+  ],
+  "negative_drivers": [
+    "Significant decline in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "High job volatility makes long-term direction less predictable",
+    "The net impact depends on the speed of transition from manual to specialist roles"
+  ],
+  "evidence_summary": "The industry is experiencing a structural shift where traditional manual roles are declining, but this is being countered by significant growth in AI-augmented specialist roles and a strong historical growth trend.",
+  "sources": [
+    {
+      "document": "it-hardware_and_networking_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:05:43.949687Z",
+  "calibrated_probability": 75.0
+}

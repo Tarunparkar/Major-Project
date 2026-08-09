@@ -1,0 +1,39 @@
+{
+  "industry": "Architecture / Interior Designing",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical employment trend shows an increasing growth rate of 7.9% over the observation period, indicating a positive baseline.",
+    "AI tools adoption in the industry has increased by 42%, suggesting a transformation that may create new roles and enhance productivity.",
+    "Demand for AI-augmented specialist roles grew by 35%, while traditional manual roles dropped by 14%, indicating a net shift toward higher-skilled positions.",
+    "The overall job numbers (latest 2779, average 2914) are relatively stable with medium volatility, suggesting resilience against displacement.",
+    "The evidence points to a net positive effect on employment due to the growth in specialist roles outweighing the decline in manual roles."
+  ],
+  "key_drivers": [
+    "Increased adoption of AI tools (42% rise) leading to new job categories and demand for AI-augmented specialists.",
+    "Growth in AI-augmented specialist roles (35% increase) contributing to overall employment expansion.",
+    "Historical upward trend in employment (7.9% growth) providing a positive foundation."
+  ],
+  "uncertainties": [
+    "The 14% decline in traditional manual roles may offset some gains, but the magnitude is smaller than the specialist growth.",
+    "Medium job volatility suggests potential fluctuations that could affect the net direction.",
+    "The evidence does not specify the timeline for the AI adoption and role shifts, so the 2030 outcome may vary.",
+    "The overall employment numbers are relatively small (around 2800 jobs), making percentage changes potentially less representative of the broader industry."
+  ],
+  "evidence_summary": "The architecture and interior designing industry in India has shown an increasing employment trend with a 7.9% growth rate. AI adoption has surged by 42%, leading to a 35% increase in AI-augmented specialist roles but a 14% drop in traditional manual roles. The net effect appears positive, with new roles likely to outpace displacement, though medium volatility and the small absolute job numbers introduce uncertainty.",
+  "sources": [
+    {
+      "document": "architecture___interior_designing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:34:25.888432Z",
+  "calibrated_probability": 84.7
+}

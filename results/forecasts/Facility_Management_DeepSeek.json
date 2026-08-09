@@ -1,0 +1,36 @@
+{
+  "industry": "Facility Management",
+  "employment_direction": "Increase",
+  "probability": 58.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "Documented a 29% growth in demand for AI-augmented specialist roles, indicating new employment creation in the sector.",
+    "Traditional manual roles declined by 7%, but the net shift appears to be toward more (and new) AI-driven positions rather than pure job loss.",
+    "A 26% increase in AI tools adoption among Facility Management firms suggests ongoing transformation that may continue to generate specialist demand.",
+    "Historical trend shows a –6.7% growth rate, but the latest adversarial evidence (specialist role growth) signals a possible directional change not fully captured by past data.",
+    "The provided evidence is limited to two documents with partial time coverage, creating moderate uncertainty about the net aggregate impact by 2030."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools (26% increase) driving demand for specialist roles.",
+    "Growing need for AI-augmented roles (29% growth) offsetting decline in traditional manual jobs."
+  ],
+  "uncertainties": [
+    "The decline in traditional manual roles (–7%) may accelerate or decelerate unpredictably as AI adoption matures.",
+    "The observation period for employment trend ends in Mar-2026, leaving a gap to 2030 where extrapolation is uncertain.",
+    "Net employment direction depends on whether specialist role growth outpaces continued manual role decline over the next several years."
+  ],
+  "evidence_summary": "Employment in Facility Management historically declined (–6.7%) with drop in manual roles, but recent evidence shows strong growth in AI-augmented specialist roles and widespread AI tool adoption, suggesting a potential net-positive employment shift by 2030.",
+  "sources": [
+    {
+      "document": "facility_management_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:35:56.853546Z"
+}

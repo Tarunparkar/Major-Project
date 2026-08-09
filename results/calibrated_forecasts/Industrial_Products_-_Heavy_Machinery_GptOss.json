@@ -1,0 +1,27 @@
+{
+  "industry": "Industrial Products / Heavy Machinery",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical trend shows a 19.6% growth rate and high job volatility, indicating a dynamic labor market that can absorb new roles.",
+    "AI tools adoption rose 14% and AI\u2011augmented specialist roles grew 22%, offsetting the 11% decline in manual roles.",
+    "The net shift toward higher\u2011skill positions suggests overall employment will rise as the industry expands.",
+    "The high volatility and rapid adoption of AI imply that new job categories will emerge, supporting a net increase in demand.",
+    "The evidence is consistent but limited, so the forecast carries moderate uncertainty."
+  ],
+  "sources": [
+    {
+      "document": "industrial_products___heavy_machinery_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:30:46.317996Z",
+  "calibrated_probability": 86.92
+}

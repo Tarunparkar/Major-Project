@@ -1,0 +1,35 @@
+{
+  "industry": "Hotels / Restaurants / Airlines / Travel",
+  "employment_direction": "Increase",
+  "probability": 58.0,
+  "confidence": 62.0,
+  "reasoning": [
+    "AI tools adoption rose 16%, indicating a broad shift toward automation and AI augmentation.",
+    "Demand for manual roles fell 17% while AI‑augmented specialist roles grew 29%, showing a net shift toward higher‑skill AI roles.",
+    "Historical employment trend is stable with a slight decline (-1.1%), suggesting any net change will be modest.",
+    "Growth in specialist roles likely offsets manual role losses, pointing to a net increase in overall employment demand."
+  ],
+  "key_drivers": [
+    "Positive: growth of AI‑augmented specialist roles, increased AI adoption, potential for new service offerings.",
+    "Negative: decline in manual roles, risk of further automation, overall industry growth rate negative."
+  ],
+  "uncertainties": [
+    "How effectively AI adoption translates into new jobs versus task automation.",
+    "Skill mismatch between existing workforce and new AI‑augmented roles.",
+    "Economic and policy factors that could alter industry growth."
+  ],
+  "evidence_summary": "16% rise in AI tools adoption; 17% drop in manual role demand; 29% rise in AI‑augmented specialist role demand.",
+  "sources": [
+    {
+      "document": "hotels___restaurants___airlines___travel_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:20:36.271125Z"
+}

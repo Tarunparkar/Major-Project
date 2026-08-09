@@ -1,0 +1,35 @@
+{
+  "industry": "Courier / Transportation / Freight",
+  "employment_direction": "Stable",
+  "probability": 60.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "AI route optimization and robotic sorting adoption grew 40% in logistics hubs, indicating new job creation in tech-driven roles.",
+    "Manual parcel sorting and dispatch coordinator roles declined 28%, showing displacement of traditional positions.",
+    "The increase in automated fleet tracking roles by 9% suggests a partial offset to job losses, leading to a net neutral effect."
+  ],
+  "key_drivers": [
+    "Positive: AI route optimization, robotic warehouse sorting, automated fleet tracking roles",
+    "Negative: Decline in manual parcel sorting, decline in dispatch coordinator roles"
+  ],
+  "uncertainties": [
+    "Uncertain pace of AI adoption across all freight operations",
+    "Potential skill gaps for new AI-focused roles",
+    "Economic fluctuations could alter hiring patterns"
+  ],
+  "evidence_summary": "AI-driven automation is expanding in logistics hubs, replacing manual sorting and dispatch roles while creating new automated fleet tracking positions, resulting in a balanced net employment effect.",
+  "sources": [
+    {
+      "document": "courier___transportation___freight_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:36:12.931221Z",
+  "calibrated_probability": 82.18
+}

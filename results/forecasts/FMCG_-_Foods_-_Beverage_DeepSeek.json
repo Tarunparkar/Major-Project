@@ -1,0 +1,39 @@
+{
+  "industry": "FMCG / Foods / Beverage",
+  "employment_direction": "Stable",
+  "probability": 55.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical employment trend shows a -3.0% decline, but the latest job count (5420) is above the average (5304), indicating a slight recent recovery.",
+    "AI adoption has increased by 49% in the industry, but this is offset by a 10% drop in manual roles and a 25% growth in AI-augmented specialist roles, suggesting a shift rather than a net loss.",
+    "The net effect of these opposing trends (decline in manual roles, growth in specialist roles) is likely to balance out, leading to stable overall employment demand.",
+    "Low job volatility and the observation period ending in 2026 (before 2030) add uncertainty, but the current data does not strongly indicate a clear net increase or decrease by 2030."
+  ],
+  "key_drivers": [
+    "Growth in AI-augmented specialist roles (25% increase) may offset losses in manual roles.",
+    "High AI adoption (49% increase) could drive demand for new skill sets and roles."
+  ],
+  "negative_drivers": [
+    "Decline in traditional manual roles (10% drop) reduces employment for lower-skilled positions.",
+    "Historical trend of -3.0% growth suggests ongoing structural contraction in some segments."
+  ],
+  "uncertainties": [
+    "The evidence covers only up to 2026, leaving a gap to 2030 where AI impact could accelerate or plateau.",
+    "The balance between manual role decline and specialist role growth is not quantified in absolute numbers, making net impact unclear.",
+    "The 49% AI adoption rate may lead to further automation, but the extent of job creation from new roles is uncertain."
+  ],
+  "evidence_summary": "AI adoption in FMCG is rising, with a shift from manual to specialist roles. Historical employment is slightly declining, but current job numbers are above average. The net impact by 2030 is likely stable, with a slight tilt toward transformation rather than net loss.",
+  "sources": [
+    {
+      "document": "fmcg___foods___beverage_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:11:31.954969Z"
+}

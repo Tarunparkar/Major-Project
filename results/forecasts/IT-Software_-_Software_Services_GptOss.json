@@ -1,0 +1,36 @@
+{
+  "industry": "IT-Software / Software Services",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI developer tools adoption rose 42%, indicating a strong push for AI-enabled development practices.",
+    "Manual QA roles fell 18% while AI software engineering roles grew 35%, showing a net creation of higher-skilled positions.",
+    "The historical trend shows an 18.5% growth rate and high volatility, suggesting the sector can absorb new AI roles without a net loss.",
+    "The evidence points to a net positive shift in demand for AI-related software professionals.",
+    "The data set is limited to two documents, so the forecast is based on a narrow evidence base."
+  ],
+  "key_drivers": [
+    "Positive: rapid AI tool adoption, growth of AI software engineering roles",
+    "Negative: decline in manual QA testing, potential displacement of low-skill roles"
+  ],
+  "uncertainties": [
+    "Limited evidence scope may miss broader industry shifts",
+    "High job volatility could amplify short-term losses",
+    "Future AI adoption rates may plateau or accelerate unpredictably"
+  ],
+  "evidence_summary": "AI tool adoption and AI engineering roles are expanding, while manual QA roles are shrinking, indicating a net increase in demand for AI-focused software professionals.",
+  "sources": [
+    {
+      "document": "it-software___software_services_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:15:46.262078Z"
+}

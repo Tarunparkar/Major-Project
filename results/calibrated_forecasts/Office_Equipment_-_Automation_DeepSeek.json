@@ -1,0 +1,43 @@
+{
+  "industry": "Office Equipment / Automation",
+  "employment_direction": "Decrease",
+  "probability": 72.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical data shows a declining trend of -11.2% with job numbers falling from an average of 1150 to 820, indicating persistent contraction.",
+    "Evidence shows traditional office equipment technician and manual filing clerk roles fell by 34%, while IT cloud maintenance roles rose by only 8%, suggesting net job losses.",
+    "The 52% increase in AI document classification adoption likely accelerates the shift away from manual and traditional roles without a corresponding large increase in new roles.",
+    "The modest growth in IT cloud maintenance is insufficient to offset the much larger decline in traditional roles according to the provided evidence.",
+    "The evidence is consistent with a net decrease in employment demand, though future technology adoption and retraining could moderate the trend."
+  ],
+  "key_drivers": [
+    "Growth in IT cloud maintenance roles (8% increase) as offices adopt cloud systems.",
+    "AI document classification and paperless systems may create some demand for system administrators and AI tool overseers."
+  ],
+  "negative_drivers": [
+    "Traditional office equipment technician roles and manual filing clerk roles are declining by 34%.",
+    "Cloud paperless systems and AI automation reduce the need for physical office equipment and manual document handling.",
+    "Historical trend already shows a -11.2% growth rate with high volatility."
+  ],
+  "uncertainties": [
+    "The relative sizes of the declining traditional segment versus the growing IT segment are not specified, limiting precision.",
+    "The pace of AI adoption could accelerate or slow, potentially changing net employment impact.",
+    "New job categories beyond IT cloud maintenance may emerge, but not evidenced in the provided data.",
+    "High job volatility indicates unpredictable fluctuations that could affect the 2030 forecast."
+  ],
+  "evidence_summary": "Cloud paperless and AI document classification adoption increased by 52%, but traditional office equipment and filing roles fell by 34%, while IT cloud maintenance roles grew by only 8%, collectively pointing to a net contraction in employment demand.",
+  "sources": [
+    {
+      "document": "office_equipment___automation_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:14:36.172345Z",
+  "calibrated_probability": 87.77
+}

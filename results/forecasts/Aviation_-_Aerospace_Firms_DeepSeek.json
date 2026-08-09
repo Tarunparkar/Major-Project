@@ -1,0 +1,41 @@
+{
+  "industry": "Aviation / Aerospace Firms",
+  "employment_direction": "Stable",
+  "probability": 55.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical employment trend shows an increasing trajectory with a 10.7% growth rate and low volatility over the observation period.",
+    "Adoption of AI tools increased by 29%, indicating transformation rather than pure contraction.",
+    "Demand for traditional manual roles dropped by 28%, while demand for AI-augmented specialist roles grew by 42%, suggesting a compositional shift.",
+    "Net effect is unclear: the decline in manual roles could offset growth in specialist roles, leading to overall stable employment levels.",
+    "Evidence does not provide aggregate employment numbers, only directional changes in role types, creating uncertainty about net impact."
+  ],
+  "key_drivers": [
+    "Rising adoption of AI tools (29% increase) creating new specialist roles.",
+    "42% growth in demand for AI-augmented specialist positions.",
+    "Historical growth rate of 10.7% suggests underlying industry expansion."
+  ],
+  "negative_drivers": [
+    "28% drop in demand for traditional manual roles indicates displacement risk.",
+    "Medium job volatility could amplify negative effects if transition is not smooth."
+  ],
+  "uncertainties": [
+    "The scale of manual role decline relative to specialist role growth is unknown from the data.",
+    "Time lag between adoption and employment impact is not captured.",
+    "No evidence on how quickly workers can transition from manual to AI-augmented roles."
+  ],
+  "evidence_summary": "Employment in Aviation/Aerospace historically increased, but recent data shows a significant shift: AI tool adoption rose 29%, demand for manual roles dropped 28%, and demand for AI-specialist roles grew 42%, suggesting transformation with uncertain net employment effect.",
+  "sources": [
+    {
+      "document": "aviation___aerospace_firms_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:23:20.318989Z"
+}

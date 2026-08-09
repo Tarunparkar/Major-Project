@@ -1,0 +1,38 @@
+{
+  "industry": "Mining",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical employment in mining has been increasing at a 23.3% growth rate, indicating overall sector expansion.",
+    "AI tools adoption rose by 28% across Indian mining firms, enabling new technology\u2011driven roles.",
+    "Demand for AI\u2011augmented specialist roles grew by 37% while traditional manual roles fell by 19%, showing a shift toward higher\u2011skill positions.",
+    "The net effect of these shifts suggests a gain in employment demand for skilled professionals despite losses in manual jobs.",
+    "High job volatility observed in the data introduces uncertainty about the stability of these trends."
+  ],
+  "key_drivers": [
+    "Positive: AI adoption, growth in AI\u2011augmented specialist roles, overall industry expansion.",
+    "Negative: Decline in traditional manual roles."
+  ],
+  "uncertainties": [
+    "High job volatility in the observed period.",
+    "Limited data on reskilling capacity of the workforce.",
+    "Pace of AI adoption versus job creation timing.",
+    "Observation period ends in 2026, leaving uncertainty for 2030\u2011evidence_summary",
+    "sourcesources: "
+  ],
+  "sources": [
+    {
+      "document": "mining_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T17:23:49.825025Z",
+  "calibrated_probability": 88.59
+}

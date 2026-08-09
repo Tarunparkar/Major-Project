@@ -1,0 +1,36 @@
+{
+  "industry": "Fertilizers / Pesticides",
+  "employment_direction": "Stable",
+  "probability": 60.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "Historical employment trend shows a 7.7% decrease, but this is based on data ending March 2026, not 2030.",
+    "AI tool adoption increased by 35%, indicating transformation rather than pure job loss.",
+    "Demand for traditional manual roles dropped 27%, while AI-augmented specialist roles grew 22%, suggesting a shift in job composition.",
+    "The net effect of declining manual roles and rising specialist roles could balance total employment demand.",
+    "Evidence does not quantify the absolute number of jobs gained vs. lost, making net direction uncertain."
+  ],
+  "key_drivers": [
+    "Positive: 22% growth in demand for AI-augmented specialist roles.",
+    "Negative: 27% drop in demand for traditional manual roles."
+  ],
+  "uncertainties": [
+    "The net numerical impact of a 27% decline in manual roles versus a 22% increase in specialist roles is unknown.",
+    "The 35% AI adoption rate may accelerate or decelerate beyond the observation period.",
+    "Historical trend of -7.7% may not persist if AI creates new job categories not yet captured."
+  ],
+  "evidence_summary": "Employment in Fertilizers/Pesticides has been decreasing historically, but AI adoption is rising sharply, with a shift from manual to specialist roles. The net employment direction by 2030 is uncertain due to opposing trends.",
+  "sources": [
+    {
+      "document": "fertilizers___pesticides_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:13:41.337330Z"
+}

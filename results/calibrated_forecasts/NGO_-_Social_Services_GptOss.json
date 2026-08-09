@@ -1,0 +1,36 @@
+{
+  "industry": "NGO / Social Services",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "AI tools adoption rose 42% indicating a shift toward technology-enabled work",
+    "Demand for manual roles fell 27% while AI-augmented specialist roles grew 37% suggesting new job creation",
+    "Historical trend shows stable growth (3.4%) and low volatility, supporting a modest upward shift",
+    "The net effect of new specialist roles likely outweighs losses from manual roles"
+  ],
+  "key_drivers": [
+    "Positive: Rising AI-augmented specialist demand, technology adoption",
+    "Negative: Displacement of traditional manual roles"
+  ],
+  "uncertainties": [
+    "Extent to which specialist roles fully replace manual roles",
+    "Availability of training and upskilling for displaced workers",
+    "Policy and funding support for AI integration"
+  ],
+  "evidence_summary": "AI adoption is increasing in NGOs, manual roles are declining, but specialist roles are growing, pointing to a net positive employment shift.",
+  "sources": [
+    {
+      "document": "ngo___social_services_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:32:16.577528Z",
+  "calibrated_probability": 84.79
+}

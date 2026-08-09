@@ -1,0 +1,38 @@
+{
+  "industry": "Consumer Durables",
+  "employment_direction": "Increase",
+  "probability": 72.0,
+  "confidence": 68.0,
+  "reasoning": [
+    "Historical employment trend shows a 21% growth rate, indicating an expanding workforce in Consumer Durables.",
+    "Demand for AI-augmented specialist roles grew by 35%, outpacing the 25% decline in traditional manual roles, suggesting net positive employment demand if specialist roles are sufficiently large.",
+    "AI tools adoption increased by 19% across firms, supporting the creation of new specialist roles and transformation of existing jobs.",
+    "High job volatility introduces uncertainty about the magnitude and sustainability of the net effect, but the overall direction is likely upward.",
+    "The conflicting signals of declining manual roles and growing specialist roles require careful weighting; however, the historical growth trend and stronger specialist growth point to an increase."
+  ],
+  "key_drivers": [
+    "35% growth in AI-augmented specialist roles",
+    "19% increase in AI tools adoption across firms",
+    "Historical 21% employment growth rate"
+  ],
+  "uncertainties": [
+    "Relative sizes of manual versus specialist role categories are unknown, so net impact could be smaller or negative if specialist base is much smaller.",
+    "High job volatility makes it difficult to project long-term trends from short-term data.",
+    "The time horizon to 2030 introduces potential for further automation or economic shifts not captured in current evidence."
+  ],
+  "evidence_summary": "The Consumer Durables industry has experienced a 21% historical employment growth with high volatility. Recent evidence shows a 19% rise in AI adoption, a 25% drop in manual roles, and a 35% increase in AI-augmented specialist roles, indicating a shift toward higher-skilled positions that likely results in net employment growth.",
+  "sources": [
+    {
+      "document": "consumer_durables_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:19:07.961349Z",
+  "calibrated_probability": 87.77
+}

@@ -1,0 +1,35 @@
+{
+  "industry": "Defence / Government",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Industry has shown a 24% growth rate historically, indicating an upward trend.",
+    "AI tools adoption rose 32%, signaling a shift toward AI‑driven roles.",
+    "Demand for manual roles fell 30% but AI‑augmented specialist roles grew 13%, partially offsetting the decline.",
+    "High job volatility introduces uncertainty into the trajectory.",
+    "Overall evidence points to a net increase in employment demand for professionals by 2030."
+  ],
+  "key_drivers": [
+    "Positive: AI adoption creating new specialist roles",
+    "Negative: Displacement of traditional manual roles"
+  ],
+  "uncertainties": [
+    "High volatility may accelerate or dampen growth",
+    "Policy and regulatory changes could alter AI integration pace"
+  ],
+  "evidence_summary": "AI adoption is rising, manual roles are declining, but AI‑specialist roles are growing, suggesting a net positive shift in employment demand.",
+  "sources": [
+    {
+      "document": "defence___government_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:34:57.682942Z"
+}

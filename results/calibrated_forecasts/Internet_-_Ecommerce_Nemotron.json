@@ -1,0 +1,38 @@
+{
+  "industry": "Internet / Ecommerce",
+  "employment_direction": "Decrease",
+  "probability": 65.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "AI tools adoption increased by 13% across Internet/Ecommerce firms in India.",
+    "Demand for traditional manual roles fell by 33% while demand for AI-augmented specialist roles rose by 18%.",
+    "Historical employment trend for the sector was stable with low growth (0.9%) and low volatility.",
+    "The larger decline in manual roles relative to growth in specialist roles suggests a net reduction in overall job demand.",
+    "Uncertainties remain about the relative size of manual versus specialist roles and other mitigating factors."
+  ],
+  "key_drivers": [
+    "Increase in AI tools adoption (positive driver for AI-augmented roles)",
+    "Growth in AI-augmented specialist roles (positive driver)",
+    "Decline in traditional manual roles (negative driver)"
+  ],
+  "uncertainties": [
+    "Limited data on the proportion of manual versus specialist roles in the total workforce.",
+    "Short observation period and lack of broader macroeconomic context.",
+    "Potential offsetting effects from new job creation not captured in the evidence."
+  ],
+  "evidence_summary": "AI adoption is rising, causing a shift from manual to specialist roles, with a larger drop in manual roles than growth in specialist roles, indicating a likely net employment decline.",
+  "sources": [
+    {
+      "document": "internet___ecommerce_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:59:59.731745Z",
+  "calibrated_probability": 83.96
+}

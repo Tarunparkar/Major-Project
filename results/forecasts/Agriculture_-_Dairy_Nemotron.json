@@ -1,0 +1,36 @@
+{
+  "industry": "Agriculture / Dairy",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 62.0,
+  "reasoning": [
+    "Precision agriculture and IoT AI adoption increased by 12% in rural dairy and farming cooperatives, indicating growing AI integration.",
+    "Manual harvesting labor demand fell by 4%, showing displacement of low‑skill labor due to automation.",
+    "Agricultural AI data analyst roles rose by 15%, reflecting creation of higher‑skill professional positions.",
+    "Historical employment trend is stable with a 6.2% growth rate and low volatility, suggesting the sector can absorb changes without major shocks.",
+    "The net effect of AI‑driven job gains (+15%) and losses (‑4%) points toward a modest increase in professional employment."
+  ],
+  "key_drivers": [
+    "Growth of AI‑enabled precision agriculture and IoT creating demand for AI data analysts and related professional roles.",
+    "Automation of manual harvesting reducing demand for low‑skill labor."
+  ],
+  "uncertainties": [
+    "Pace of AI adoption beyond current cooperatives and its scalability to smallholder farms.",
+    "Ability of the workforce to reskill for AI‑centric roles.",
+    "Potential regulatory or economic factors that could slow AI integration by 2030."
+  ],
+  "evidence_summary": "AI adoption in Indian dairy and farming cooperatives is rising (+12%), manual harvesting jobs are declining (‑4%), while AI data analyst positions are growing (+15%), indicating a shift toward higher‑skill employment.",
+  "sources": [
+    {
+      "document": "agriculture___dairy_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:57:19.225076Z"
+}

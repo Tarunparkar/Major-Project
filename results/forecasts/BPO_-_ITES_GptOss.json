@@ -1,0 +1,36 @@
+{
+  "industry": "BPO / ITES",
+  "employment_direction": "Increase",
+  "probability": 60.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "19% rise in AI tool adoption signals deep integration into BPO/ITES workflows.",
+    "26% growth in AI‑augmented specialist roles indicates new job creation outweighing manual role losses.",
+    "14% decline in manual roles is offset by specialist role expansion, suggesting a net positive effect.",
+    "Historical stability combined with transformation trends points toward a modest increase rather than decline.",
+    "Limited data on total job counts introduces uncertainty in the magnitude of the net change."
+  ],
+  "key_drivers": [
+    "Positive: AI adoption, demand for AI‑augmented specialist roles",
+    "Negative: decline in manual roles, potential automation of specialist tasks"
+  ],
+  "uncertainties": [
+    "Insufficient data on overall job numbers to quantify net change",
+    "Possible future automation of specialist roles could erode gains",
+    "Policy or regulatory shifts could alter adoption rates"
+  ],
+  "evidence_summary": "AI adoption is rising, manual roles are shrinking, while AI‑augmented specialist roles are growing, indicating a transformation that likely leads to a modest net increase in employment.",
+  "sources": [
+    {
+      "document": "bpo___ites_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:16:26.815011Z"
+}

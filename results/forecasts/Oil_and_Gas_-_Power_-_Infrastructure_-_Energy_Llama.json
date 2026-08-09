@@ -1,0 +1,33 @@
+{
+  "industry": "Oil and Gas / Power / Infrastructure / Energy",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend of increasing employment in the industry, combined with a growth rate of 8.6%, suggests a strong foundation for future job growth.",
+    "The 45% increase in AI tools adoption across firms in the industry indicates a transformation towards more technology-augmented roles, potentially creating new job opportunities.",
+    "The growth in demand for AI-augmented specialist roles by 23% while traditional manual roles decreased by 30% implies a shift towards more skilled and technology-oriented jobs, which could lead to an overall increase in employment demand for professionals with the right skills."
+  ],
+  "key_drivers": [
+    "Increased adoption of AI tools",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "The impact of AI on displacing traditional jobs could be more significant than anticipated, leading to a decrease in certain types of employment.",
+    "The industry's ability to adapt and train workers for new AI-augmented roles is uncertain and could affect the overall employment direction."
+  ],
+  "evidence_summary": "The industry is experiencing a shift towards AI adoption and skilled roles, with historical employment growth and a significant increase in AI tools adoption.",
+  "sources": [
+    {
+      "document": "oil_and_gas___power___infrastructure___energy_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:10:02.297855Z"
+}

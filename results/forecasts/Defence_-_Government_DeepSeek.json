@@ -1,0 +1,37 @@
+{
+  "industry": "Defence / Government",
+  "employment_direction": "Increase",
+  "probability": 55.0,
+  "confidence": 50.0,
+  "reasoning": [
+    "Historical employment trend shows an increasing trajectory with an 18.4% growth rate over the observation period (Mar-2022 to Mar-2026).",
+    "AI tools adoption in Defence/Government firms increased by 27%, indicating a shift toward technology-driven roles that could create new specialist positions.",
+    "Demand for AI-augmented specialist roles grew by 15%, while traditional manual roles declined by 26%, suggesting a transformation rather than a net reduction in total employment.",
+    "High job volatility implies rapid changes, but the overall direction from the historical trend and specialist role growth points toward net employment increase.",
+    "Without absolute base numbers for manual versus specialist roles, the net effect remains uncertain, but the combination of historical growth and positive AI adoption signals a likely increase."
+  ],
+  "key_drivers": [
+    "27% increase in AI tools adoption across Defence/Government firms, driving demand for AI-augmented roles.",
+    "15% growth in demand for AI-augmented specialist roles, indicating new employment opportunities.",
+    "Historical employment trend of 18.4% growth suggests underlying expansion in the industry."
+  ],
+  "uncertainties": [
+    "Relative sizes of manual and specialist role bases are unknown, so the net employment impact of a 26% decline in manual roles versus a 15% increase in specialist roles cannot be precisely calculated.",
+    "High job volatility makes future trends less predictable, and the observation period ends in 2026, leaving a gap to 2030.",
+    "The evidence does not specify whether the growth in specialist roles fully compensates for manual role losses, nor the pace of future AI adoption."
+  ],
+  "evidence_summary": "The employment summary shows an increasing historical trend with 18.4% growth and high volatility. Retrieved evidence indicates a 27% rise in AI tools adoption, a 26% drop in traditional manual roles, and a 15% increase in AI-augmented specialist roles. This suggests a transformation toward AI-enabled jobs, with net employment likely increasing but subject to uncertainty.",
+  "sources": [
+    {
+      "document": "defence___government_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:14:17.386127Z"
+}

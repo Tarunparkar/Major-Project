@@ -1,0 +1,33 @@
+{
+  "industry": "Real Estate / Property",
+  "employment_direction": "Increase",
+  "probability": 72.0,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows an increasing employment rate in the Real Estate / Property industry, with a growth rate of 6.7%, indicating a strong foundation for future growth.",
+    "The adoption of AI tools has increased by 30% across Real Estate / Property firms in India, suggesting a transformation towards more technology-augmented roles.",
+    "Demand for AI-augmented specialist roles has grown by 21%, while traditional manual roles have decreased, indicating a shift towards more skilled and technology-oriented jobs."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools and technology",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "Potential job displacement due to automation of traditional manual roles",
+    "Uncertainty in the pace and extent of AI adoption across the industry"
+  ],
+  "evidence_summary": "The industry has shown increasing employment trends, and the adoption of AI tools and growing demand for AI-augmented specialist roles are expected to drive employment growth, despite some uncertainty and potential job displacement risks.",
+  "sources": [
+    {
+      "document": "real_estate___property_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:09:09.753159Z"
+}

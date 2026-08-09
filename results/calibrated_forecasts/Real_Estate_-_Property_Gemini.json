@@ -1,0 +1,38 @@
+{
+  "industry": "Real Estate / Property",
+  "employment_direction": "Stable",
+  "probability": 65.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trends show a slight decrease in employment with low volatility.",
+    "High adoption of AI tools (51%) is driving a shift from manual roles to specialist roles.",
+    "The growth in AI-augmented roles (15%) partially offsets the decline in traditional manual roles (10%).",
+    "The net impact is a structural transformation of the workforce rather than a clear directional surge or collapse."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools across firms",
+    "Increased demand for AI-augmented specialist roles"
+  ],
+  "negative_drivers": [
+    "Decline in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The net effect of role transformation on total headcount remains unclear",
+    "The speed of transition from manual to specialist roles"
+  ],
+  "evidence_summary": "The industry is experiencing a structural shift where AI adoption is high and manual role demand is falling, but this is being countered by significant growth in AI-specialist roles.",
+  "sources": [
+    {
+      "document": "real_estate___property_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:03:24.395304Z",
+  "calibrated_probability": 75.0
+}

@@ -1,0 +1,34 @@
+{
+  "industry": "Construction / Engineering / Cement / Metals",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 60.0,
+  "reasoning": [
+    "The historical trend shows a decreasing employment rate with a growth rate of -7.4%, indicating a downward trend in the industry.",
+    "The adoption of AI tools has increased by 42%, which may lead to automation of traditional manual roles, further decreasing employment demand.",
+    "The demand for traditional manual roles has already dropped by 19%, while the demand for AI-augmented specialist roles has grown, suggesting a shift towards more specialized and potentially fewer jobs."
+  ],
+  "key_drivers": [
+    "Negative: Increased adoption of AI tools leading to automation of traditional manual roles",
+    "Positive: Growing demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "The impact of AI on employment demand may vary depending on the specific sector within the industry",
+    "The rate of adoption and implementation of AI tools may influence the extent of job displacement"
+  ],
+  "evidence_summary": "The industry is experiencing a decline in employment, with increased adoption of AI tools and a shift towards more specialized roles, indicating a potential for further decrease in employment demand.",
+  "sources": [
+    {
+      "document": "construction___engineering___cement___metals_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:11:23.274859Z",
+  "calibrated_probability": 79.17
+}

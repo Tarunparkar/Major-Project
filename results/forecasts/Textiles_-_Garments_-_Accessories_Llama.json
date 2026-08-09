@@ -1,0 +1,33 @@
+{
+  "industry": "Textiles / Garments / Accessories",
+  "employment_direction": "Increase",
+  "probability": 67.5,
+  "confidence": 80.0,
+  "reasoning": [
+    "The historical trend shows an increasing employment rate in the industry with a growth rate of 12.6%, indicating a strong foundation for potential future growth.",
+    "The adoption of AI tools has increased by 50% across firms in India, which could lead to the creation of new job roles that are AI-augmented, as seen in the 14% growth of demand for such specialist roles.",
+    "Despite the drop in demand for traditional manual roles, the overall impact of AI seems to be transformative rather than purely displacing, given the growth in AI-augmented specialist roles."
+  ],
+  "key_drivers": [
+    "Adoption of AI tools leading to new job creation",
+    "Transformation of traditional roles into AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "High job volatility in the industry could affect the stability of employment growth",
+    "The rate at which AI adoption continues could influence the balance between job displacement and creation"
+  ],
+  "evidence_summary": "The industry is experiencing growth, with AI adoption transforming job roles and potentially creating new ones, despite some displacement of traditional manual roles.",
+  "sources": [
+    {
+      "document": "textiles___garments___accessories_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:18:34.180209Z"
+}

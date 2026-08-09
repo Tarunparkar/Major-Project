@@ -1,0 +1,34 @@
+{
+  "industry": "Telecom / ISP",
+  "employment_direction": "Decrease",
+  "probability": 67.5,
+  "confidence": 60.0,
+  "reasoning": [
+    "The historical trend in the Telecom / ISP industry shows a decreasing employment rate, indicating a potential continuation of this trend.",
+    "The adoption of AI tools has increased by 40%, which may lead to automation of traditional manual roles, further decreasing employment demand.",
+    "While demand for AI-augmented specialist roles has grown, the overall drop in traditional manual roles by 20% suggests a net negative impact on employment."
+  ],
+  "key_drivers": [
+    "Increased adoption of AI tools leading to automation",
+    "Growing demand for AI-augmented specialist roles"
+  ],
+  "uncertainties": [
+    "The impact of AI on employment may vary depending on the specific roles and tasks being automated",
+    "The rate of adoption of AI tools and the resulting job displacement may be influenced by various factors, including regulatory and economic conditions"
+  ],
+  "evidence_summary": "The provided evidence suggests a shift towards AI-driven automation in the Telecom / ISP industry, potentially leading to a decrease in traditional employment opportunities, despite an increase in demand for specialized roles.",
+  "sources": [
+    {
+      "document": "telecom___isp_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T14:10:34.880634Z",
+  "calibrated_probability": 79.17
+}

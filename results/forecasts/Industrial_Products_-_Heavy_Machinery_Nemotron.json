@@ -1,0 +1,34 @@
+{
+  "industry": "Industrial Products / Heavy Machinery",
+  "employment_direction": "Increase",
+  "probability": 72.0,
+  "confidence": 68.0,
+  "reasoning": [
+    "Historical employment trend shows increasing growth at 8.4% from Mar-2022 to Mar-2026.",
+    "AI tools adoption rose 16% across firms, indicating technology integration.",
+    "Demand for AI-augmented specialist roles increased 42%, suggesting new job creation.",
+    "Demand for traditional manual roles decreased 30%, indicating displacement risk.",
+    "Combined evidence points to net job growth despite some role losses, but uncertainty remains due to limited data and medium volatility."
+  ],
+  "key_drivers": [
+    "Growth in AI-augmented specialist roles (+42%) and overall industry employment increase (+8.4%) driven by AI adoption (+16%).",
+    "Decline in traditional manual roles (-30%) due to automation."
+  ],
+  "uncertainties": [
+    "Limited to two evidence sources; medium job volatility; unknown pace of AI diffusion and skill transition; potential offsetting effects not fully quantified."
+  ],
+  "evidence_summary": "Industrial Products/Heavy Machinery sector shows rising employment, rising AI adoption, growth in AI-augmented roles, and decline in manual roles.",
+  "sources": [
+    {
+      "document": "industrial_products___heavy_machinery_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:42:30.853489Z"
+}

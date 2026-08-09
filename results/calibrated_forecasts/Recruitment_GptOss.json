@@ -1,0 +1,37 @@
+{
+  "industry": "Recruitment",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tools adoption rose 45% indicating a major shift toward technology-enabled recruitment processes.",
+    "Demand for traditional manual roles fell 7% while AI-augmented specialist roles grew 26%, showing a net creation of new job categories.",
+    "The industry\u2019s historical growth rate of 8.6% and medium volatility suggest that the sector is expanding rather than contracting.",
+    "The overall employment trend remains upward, and the rise in specialist roles outweighs the decline in manual roles.",
+    "The shift is likely to generate more high-skill positions, supporting net job growth."
+  ],
+  "key_drivers": [
+    "Positive: Growth of AI-augmented specialist roles, increased efficiency and scalability of recruitment services.",
+    "Negative: Displacement of manual roles, potential skill mismatch for existing workforce."
+  ],
+  "uncertainties": [
+    "Speed and breadth of AI adoption across all recruitment firms may vary.",
+    "Availability of training and upskilling programs to transition manual workers to specialist roles.",
+    "Regulatory or market changes that could affect the demand for recruitment services."
+  ],
+  "evidence_summary": "AI adoption in recruitment firms increased 45%; manual roles declined 7%, specialist roles grew 26%; overall industry trend is increasing.",
+  "sources": [
+    {
+      "document": "recruitment_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:18:43.386282Z",
+  "calibrated_probability": 86.92
+}

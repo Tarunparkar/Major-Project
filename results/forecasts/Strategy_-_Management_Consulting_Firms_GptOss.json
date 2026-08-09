@@ -1,0 +1,36 @@
+{
+  "industry": "Strategy / Management Consulting Firms",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "Historical employment trend shows consistent growth at 8.6% over four years.",
+    "AI tools adoption rose 38%, indicating a shift toward higher productivity and new service offerings.",
+    "Demand for AI‑augmented specialist roles grew 32%, offsetting the 30% decline in manual roles.",
+    "The net effect of new specialist roles outweighs the loss of manual positions, suggesting overall employment will rise.",
+    "The current medium volatility implies some short‑term adjustments but not a long‑term contraction."
+  ],
+  "key_drivers": [
+    "Positive: Rapid AI adoption, growth of AI‑augmented specialist roles",
+    "Negative: Decline in traditional manual roles"
+  ],
+  "uncertainties": [
+    "Uncertain pace of AI adoption beyond current 38% increase",
+    "Potential skill mismatch may delay specialist hiring",
+    "Economic or regulatory changes could alter demand"
+  ],
+  "evidence_summary": "AI adoption up 38%; manual role demand down 30%; AI‑augmented specialist demand up 32%.",
+  "sources": [
+    {
+      "document": "strategy___management_consulting_firms_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:55:10.893347Z"
+}

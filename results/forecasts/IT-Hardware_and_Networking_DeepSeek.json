@@ -1,0 +1,37 @@
+{
+  "industry": "IT-Hardware & Networking",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "The historical trend is stable with a low volatility and a 3.2% growth rate, indicating a solid base for future expansion.",
+    "A 52% increase in AI tools adoption suggests that firms are investing in AI, which likely creates new roles for AI-augmented specialists.",
+    "While traditional manual roles dropped by 8%, the 39% growth in AI-augmented specialist roles more than compensates, leading to a net positive effect.",
+    "The shift from manual to specialist roles indicates a transformation rather than a net loss, supporting an overall increase in employment demand.",
+    "The evidence is consistent in showing a positive net impact, though the magnitude of the shift is not fully quantified, limiting certainty."
+  ],
+  "key_drivers": [
+    "Rapid adoption of AI tools (52% increase) driving demand for AI-augmented specialists.",
+    "Growth in specialist roles (39%) outpacing decline in manual roles, indicating net job creation.",
+    "Stable historical employment with low volatility provides a supportive environment for growth."
+  ],
+  "uncertainties": [
+    "The net effect of the 8% decline in manual roles versus the 39% growth in specialist roles is not fully quantified in absolute numbers.",
+    "The timeline of the evidence (not specified) may not align perfectly with the 2030 forecast horizon.",
+    "Potential for AI to eventually automate some specialist tasks, leading to future displacement not captured in current data."
+  ],
+  "evidence_summary": "The IT-Hardware & Networking industry in India has shown stable employment with a 3.2% growth rate. Recent evidence indicates a 52% increase in AI tool adoption, leading to a decline in traditional manual roles (-8%) but a significant rise in AI-augmented specialist roles (+39%). This suggests a net positive impact on employment demand, though the magnitude is uncertain.",
+  "sources": [
+    {
+      "document": "it-hardware_and_networking_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:12:44.883895Z"
+}

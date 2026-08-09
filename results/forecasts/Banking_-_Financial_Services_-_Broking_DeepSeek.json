@@ -1,0 +1,36 @@
+{
+  "industry": "Banking / Financial Services / Broking",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical trend shows increasing employment with a 14.3% growth rate, suggesting sustained demand.",
+    "AI adoption increased by 38% in private sector banks, and quantitative AI risk analyst roles surged by 33%, indicating new job creation.",
+    "Branch teller roles declined by 12%, but the smaller magnitude of decline compared to growth in AI roles suggests net positive effect.",
+    "Evidence is limited to private sector banks and specific roles, creating uncertainty about broader industry impact.",
+    "Overall net effect likely positive given the historical trend and emergence of AI-related positions."
+  ],
+  "key_drivers": [
+    "Increased AI adoption driving demand for specialized roles like quantitative AI risk analysts",
+    "Automation of routine tasks leading to displacement of manual teller roles"
+  ],
+  "uncertainties": [
+    "The evidence covers only private sector banks and specific job roles, not the entire industry",
+    "The net effect of displacement versus creation is uncertain due to limited data on overall employment numbers",
+    "Long-term trends beyond 2026 are not captured in the observation period"
+  ],
+  "evidence_summary": "AI adoption is increasing in Indian private sector banks, leading to growth in AI risk analyst roles but a decline in manual teller roles. The historical employment trend for the industry is increasing at 14.3%.",
+  "sources": [
+    {
+      "document": "banking___financial_services___broking_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:05:36.640122Z"
+}

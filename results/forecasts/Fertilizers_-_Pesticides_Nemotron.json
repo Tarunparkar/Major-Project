@@ -1,0 +1,36 @@
+{
+  "industry": "Fertilizers / Pesticides",
+  "employment_direction": "Increase",
+  "probability": 68.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "AI tools adoption across Fertilizers/Pesticides firms in India has risen by 36%, indicating strong technological uptake.",
+    "Demand for AI-augmented specialist roles grew by 36% while demand for traditional manual roles fell by 8%.",
+    "Historical employment in the sector shows a decreasing trend with a -7.8% growth rate, suggesting baseline pressure on jobs.",
+    "The growth in specialist roles may offset losses in manual roles, potentially leading to net employment increase.",
+    "Without absolute role numbers, the net effect remains uncertain."
+  ],
+  "key_drivers": [
+    "Positive: 36% increase in AI tools adoption; Positive: 36% growth in AI-augmented specialist roles.",
+    "Negative: 8% decline in traditional manual roles; Negative: historical -7.8% employment trend."
+  ],
+  "uncertainties": [
+    "Lack of absolute employment figures for manual vs specialist roles makes net impact uncertain.",
+    "Future AI adoption rates beyond current 36% increase are unknown.",
+    "Potential for job displacement to outpace creation if AI implementation accelerates faster than reskilling."
+  ],
+  "evidence_summary": "AI adoption is rising sharply in the Fertilizers/Pesticides sector, driving growth in AI-augmented specialist roles while reducing demand for traditional manual work, against a backdrop of overall declining employment.",
+  "sources": [
+    {
+      "document": "fertilizers___pesticides_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:48:57.993046Z"
+}

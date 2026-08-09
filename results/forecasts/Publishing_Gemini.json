@@ -1,0 +1,38 @@
+{
+  "industry": "Publishing",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Historical data shows a strong upward trend in employment with a 24.2% growth rate.",
+    "There is a significant shift toward AI-augmented specialist roles, which have seen a 24% increase in demand.",
+    "The rapid adoption of AI tools (39% increase) is driving a structural transformation rather than a simple reduction in headcount.",
+    "While manual roles are declining, the growth in specialized roles aligns with the overall increasing employment trend."
+  ],
+  "key_drivers": [
+    "High demand for AI-augmented specialist roles",
+    "Rapid adoption of AI tools across publishing firms",
+    "Strong historical growth in total employment"
+  ],
+  "negative_drivers": [
+    "Significant decline in demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "High job volatility observed in recent employment trends",
+    "The speed at which manual role displacement might offset specialist role growth"
+  ],
+  "evidence_summary": "The industry is experiencing a structural shift where traditional manual roles are decreasing, but this is being countered by a surge in AI-augmented specialist roles and a high overall growth rate in employment.",
+  "sources": [
+    {
+      "document": "publishing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:38:23.314666Z"
+}

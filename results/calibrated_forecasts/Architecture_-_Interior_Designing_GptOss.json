@@ -1,0 +1,37 @@
+{
+  "industry": "Architecture / Interior Designing",
+  "employment_direction": "Increase",
+  "probability": 70.0,
+  "confidence": 65.0,
+  "reasoning": [
+    "AI tool adoption rose 30% across firms, indicating rapid integration of technology into workflows.",
+    "Demand for traditional manual roles fell 24% while AI\u2011augmented specialist roles grew 38%, showing a net shift toward higher\u2011skill, AI\u2011enabled positions.",
+    "Historical growth of 24.8% and high volatility suggest the sector is adaptable and likely to absorb new roles rather than shrink overall.",
+    "The net increase in specialist demand outweighs the decline in manual roles, pointing to a positive employment trajectory.",
+    "The transformation is still underway, so the net effect is projected as an increase rather than a decline."
+  ],
+  "key_drivers": [
+    "Positive: Rapid AI adoption and growth of AI\u2011augmented specialist roles",
+    "Negative: Decline in traditional manual roles and potential displacement of low\u2011skill positions"
+  ],
+  "uncertainties": [
+    "Skill gaps and training availability may slow the creation of new specialist roles",
+    "Economic or regulatory changes could affect the pace of AI integration",
+    "High volatility in the sector may lead to uneven job creation across sub\u2011segments"
+  ],
+  "evidence_summary": "AI adoption up 30%; manual role demand down 24%; AI\u2011augmented specialist demand up 38%",
+  "sources": [
+    {
+      "document": "architecture___interior_designing_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "openai/gpt-oss-20b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T15:40:29.752439Z",
+  "calibrated_probability": 86.92
+}

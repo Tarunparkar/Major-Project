@@ -1,0 +1,37 @@
+{
+  "industry": "Security / Law Enforcement",
+  "employment_direction": "Stable",
+  "probability": 58.0,
+  "confidence": 55.0,
+  "reasoning": [
+    "AI computer vision surveillance adoption increased by 36% in commercial facilities, showing growing reliance on AI for security monitoring.",
+    "On-site manual security guard shift demand decreased by 22%, indicating displacement of traditional guard roles due to automation.",
+    "Remote AI video monitoring specialist roles grew by 11%, reflecting emergence of new tech\u2011focused security positions.",
+    "Historical employment trend for the sector has been stable with low volatility and a modest 1.5% growth rate, suggesting overall employment levels have not shown strong directional movement.",
+    "The combination of job losses in manual roles and gains in specialist roles points to a transformation rather than a net increase or decrease in total employment."
+  ],
+  "key_drivers": [
+    "Positive: AI adoption creates demand for remote monitoring and specialist roles.",
+    "Negative: Automation reduces demand for on\u2011site manual security guards."
+  ],
+  "uncertainties": [
+    "The pace at which AI surveillance spreads beyond commercial facilities to other sectors is unclear.",
+    "Extent and effectiveness of workforce reskilling for displaced guards remain uncertain.",
+    "Regulatory or privacy constraints could limit AI deployment and affect job creation."
+  ],
+  "evidence_summary": "AI surveillance adoption rose 36%, on\u2011site guard demand fell 22% while remote AI monitoring roles grew 11%, indicating a shift from manual to tech\u2011oriented security jobs.",
+  "sources": [
+    {
+      "document": "security___law_enforcement_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "nvidia/nemotron-3-super-120b-a12b:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T16:57:48.976693Z",
+  "calibrated_probability": 79.26
+}

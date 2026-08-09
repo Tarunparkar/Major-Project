@@ -1,0 +1,37 @@
+{
+  "industry": "Other",
+  "employment_direction": "Increase",
+  "probability": 65.0,
+  "confidence": 60.0,
+  "reasoning": [
+    "Historical trend shows increasing employment in the industry with a 14.5% growth rate.",
+    "AI tools adoption increased by 30% across firms, indicating growing demand for AI-related skills.",
+    "Demand for AI-augmented specialist roles grew by 13%, directly supporting professional employment growth.",
+    "Demand for traditional manual roles dropped by 31%, but this primarily affects non-professional roles.",
+    "High job volatility introduces uncertainty, but the shift toward specialist roles suggests net positive for professionals."
+  ],
+  "key_drivers": [
+    "30% increase in AI tools adoption across firms, driving demand for AI-skilled professionals.",
+    "13% growth in demand for AI-augmented specialist roles, indicating creation of new professional positions."
+  ],
+  "uncertainties": [
+    "The extent of continued AI adoption and its impact on professional roles beyond the observed period.",
+    "Potential displacement of some professional roles not captured in the evidence.",
+    "High job volatility in the industry may alter trends unpredictably."
+  ],
+  "evidence_summary": "The evidence shows a 30% increase in AI adoption and a 13% growth in AI-augmented specialist roles, while traditional manual roles declined by 31%. This suggests a transformation toward more professional, AI-related roles, supporting an increase in employment demand for professionals.",
+  "sources": [
+    {
+      "document": "other_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "deepseek/deepseek-v4-flash",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T13:27:14.674031Z",
+  "calibrated_probability": 84.7
+}

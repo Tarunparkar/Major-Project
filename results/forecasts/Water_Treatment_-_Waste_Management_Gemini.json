@@ -1,0 +1,37 @@
+{
+  "industry": "Water Treatment / Waste Management",
+  "employment_direction": "Increase",
+  "probability": 75.0,
+  "confidence": 70.0,
+  "reasoning": [
+    "Rapid adoption of AI tools in Indian firms is driving a shift toward specialized roles.",
+    "High growth in AI-augmented specialist roles (43%) significantly outweighs the decline in manual roles (9%).",
+    "The historical trend shows a stable foundation with a positive growth rate of 3.7%.",
+    "The transition from manual to technical roles suggests a transformation rather than a net loss of employment."
+  ],
+  "key_drivers": [
+    "High demand for AI-augmented specialist roles",
+    "Increasing adoption of AI tools across the industry"
+  ],
+  "negative_drivers": [
+    "Decreasing demand for traditional manual roles"
+  ],
+  "uncertainties": [
+    "The rate of skill transition for the existing workforce",
+    "The balance between manual job displacement and specialist job creation"
+  ],
+  "evidence_summary": "The industry is experiencing a structural shift where manual role demand is declining, but it is being offset by a significant surge in demand for AI-augmented specialists and a general increase in AI tool adoption.",
+  "sources": [
+    {
+      "document": "water_treatment___waste_management_report_2025.pdf",
+      "page": 12
+    },
+    {
+      "document": "national_employment_trends.pdf",
+      "page": 4
+    }
+  ],
+  "model": "google/gemma-4-26b-a4b-it:free",
+  "temperature": 0.2,
+  "timestamp": "2026-08-05T18:39:05.301926Z"
+}
