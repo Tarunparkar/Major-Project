@@ -1,0 +1,44 @@
+TASK F — RELIABILITY DIAGRAM BIN OCCUPANCY SUMMARY
+============================================================
+
+Analysis: 10-bin reliability diagram bin occupancy
+Source data: calibration/data/pivoted_predictions.csv
+NOTE: The train_calibration.py script uses n_bins=5 for the
+      reliability diagram plots but n_bins=10 for ECE computation.
+      This analysis uses n_bins=10 to match the ECE metric.
+
+Model: DeepSeek
+  Total observations    : 248
+  Empty bins (0 obs)    : 2 / 10
+  Under-populated bins (<5 obs, non-empty): 2
+  Well-populated bins (≥5 obs): 6
+
+Model: Gemini
+  Total observations    : 250
+  Empty bins (0 obs)    : 3 / 10
+  Under-populated bins (<5 obs, non-empty): 3
+  Well-populated bins (≥5 obs): 4
+
+Model: GptOss
+  Total observations    : 247
+  Empty bins (0 obs)    : 2 / 10
+  Under-populated bins (<5 obs, non-empty): 2
+  Well-populated bins (≥5 obs): 6
+
+Model: Llama
+  Total observations    : 249
+  Empty bins (0 obs)    : 4 / 10
+  Under-populated bins (<5 obs, non-empty): 2
+  Well-populated bins (≥5 obs): 4
+
+Model: Nemotron
+  Total observations    : 251
+  Empty bins (0 obs)    : 2 / 10
+  Under-populated bins (<5 obs, non-empty): 1
+  Well-populated bins (≥5 obs): 7
+
+INTERPRETATION:
+  Bins with 0 observations: ECE contribution is zero; reliability diagram
+  line skips that segment. No extrapolation is performed.
+  Bins with <5 observations: Estimates are noisy and should be interpreted
+  with caution. The reliability diagram may be misleading in those ranges.

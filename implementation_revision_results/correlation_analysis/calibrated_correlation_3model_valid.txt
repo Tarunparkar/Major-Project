@@ -1,0 +1,22 @@
+CALIBRATED PROBABILITY CORRELATION — VALID MODELS ONLY (DeepSeek, Gemini, GptOss)
+NOTE: Llama and Nemotron excluded due to zero-variance calibrated outputs (see calibration_collapse_note.txt)
+
+CALIBRATED PROBABILITY — PEARSON CORRELATION (3 models with variance):
+,DeepSeek,Gemini,GptOss
+DeepSeek,1.000,-0.076,-0.019
+Gemini,-0.076,1.000,-0.076
+GptOss,-0.019,-0.076,1.000
+
+CALIBRATED PROBABILITY — SPEARMAN CORRELATION (3 models with variance):
+,DeepSeek,Gemini,GptOss
+DeepSeek,1.000,-0.061,-0.019
+Gemini,-0.061,1.000,-0.061
+GptOss,-0.019,-0.061,1.000
+
+INTERPRETATION:
+- All calibrated inter-model correlations are near zero or slightly negative.
+- This indicates calibrated forecasts from the three models are largely INDEPENDENT
+  of each other across the 53 industries, which supports the multi-model ensemble rationale.
+- Llama (constant 66.56%) and Nemotron (constant 75.28%) cannot be correlated —
+  they provide no industry-discriminating signal after calibration.
+

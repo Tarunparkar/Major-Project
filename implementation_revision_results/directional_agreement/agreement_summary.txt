@@ -1,0 +1,68 @@
+TASK B — DIRECTIONAL AGREEMENT SUMMARY
+==================================================
+Total industries analysed : 53
+
+Agreement level breakdown:
+  5/5 unanimous agreement : 52 industries
+  4/5 agreement           : 1 industries
+  3/5 agreement           : 0 industries
+  ≤2/5 agreement          : 0 industries
+
+Industries predicting majority INCREASE : 53
+Industries predicting majority DECREASE : 0
+
+Industries with 5/5 unanimous agreement:
+  Accounting_-_Taxation_-_Finance → Increase
+  Advertising_-_PR_-_MR_-_Events → Increase
+  Agriculture_-_Dairy → Increase
+  Animation → Increase
+  Architecture_-_Interior_Designing → Increase
+  Auto_-_Auto_Ancillary → Increase
+  Aviation_-_Aerospace_Firms → Increase
+  BPO_-_ITES → Increase
+  Banking_-_Financial_Services_-_Broking → Increase
+  Chemicals_-_PetroChemical_-_Plastic_-_Rubber → Increase
+  Construction_-_Engineering_-_Cement_-_Metals → Increase
+  Consumer_Durables → Increase
+  Courier_-_Transportation_-_Freight → Increase
+  Defence_-_Government → Increase
+  Education_-_Teaching_-_Training → Increase
+  Electricals_-_Switchgears → Increase
+  FMCG_-_Foods_-_Beverage → Increase
+  Facility_Management → Increase
+  Fertilizers_-_Pesticides → Increase
+  Food_Processing → Increase
+  Gems_-_Jewellery → Increase
+  Hotels_-_Restaurants_-_Airlines_-_Travel → Increase
+  IT-Hardware_and_Networking → Increase
+  IT-Software_-_Software_Services → Increase
+  Industrial_Products_-_Heavy_Machinery → Increase
+  Insurance → Increase
+  Internet_-_Ecommerce → Increase
+  KPO_-_Research_-_Analytics → Increase
+  Legal → Increase
+  Media_-_Dotcom_-_Entertainment → Increase
+  Medical_-_Healthcare_-_Hospital → Increase
+  Medical_Devices_-_Equipments → Increase
+  Mining → Increase
+  NGO_-_Social_Services → Increase
+  Office_Equipment_-_Automation → Increase
+  Oil_and_Gas_-_Power_-_Infrastructure_-_Energy → Increase
+  Other → Increase
+  Pharma_-_Biotech_-_Clinical_Research → Increase
+  Printing_-_Packaging → Increase
+  Publishing → Increase
+  Real_Estate_-_Property → Increase
+  Recruitment → Increase
+  Retail → Increase
+  Security_-_Law_Enforcement → Increase
+  Semiconductors_-_Electronics → Increase
+  Shipping_-_Marine → Increase
+  Steel → Increase
+  Strategy_-_Management_Consulting_Firms → Increase
+  Telecom_-_ISP → Increase
+  Textiles_-_Garments_-_Accessories → Increase
+  Water_Treatment_-_Waste_Management → Increase
+  Wellness_-_Fitness_-_Sports_-_Beauty → Increase
+
+Industries with ≤2/5 agreement (most contested):

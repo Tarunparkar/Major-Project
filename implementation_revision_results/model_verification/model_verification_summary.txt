@@ -1,0 +1,65 @@
+TASK H — MODEL ID AND API ACCESS VERIFICATION
+============================================================
+
+Source: forecasting/models/*.py + raw forecast JSON timestamps
+NOTE: API keys were NOT read, copied, or logged.
+
+Model Class   : DeepSeek
+  Source code ID  : deepseek/deepseek-v4-flash
+  JSON observed   : deepseek/deepseek-v4-flash
+  IDs consistent  : True
+  Forecast files  : 53
+  Earliest access : 2026-08-05T13:03:53.442071Z
+  Latest access   : 2026-08-05T13:36:20.119980Z
+  API key source  : Environment variable (OPENROUTER_API_KEY[_2..5])
+
+Model Class   : Gemini
+  Source code ID  : google/gemma-4-26b-a4b-it:free
+  JSON observed   : google/gemma-4-26b-a4b-it:free
+  IDs consistent  : True
+  Forecast files  : 53
+  Earliest access : 2026-08-05T17:56:44.578731Z
+  Latest access   : 2026-08-05T18:39:23.538506Z
+  API key source  : Environment variable (OPENROUTER_API_KEY[_2..5])
+
+Model Class   : GptOss
+  Source code ID  : openai/gpt-oss-20b:free
+  JSON observed   : openai/gpt-oss-20b:free
+  IDs consistent  : True
+  Forecast files  : 53
+  Earliest access : 2026-08-05T15:15:13.345679Z
+  Latest access   : 2026-08-05T16:23:59.298168Z
+  API key source  : Environment variable (OPENROUTER_API_KEY[_2..5])
+
+Model Class   : Llama
+  Source code ID  : meta-llama/llama-3.3-70b-instruct
+  JSON observed   : meta-llama/llama-3.3-70b-instruct
+  IDs consistent  : True
+  Forecast files  : 53
+  Earliest access : 2026-08-05T14:05:57.280029Z
+  Latest access   : 2026-08-05T14:25:47.912329Z
+  API key source  : Environment variable (OPENROUTER_API_KEY[_2..5])
+
+Model Class   : Nemotron
+  Source code ID  : nvidia/nemotron-3-ultra-550b-a55b
+  JSON observed   : nvidia/nemotron-3-super-120b-a12b:free
+  IDs consistent  : False
+  Forecast files  : 53
+  Earliest access : 2026-08-05T16:33:20.841551Z
+  Latest access   : 2026-08-05T17:27:32.542800Z
+  API key source  : Environment variable (OPENROUTER_API_KEY[_2..5])
+
+NOTES ON MODEL IDs:
+  - DeepSeek  : 'deepseek/deepseek-v4-flash' (via OpenRouter)
+  - Gemini    : 'google/gemma-4-26b-a4b-it:free' (Gemma-4 26B via OpenRouter, labeled 'Gemini' in codebase)
+  - GptOss    : 'openai/gpt-oss-20b:free' (OpenAI OSS 20B via OpenRouter)
+  - Llama     : 'meta-llama/llama-3.3-70b-instruct' (Meta Llama 3.3 70B Instruct via OpenRouter)
+  - Nemotron  : 'nvidia/nemotron-3-ultra-550b-a55b' (NVIDIA Nemotron 3 Ultra via OpenRouter)
+
+CAUTION: The class named 'Gemini' in the codebase uses the OpenRouter identifier
+         'google/gemma-4-26b-a4b-it:free', which is a Gemma model, not Gemini.
+         This naming inconsistency should be clarified in the manuscript.
+
+API access is routed through OpenRouter (https://openrouter.ai).
+Temperature: 0.2 for all models.
+API keys sourced from environment variables; no keys are logged here.

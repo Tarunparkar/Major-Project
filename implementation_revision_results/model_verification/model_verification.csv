@@ -1,0 +1,6 @@
+model_class,model_id_in_source_code,model_id_observed_in_JSONs,ids_consistent,n_forecast_files,earliest_timestamp,latest_timestamp,api_access_dates_verified,api_key_source
+DeepSeek,deepseek/deepseek-v4-flash,deepseek/deepseek-v4-flash,True,53,2026-08-05T13:03:53.442071Z,2026-08-05T13:36:20.119980Z,YES — from JSON timestamps,Environment variable (OPENROUTER_API_KEY[_2..5])
+Gemini,google/gemma-4-26b-a4b-it:free,google/gemma-4-26b-a4b-it:free,True,53,2026-08-05T17:56:44.578731Z,2026-08-05T18:39:23.538506Z,YES — from JSON timestamps,Environment variable (OPENROUTER_API_KEY[_2..5])
+GptOss,openai/gpt-oss-20b:free,openai/gpt-oss-20b:free,True,53,2026-08-05T15:15:13.345679Z,2026-08-05T16:23:59.298168Z,YES — from JSON timestamps,Environment variable (OPENROUTER_API_KEY[_2..5])
+Llama,meta-llama/llama-3.3-70b-instruct,meta-llama/llama-3.3-70b-instruct,True,53,2026-08-05T14:05:57.280029Z,2026-08-05T14:25:47.912329Z,YES — from JSON timestamps,Environment variable (OPENROUTER_API_KEY[_2..5])
+Nemotron,nvidia/nemotron-3-ultra-550b-a55b,nvidia/nemotron-3-super-120b-a12b:free,False,53,2026-08-05T16:33:20.841551Z,2026-08-05T17:27:32.542800Z,YES — from JSON timestamps,Environment variable (OPENROUTER_API_KEY[_2..5])

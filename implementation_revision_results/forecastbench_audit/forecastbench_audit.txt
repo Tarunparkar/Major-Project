@@ -1,0 +1,60 @@
+TASK G — FORECASTBENCH DATASET AUDIT
+============================================================
+
+MANUSCRIPT CLAIMS:
+  Total extracted binary questions : 429
+  Usable resolved questions        : 252
+  Excluded questions               : 177
+
+VERIFIED COUNTS FROM FILES:
+  forecastbench.csv rows           : 429
+  Unique IDs in forecastbench.csv  : 429
+  Duplicate IDs in forecastbench.csv : 0
+  Answer=0 (False/No)              : 325
+  Answer=1 (True/Yes)              : 104
+
+RAW PREDICTIONS (raw_predictions.csv):
+  Total prediction rows            : 1258
+  DeepSeek: 248 unique question IDs
+  Gemini: 250 unique question IDs
+  GptOss: 247 unique question IDs
+  Llama: 249 unique question IDs
+  Nemotron: 251 unique question IDs
+
+PIVOTED PREDICTIONS (pivoted_predictions.csv):
+  Rows in pivoted file             : 251
+  Unique IDs in pivoted file       : 251
+  Incomplete rows (any model NaN)  : 7
+  IDs in pivoted not in forecastbench : 1
+
+EXCLUSION RECONCILIATION:
+  Questions in forecastbench.csv but NOT in pivoted : 179
+  Questions in pivoted but missing ≥1 model prediction : 7
+
+DISCREPANCY ANALYSIS:
+  Manuscript reports 252 usable questions.
+  Pivoted file contains 251 rows.
+  ⚠️  Count is 251 — 1 fewer than the manuscript claim of 252.
+     This is a 1-row discrepancy. Likely cause: one question ID
+     was predicted by some but not all models and was therefore
+     excluded from the pivoted file, or the forecastbench.csv
+     extraction yielded 429 questions but the pivot step kept only
+     those with complete predictions across all 5 models.
+  Manuscript reports 429 extracted, 252 usable, 177 excluded.
+  Computed: 429 extracted - 251 in pivot = 178 excluded.
+  ⚠️  Computed exclusions = 178 (1 more than reported 177).
+     This aligns with the 251 vs 252 discrepancy in the pivoted count.
+
+EXTRACTION LOGIC REVIEW (extract_forecastbench.py):
+  - Loads question files from forecastbench-datasets/datasets/question_sets/*.json
+  - Loads resolution files from forecastbench-datasets/datasets/resolution_sets/*.json
+  - Keeps questions where: id present, question text present, resolved==True,
+    resolved_to in {0, 1, 0.0, 1.0}
+  - Caps at 429 (target_count = min(429, len(binary_resolved)))
+  - Saves first 429 binary resolved questions to forecastbench.csv
+
+PIVOT LOGIC (pivot_data.py):
+  - Reads raw_predictions.csv and pivots by question id × model
+  - Rows where any model prediction is missing will have NaN in that column
+  - The train_calibration.py script drops NaN rows via dropna(subset=['actual', model])
+    per model, so effective N varies slightly per model (249-253 rows).

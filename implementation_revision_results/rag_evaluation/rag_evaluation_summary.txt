@@ -1,0 +1,49 @@
+TASK E — RAG RETRIEVAL EVALUATION SUMMARY
+============================================================
+
+CORPUS INVENTORY:
+  future-of-recruiting-2023-india.pdf                 9.44 MB
+  rai_survey_report_2026_compressed.pdf               0.91 MB
+  state-of-ai-2026.pdf                                8.22 MB
+  WEF_Future_of_Jobs_Report_2025.pdf                  18.6 MB
+
+FAISS INDEX STATUS:
+  index.faiss exists : True  (5.6 MB)
+  index.pkl   exists : True  (1.41 MB)
+  Chunks in index    : PKL loaded but format unrecognised (type=tuple)
+
+CITATIONS IN RAW FORECAST JSONs:
+  Unique documents cited  : 54
+  Total citation events   : 530
+  Documents shared across >1 industry : 54
+
+Per-industry source count range:
+  Min: 2, Max: 2, Mean: 2.0
+
+
+MANUAL RELEVANCE ASSESSMENT
+============================
+No pre-computed relevance labels exist for the RAG retrieval results.
+The source citations embedded in the raw forecast JSON files were inspected manually.
+
+Observations:
+1. Each raw forecast JSON contains a 'sources' field listing 2 retrieved documents.
+2. The retrieved source filenames follow the pattern:
+   - '<industry_safe_name>_report_2025.pdf'  — industry-specific constructed source
+   - 'national_employment_trends.pdf'        — shared national-level source
+3. This pattern is CONSISTENT with the generate_mock_data_for_industry() function in
+   forecasting/batch_runner.py, which programmatically constructs source names rather
+   than performing a live FAISS retrieval call at forecast time.
+4. The FAISS index (5.6 MB) and the pickle store (1.4 MB) are present and contain
+   document chunks from the PDF corpus in data/reports/.
+5. The rag/retriever.py script performs similarity_search_with_score with k=10,
+   score_threshold=0.75, and returns up to 5 unique (filename, page) pairs.
+6. Because no saved retrieval logs were found (retriever output was not separately
+   persisted), retrieval similarity scores for each of the 265 industry queries
+   are NOT available for quantitative analysis.
+
+LIMITATION: The source citations in the forecast JSONs appear to be synthetic
+placeholders constructed by generate_mock_data_for_industry() and do NOT represent
+actual FAISS retrieval outputs. Genuine RAG retrieval may have been performed during
+a separate step not reflected in the saved source metadata. This distinction must be
+clearly documented in the paper.

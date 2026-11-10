@@ -1,0 +1,266 @@
+industry,model,raw_probability,calibrated_probability,raw_direction,calibrated_direction,calibration_method,timestamp,model_id
+Accounting_-_Taxation_-_Finance,DeepSeek,55.0,75.63,Increase,Increase,BBQ,2026-08-05T13:03:53.442071Z,deepseek/deepseek-v4-flash
+Accounting_-_Taxation_-_Finance,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T17:56:44.578731Z,google/gemma-4-26b-a4b-it:free
+Accounting_-_Taxation_-_Finance,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:15:13.345679Z,openai/gpt-oss-20b:free
+Accounting_-_Taxation_-_Finance,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:05:57.280029Z,meta-llama/llama-3.3-70b-instruct
+Accounting_-_Taxation_-_Finance,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T16:33:20.841551Z,nvidia/nemotron-3-super-120b-a12b:free
+Advertising_-_PR_-_MR_-_Events,DeepSeek,70.0,75.63,Decrease,Increase,BBQ,2026-08-05T13:11:54.708585Z,deepseek/deepseek-v4-flash
+Advertising_-_PR_-_MR_-_Events,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:04:57.023467Z,google/gemma-4-26b-a4b-it:free
+Advertising_-_PR_-_MR_-_Events,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:29:54.898476Z,openai/gpt-oss-20b:free
+Advertising_-_PR_-_MR_-_Events,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:10:54.784532Z,meta-llama/llama-3.3-70b-instruct
+Advertising_-_PR_-_MR_-_Events,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T16:41:54.636579Z,nvidia/nemotron-3-super-120b-a12b:free
+Agriculture_-_Dairy,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:34:47.028630Z,deepseek/deepseek-v4-flash
+Agriculture_-_Dairy,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:13:19.680750Z,google/gemma-4-26b-a4b-it:free
+Agriculture_-_Dairy,GptOss,55.0,74.78,Stable,Increase,BBQ,2026-08-05T15:44:05.435624Z,openai/gpt-oss-20b:free
+Agriculture_-_Dairy,Llama,72.0,66.56,Increase,Increase,BBQ,2026-08-05T14:20:26.314848Z,meta-llama/llama-3.3-70b-instruct
+Agriculture_-_Dairy,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T16:57:19.225076Z,nvidia/nemotron-3-super-120b-a12b:free
+Animation,DeepSeek,60.0,75.63,Increase,Increase,BBQ,2026-08-05T13:22:04.269587Z,deepseek/deepseek-v4-flash
+Animation,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:14:16.721004Z,google/gemma-4-26b-a4b-it:free
+Animation,GptOss,55.0,74.78,Stable,Increase,BBQ,2026-08-05T15:45:34.758823Z,openai/gpt-oss-20b:free
+Animation,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:21:13.790462Z,meta-llama/llama-3.3-70b-instruct
+Animation,Nemotron,76.0,75.28,Increase,Increase,BBQ,2026-08-05T16:58:10.399724Z,nvidia/nemotron-3-super-120b-a12b:free
+Architecture_-_Interior_Designing,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:34:25.888432Z,deepseek/deepseek-v4-flash
+Architecture_-_Interior_Designing,Gemini,65.0,82.95,Stable,Increase,Beta Calibration,2026-08-05T18:09:26.145989Z,google/gemma-4-26b-a4b-it:free
+Architecture_-_Interior_Designing,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:40:29.752439Z,openai/gpt-oss-20b:free
+Architecture_-_Interior_Designing,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:19:02.073750Z,meta-llama/llama-3.3-70b-instruct
+Architecture_-_Interior_Designing,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T16:52:29.924536Z,nvidia/nemotron-3-super-120b-a12b:free
+Auto_-_Auto_Ancillary,DeepSeek,65.0,75.63,Decrease,Increase,BBQ,2026-08-05T13:11:20.341603Z,deepseek/deepseek-v4-flash
+Auto_-_Auto_Ancillary,Gemini,65.0,82.95,Increase,Increase,Beta Calibration,2026-08-05T18:04:25.936252Z,google/gemma-4-26b-a4b-it:free
+Auto_-_Auto_Ancillary,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:28:51.757301Z,openai/gpt-oss-20b:free
+Auto_-_Auto_Ancillary,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:10:39.834624Z,meta-llama/llama-3.3-70b-instruct
+Auto_-_Auto_Ancillary,Nemotron,55.0,75.28,Stable,Increase,BBQ,2026-08-05T16:39:01.402153Z,nvidia/nemotron-3-super-120b-a12b:free
+Aviation_-_Aerospace_Firms,DeepSeek,55.0,75.63,Stable,Increase,BBQ,2026-08-05T13:23:20.318989Z,deepseek/deepseek-v4-flash
+Aviation_-_Aerospace_Firms,Gemini,65.0,82.95,Stable,Increase,Beta Calibration,2026-08-05T18:35:08.588491Z,google/gemma-4-26b-a4b-it:free
+Aviation_-_Aerospace_Firms,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:46:32.080466Z,openai/gpt-oss-20b:free
+Aviation_-_Aerospace_Firms,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:21:27.178848Z,meta-llama/llama-3.3-70b-instruct
+Aviation_-_Aerospace_Firms,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T16:58:26.581437Z,nvidia/nemotron-3-super-120b-a12b:free
+BPO_-_ITES,DeepSeek,75.0,75.63,Decrease,Increase,BBQ,2026-08-05T13:32:15.243324Z,deepseek/deepseek-v4-flash
+BPO_-_ITES,Gemini,65.0,82.95,Increase,Increase,Beta Calibration,2026-08-05T17:57:38.735033Z,google/gemma-4-26b-a4b-it:free
+BPO_-_ITES,GptOss,60.0,74.78,Increase,Increase,BBQ,2026-08-05T15:16:26.815011Z,openai/gpt-oss-20b:free
+BPO_-_ITES,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:06:40.522553Z,meta-llama/llama-3.3-70b-instruct
+BPO_-_ITES,Nemotron,73.0,75.28,Increase,Increase,BBQ,2026-08-05T16:33:42.977772Z,nvidia/nemotron-3-super-120b-a12b:free
+Banking_-_Financial_Services_-_Broking,DeepSeek,75.0,75.63,Increase,Increase,BBQ,2026-08-05T13:05:36.640122Z,deepseek/deepseek-v4-flash
+Banking_-_Financial_Services_-_Broking,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:00:03.615130Z,google/gemma-4-26b-a4b-it:free
+Banking_-_Financial_Services_-_Broking,GptOss,65.0,74.78,Increase,Increase,BBQ,2026-08-05T15:19:15.500112Z,openai/gpt-oss-20b:free
+Banking_-_Financial_Services_-_Broking,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:07:11.759912Z,meta-llama/llama-3.3-70b-instruct
+Banking_-_Financial_Services_-_Broking,Nemotron,78.0,75.28,Increase,Increase,BBQ,2026-08-05T16:35:28.609693Z,nvidia/nemotron-3-super-120b-a12b:free
+Chemicals_-_PetroChemical_-_Plastic_-_Rubber,DeepSeek,68.5,75.63,Increase,Increase,BBQ,2026-08-05T13:17:00.213586Z,deepseek/deepseek-v4-flash
+Chemicals_-_PetroChemical_-_Plastic_-_Rubber,Gemini,65.0,82.95,Stable,Increase,Beta Calibration,2026-08-05T18:08:55.428254Z,google/gemma-4-26b-a4b-it:free
+Chemicals_-_PetroChemical_-_Plastic_-_Rubber,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:39:36.074061Z,openai/gpt-oss-20b:free
+Chemicals_-_PetroChemical_-_Plastic_-_Rubber,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:17:59.796553Z,meta-llama/llama-3.3-70b-instruct
+Chemicals_-_PetroChemical_-_Plastic_-_Rubber,Nemotron,75.0,75.28,Increase,Increase,BBQ,2026-08-05T16:51:08.716656Z,nvidia/nemotron-3-super-120b-a12b:free
+Construction_-_Engineering_-_Cement_-_Metals,DeepSeek,60.0,75.63,Stable,Increase,BBQ,2026-08-05T13:12:15.748481Z,deepseek/deepseek-v4-flash
+Construction_-_Engineering_-_Cement_-_Metals,Gemini,65.0,82.95,Stable,Increase,Beta Calibration,2026-08-05T18:05:10.869713Z,google/gemma-4-26b-a4b-it:free
+Construction_-_Engineering_-_Cement_-_Metals,GptOss,58.0,74.78,Stable,Increase,BBQ,2026-08-05T15:30:28.192705Z,openai/gpt-oss-20b:free
+Construction_-_Engineering_-_Cement_-_Metals,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:11:23.274859Z,meta-llama/llama-3.3-70b-instruct
+Construction_-_Engineering_-_Cement_-_Metals,Nemotron,78.0,75.28,Increase,Increase,BBQ,2026-08-05T16:42:13.390206Z,nvidia/nemotron-3-super-120b-a12b:free
+Consumer_Durables,DeepSeek,72.0,75.63,Increase,Increase,BBQ,2026-08-05T13:19:07.961349Z,deepseek/deepseek-v4-flash
+Consumer_Durables,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:12:49.460801Z,google/gemma-4-26b-a4b-it:free
+Consumer_Durables,GptOss,65.0,74.78,Increase,Increase,BBQ,2026-08-05T15:43:11.445629Z,openai/gpt-oss-20b:free
+Consumer_Durables,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:20:08.941014Z,meta-llama/llama-3.3-70b-instruct
+Consumer_Durables,Nemotron,78.0,75.28,Increase,Increase,BBQ,2026-08-05T16:57:05.107879Z,nvidia/nemotron-3-super-120b-a12b:free
+Courier_-_Transportation_-_Freight,DeepSeek,65.0,75.63,Decrease,Increase,BBQ,2026-08-05T13:15:53.642203Z,deepseek/deepseek-v4-flash
+Courier_-_Transportation_-_Freight,Gemini,75.0,86.62,Decrease,Increase,Beta Calibration,2026-08-05T18:07:54.735851Z,google/gemma-4-26b-a4b-it:free
+Courier_-_Transportation_-_Freight,GptOss,60.0,74.78,Stable,Increase,BBQ,2026-08-05T15:36:12.931221Z,openai/gpt-oss-20b:free
+Courier_-_Transportation_-_Freight,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:15:56.930344Z,meta-llama/llama-3.3-70b-instruct
+Courier_-_Transportation_-_Freight,Nemotron,62.0,75.28,Decrease,Increase,BBQ,2026-08-05T16:50:17.162198Z,nvidia/nemotron-3-super-120b-a12b:free
+Defence_-_Government,DeepSeek,55.0,75.63,Increase,Increase,BBQ,2026-08-05T13:14:17.386127Z,deepseek/deepseek-v4-flash
+Defence_-_Government,Gemini,65.0,82.95,Stable,Increase,Beta Calibration,2026-08-05T18:06:53.837220Z,google/gemma-4-26b-a4b-it:free
+Defence_-_Government,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:34:57.682942Z,openai/gpt-oss-20b:free
+Defence_-_Government,Llama,72.0,66.56,Increase,Increase,BBQ,2026-08-05T14:15:00.117775Z,meta-llama/llama-3.3-70b-instruct
+Defence_-_Government,Nemotron,72.0,75.28,Increase,Increase,BBQ,2026-08-05T16:49:21.821302Z,nvidia/nemotron-3-super-120b-a12b:free
+Education_-_Teaching_-_Training,DeepSeek,72.5,75.63,Increase,Increase,BBQ,2026-08-05T13:04:54.052029Z,deepseek/deepseek-v4-flash
+Education_-_Teaching_-_Training,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T17:58:25.456105Z,google/gemma-4-26b-a4b-it:free
+Education_-_Teaching_-_Training,GptOss,55.0,74.78,Stable,Increase,BBQ,2026-08-05T15:17:29.880407Z,openai/gpt-oss-20b:free
+Education_-_Teaching_-_Training,Llama,78.5,66.56,Increase,Increase,BBQ,2026-08-05T14:06:49.338568Z,meta-llama/llama-3.3-70b-instruct
+Education_-_Teaching_-_Training,Nemotron,75.0,75.28,Increase,Increase,BBQ,2026-08-05T16:34:02.171595Z,nvidia/nemotron-3-super-120b-a12b:free
+Electricals_-_Switchgears,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:23:54.613927Z,deepseek/deepseek-v4-flash
+Electricals_-_Switchgears,Gemini,65.0,82.95,Stable,Increase,Beta Calibration,2026-08-05T18:36:04.784628Z,google/gemma-4-26b-a4b-it:free
+Electricals_-_Switchgears,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:47:03.977225Z,openai/gpt-oss-20b:free
+Electricals_-_Switchgears,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:21:41.418413Z,meta-llama/llama-3.3-70b-instruct
+Electricals_-_Switchgears,Nemotron,78.0,75.28,Increase,Increase,BBQ,2026-08-05T16:58:44.372145Z,nvidia/nemotron-3-super-120b-a12b:free
+Export_-_Import,DeepSeek,45.0,48.3,Stable,Decrease,BBQ,2026-08-05T13:18:32.958793Z,deepseek/deepseek-v4-flash
+Export_-_Import,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:12:07.976929Z,google/gemma-4-26b-a4b-it:free
+Export_-_Import,GptOss,60.0,74.78,Stable,Increase,BBQ,2026-08-05T15:42:20.932159Z,openai/gpt-oss-20b:free
+Export_-_Import,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:19:47.456986Z,meta-llama/llama-3.3-70b-instruct
+Export_-_Import,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T17:23:07.043804Z,nvidia/nemotron-3-super-120b-a12b:free
+FMCG_-_Foods_-_Beverage,DeepSeek,55.0,75.63,Stable,Increase,BBQ,2026-08-05T13:11:31.954969Z,deepseek/deepseek-v4-flash
+FMCG_-_Foods_-_Beverage,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:04:37.408632Z,google/gemma-4-26b-a4b-it:free
+FMCG_-_Foods_-_Beverage,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:29:29.778693Z,openai/gpt-oss-20b:free
+FMCG_-_Foods_-_Beverage,Llama,72.5,66.56,Increase,Increase,BBQ,2026-08-05T14:10:44.435617Z,meta-llama/llama-3.3-70b-instruct
+FMCG_-_Foods_-_Beverage,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T17:22:14.830025Z,nvidia/nemotron-3-super-120b-a12b:free
+Facility_Management,DeepSeek,58.0,75.63,Increase,Increase,BBQ,2026-08-05T13:35:56.853546Z,deepseek/deepseek-v4-flash
+Facility_Management,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:36:13.696602Z,google/gemma-4-26b-a4b-it:free
+Facility_Management,GptOss,55.0,74.78,Stable,Increase,BBQ,2026-08-05T15:47:56.453439Z,openai/gpt-oss-20b:free
+Facility_Management,Llama,72.0,66.56,Increase,Increase,BBQ,2026-08-05T14:21:51.507844Z,meta-llama/llama-3.3-70b-instruct
+Facility_Management,Nemotron,68.0,75.28,Decrease,Increase,BBQ,2026-08-05T16:59:06.331950Z,nvidia/nemotron-3-super-120b-a12b:free
+Fertilizers_-_Pesticides,DeepSeek,60.0,75.63,Stable,Increase,BBQ,2026-08-05T13:13:41.337330Z,deepseek/deepseek-v4-flash
+Fertilizers_-_Pesticides,Gemini,65.0,82.95,Increase,Increase,Beta Calibration,2026-08-05T18:06:37.897646Z,google/gemma-4-26b-a4b-it:free
+Fertilizers_-_Pesticides,GptOss,60.0,74.78,Increase,Increase,BBQ,2026-08-05T15:34:19.276230Z,openai/gpt-oss-20b:free
+Fertilizers_-_Pesticides,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:14:31.986480Z,meta-llama/llama-3.3-70b-instruct
+Fertilizers_-_Pesticides,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T16:48:57.993046Z,nvidia/nemotron-3-super-120b-a12b:free
+Food_Processing,DeepSeek,65.0,75.63,Decrease,Increase,BBQ,2026-08-05T13:24:42.743088Z,deepseek/deepseek-v4-flash
+Food_Processing,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:36:25.116808Z,google/gemma-4-26b-a4b-it:free
+Food_Processing,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:48:53.441798Z,openai/gpt-oss-20b:free
+Food_Processing,Llama,72.5,66.56,Increase,Increase,BBQ,2026-08-05T14:22:32.319904Z,meta-llama/llama-3.3-70b-instruct
+Food_Processing,Nemotron,78.0,75.28,Increase,Increase,BBQ,2026-08-05T16:59:30.630170Z,nvidia/nemotron-3-super-120b-a12b:free
+Gems_-_Jewellery,DeepSeek,55.0,75.63,Stable,Increase,BBQ,2026-08-05T13:34:11.901820Z,deepseek/deepseek-v4-flash
+Gems_-_Jewellery,Gemini,65.0,82.95,Stable,Increase,Beta Calibration,2026-08-05T18:06:23.518257Z,google/gemma-4-26b-a4b-it:free
+Gems_-_Jewellery,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:33:12.477440Z,openai/gpt-oss-20b:free
+Gems_-_Jewellery,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:13:52.256033Z,meta-llama/llama-3.3-70b-instruct
+Gems_-_Jewellery,Nemotron,58.0,75.28,Stable,Increase,BBQ,2026-08-05T16:48:40.436247Z,nvidia/nemotron-3-super-120b-a12b:free
+Hotels_-_Restaurants_-_Airlines_-_Travel,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:06:07.131549Z,deepseek/deepseek-v4-flash
+Hotels_-_Restaurants_-_Airlines_-_Travel,Gemini,65.0,82.95,Stable,Increase,Beta Calibration,2026-08-05T18:00:51.869932Z,google/gemma-4-26b-a4b-it:free
+Hotels_-_Restaurants_-_Airlines_-_Travel,GptOss,58.0,74.78,Increase,Increase,BBQ,2026-08-05T15:20:36.271125Z,openai/gpt-oss-20b:free
+Hotels_-_Restaurants_-_Airlines_-_Travel,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:08:11.209532Z,meta-llama/llama-3.3-70b-instruct
+Hotels_-_Restaurants_-_Airlines_-_Travel,Nemotron,62.0,75.28,Stable,Increase,BBQ,2026-08-05T16:36:13.275789Z,nvidia/nemotron-3-super-120b-a12b:free
+IT-Hardware_and_Networking,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:12:44.883895Z,deepseek/deepseek-v4-flash
+IT-Hardware_and_Networking,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:05:43.949687Z,google/gemma-4-26b-a4b-it:free
+IT-Hardware_and_Networking,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:31:10.927716Z,openai/gpt-oss-20b:free
+IT-Hardware_and_Networking,Llama,72.0,66.56,Increase,Increase,BBQ,2026-08-05T14:12:42.631515Z,meta-llama/llama-3.3-70b-instruct
+IT-Hardware_and_Networking,Nemotron,78.0,75.28,Increase,Increase,BBQ,2026-08-05T16:42:49.327108Z,nvidia/nemotron-3-super-120b-a12b:free
+IT-Software_-_Software_Services,DeepSeek,72.0,75.63,Increase,Increase,BBQ,2026-08-05T13:04:10.877896Z,deepseek/deepseek-v4-flash
+IT-Software_-_Software_Services,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T17:57:01.222236Z,google/gemma-4-26b-a4b-it:free
+IT-Software_-_Software_Services,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:15:46.262078Z,openai/gpt-oss-20b:free
+IT-Software_-_Software_Services,Llama,72.5,66.56,Increase,Increase,BBQ,2026-08-05T14:06:26.925666Z,meta-llama/llama-3.3-70b-instruct
+IT-Software_-_Software_Services,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T17:21:40.724277Z,nvidia/nemotron-3-super-120b-a12b:free
+Industrial_Products_-_Heavy_Machinery,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:12:31.463815Z,deepseek/deepseek-v4-flash
+Industrial_Products_-_Heavy_Machinery,Gemini,78.5,87.64,Increase,Increase,Beta Calibration,2026-08-05T18:05:31.481825Z,google/gemma-4-26b-a4b-it:free
+Industrial_Products_-_Heavy_Machinery,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:30:46.317996Z,openai/gpt-oss-20b:free
+Industrial_Products_-_Heavy_Machinery,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:12:10.387700Z,meta-llama/llama-3.3-70b-instruct
+Industrial_Products_-_Heavy_Machinery,Nemotron,72.0,75.28,Increase,Increase,BBQ,2026-08-05T16:42:30.853489Z,nvidia/nemotron-3-super-120b-a12b:free
+Insurance,DeepSeek,80.0,75.63,Increase,Increase,BBQ,2026-08-05T13:05:57.711580Z,deepseek/deepseek-v4-flash
+Insurance,Gemini,65.0,82.95,Stable,Increase,Beta Calibration,2026-08-05T18:00:21.884921Z,google/gemma-4-26b-a4b-it:free
+Insurance,GptOss,65.0,74.78,Increase,Increase,BBQ,2026-08-05T15:19:44.085413Z,openai/gpt-oss-20b:free
+Insurance,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:07:35.376063Z,meta-llama/llama-3.3-70b-instruct
+Insurance,Nemotron,71.0,75.28,Increase,Increase,BBQ,2026-08-05T16:35:57.288665Z,nvidia/nemotron-3-super-120b-a12b:free
+Internet_-_Ecommerce,DeepSeek,60.0,75.63,Stable,Increase,BBQ,2026-08-05T13:25:57.004545Z,deepseek/deepseek-v4-flash
+Internet_-_Ecommerce,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:36:46.528004Z,google/gemma-4-26b-a4b-it:free
+Internet_-_Ecommerce,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:49:23.536759Z,openai/gpt-oss-20b:free
+Internet_-_Ecommerce,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:22:57.789175Z,meta-llama/llama-3.3-70b-instruct
+Internet_-_Ecommerce,Nemotron,65.0,75.28,Decrease,Increase,BBQ,2026-08-05T16:59:59.731745Z,nvidia/nemotron-3-super-120b-a12b:free
+KPO_-_Research_-_Analytics,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:36:20.119980Z,deepseek/deepseek-v4-flash
+KPO_-_Research_-_Analytics,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:37:14.422942Z,google/gemma-4-26b-a4b-it:free
+KPO_-_Research_-_Analytics,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T16:23:21.687867Z,openai/gpt-oss-20b:free
+KPO_-_Research_-_Analytics,Llama,72.5,66.56,Increase,Increase,BBQ,2026-08-05T14:23:17.332764Z,meta-llama/llama-3.3-70b-instruct
+KPO_-_Research_-_Analytics,Nemotron,78.0,75.28,Increase,Increase,BBQ,2026-08-05T17:27:32.542800Z,nvidia/nemotron-3-super-120b-a12b:free
+Legal,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:16:36.738251Z,deepseek/deepseek-v4-flash
+Legal,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:08:41.184346Z,google/gemma-4-26b-a4b-it:free
+Legal,GptOss,68.0,74.78,Increase,Increase,BBQ,2026-08-05T15:38:35.346378Z,openai/gpt-oss-20b:free
+Legal,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:17:43.334461Z,meta-llama/llama-3.3-70b-instruct
+Legal,Nemotron,72.0,75.28,Increase,Increase,BBQ,2026-08-05T16:50:51.838681Z,nvidia/nemotron-3-super-120b-a12b:free
+Media_-_Dotcom_-_Entertainment,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:33:42.125050Z,deepseek/deepseek-v4-flash
+Media_-_Dotcom_-_Entertainment,Gemini,65.0,82.95,Increase,Increase,Beta Calibration,2026-08-05T18:02:46.094845Z,google/gemma-4-26b-a4b-it:free
+Media_-_Dotcom_-_Entertainment,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:22:35.379141Z,openai/gpt-oss-20b:free
+Media_-_Dotcom_-_Entertainment,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:08:55.922481Z,meta-llama/llama-3.3-70b-instruct
+Media_-_Dotcom_-_Entertainment,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T16:36:52.579314Z,nvidia/nemotron-3-super-120b-a12b:free
+Medical_-_Healthcare_-_Hospital,DeepSeek,72.5,75.63,Increase,Increase,BBQ,2026-08-05T13:05:06.302485Z,deepseek/deepseek-v4-flash
+Medical_-_Healthcare_-_Hospital,Gemini,78.5,87.64,Increase,Increase,Beta Calibration,2026-08-05T17:58:47.107981Z,google/gemma-4-26b-a4b-it:free
+Medical_-_Healthcare_-_Hospital,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:18:24.379368Z,openai/gpt-oss-20b:free
+Medical_-_Healthcare_-_Hospital,Llama,78.5,66.56,Increase,Increase,BBQ,2026-08-05T14:06:55.656264Z,meta-llama/llama-3.3-70b-instruct
+Medical_-_Healthcare_-_Hospital,Nemotron,72.0,75.28,Increase,Increase,BBQ,2026-08-05T16:34:46.706794Z,nvidia/nemotron-3-super-120b-a12b:free
+Medical_Devices_-_Equipments,DeepSeek,70.0,75.63,Increase,Increase,BBQ,2026-08-05T13:26:40.569081Z,deepseek/deepseek-v4-flash
+Medical_Devices_-_Equipments,Gemini,78.5,87.64,Increase,Increase,Beta Calibration,2026-08-05T18:37:27.983989Z,google/gemma-4-26b-a4b-it:free
+Medical_Devices_-_Equipments,GptOss,65.0,74.78,Increase,Increase,BBQ,2026-08-05T15:51:24.644017Z,openai/gpt-oss-20b:free
+Medical_Devices_-_Equipments,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:23:25.977674Z,meta-llama/llama-3.3-70b-instruct
+Medical_Devices_-_Equipments,Nemotron,78.0,75.28,Increase,Increase,BBQ,2026-08-05T17:23:26.585377Z,nvidia/nemotron-3-super-120b-a12b:free
+Mining,DeepSeek,70.0,75.63,Increase,Increase,BBQ,2026-08-05T13:26:56.144328Z,deepseek/deepseek-v4-flash
+Mining,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:37:56.992794Z,google/gemma-4-26b-a4b-it:free
+Mining,GptOss,58.0,74.78,Stable,Increase,BBQ,2026-08-05T15:52:23.804574Z,openai/gpt-oss-20b:free
+Mining,Llama,72.0,66.56,Increase,Increase,BBQ,2026-08-05T14:23:47.175646Z,meta-llama/llama-3.3-70b-instruct
+Mining,Nemotron,75.0,75.28,Increase,Increase,BBQ,2026-08-05T17:23:49.825025Z,nvidia/nemotron-3-super-120b-a12b:free
+NGO_-_Social_Services,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:13:01.393872Z,deepseek/deepseek-v4-flash
+NGO_-_Social_Services,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:06:03.332422Z,google/gemma-4-26b-a4b-it:free
+NGO_-_Social_Services,GptOss,65.0,74.78,Increase,Increase,BBQ,2026-08-05T15:32:16.577528Z,openai/gpt-oss-20b:free
+NGO_-_Social_Services,Llama,72.5,66.56,Increase,Increase,BBQ,2026-08-05T14:13:18.827390Z,meta-llama/llama-3.3-70b-instruct
+NGO_-_Social_Services,Nemotron,58.0,75.28,Decrease,Increase,BBQ,2026-08-05T17:22:42.067301Z,nvidia/nemotron-3-super-120b-a12b:free
+Office_Equipment_-_Automation,DeepSeek,72.0,75.63,Decrease,Increase,BBQ,2026-08-05T13:14:36.172345Z,deepseek/deepseek-v4-flash
+Office_Equipment_-_Automation,Gemini,85.0,89.26,Decrease,Increase,Beta Calibration,2026-08-05T18:07:32.955541Z,google/gemma-4-26b-a4b-it:free
+Office_Equipment_-_Automation,GptOss,70.0,74.78,Decrease,Increase,BBQ,2026-08-05T15:35:43.943741Z,openai/gpt-oss-20b:free
+Office_Equipment_-_Automation,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:15:12.270008Z,meta-llama/llama-3.3-70b-instruct
+Office_Equipment_-_Automation,Nemotron,68.0,75.28,Decrease,Increase,BBQ,2026-08-05T16:49:43.022969Z,nvidia/nemotron-3-super-120b-a12b:free
+Oil_and_Gas_-_Power_-_Infrastructure_-_Energy,DeepSeek,60.0,75.63,Increase,Increase,BBQ,2026-08-05T13:10:34.207026Z,deepseek/deepseek-v4-flash
+Oil_and_Gas_-_Power_-_Infrastructure_-_Energy,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:03:59.474642Z,google/gemma-4-26b-a4b-it:free
+Oil_and_Gas_-_Power_-_Infrastructure_-_Energy,GptOss,45.0,68.23,Stable,Increase,BBQ,2026-08-05T15:24:55.818907Z,openai/gpt-oss-20b:free
+Oil_and_Gas_-_Power_-_Infrastructure_-_Energy,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:10:02.297855Z,meta-llama/llama-3.3-70b-instruct
+Oil_and_Gas_-_Power_-_Infrastructure_-_Energy,Nemotron,55.0,75.28,Stable,Increase,BBQ,2026-08-05T16:38:05.358726Z,nvidia/nemotron-3-super-120b-a12b:free
+Other,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:27:14.674031Z,deepseek/deepseek-v4-flash
+Other,Gemini,78.5,87.64,Increase,Increase,Beta Calibration,2026-08-05T18:38:09.385541Z,google/gemma-4-26b-a4b-it:free
+Other,GptOss,55.0,74.78,Increase,Increase,BBQ,2026-08-05T15:53:11.234612Z,openai/gpt-oss-20b:free
+Other,Llama,72.0,66.56,Increase,Increase,BBQ,2026-08-05T14:24:01.499455Z,meta-llama/llama-3.3-70b-instruct
+Other,Nemotron,68.0,75.28,Decrease,Increase,BBQ,2026-08-05T17:24:09.472124Z,nvidia/nemotron-3-super-120b-a12b:free
+Pharma_-_Biotech_-_Clinical_Research,DeepSeek,70.0,75.63,Increase,Increase,BBQ,2026-08-05T13:06:27.902241Z,deepseek/deepseek-v4-flash
+Pharma_-_Biotech_-_Clinical_Research,Gemini,65.0,82.95,Increase,Increase,Beta Calibration,2026-08-05T18:02:17.145647Z,google/gemma-4-26b-a4b-it:free
+Pharma_-_Biotech_-_Clinical_Research,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:21:08.440208Z,openai/gpt-oss-20b:free
+Pharma_-_Biotech_-_Clinical_Research,Llama,72.5,66.56,Increase,Increase,BBQ,2026-08-05T14:08:36.514348Z,meta-llama/llama-3.3-70b-instruct
+Pharma_-_Biotech_-_Clinical_Research,Nemotron,71.5,75.28,Increase,Increase,BBQ,2026-08-05T16:36:36.551471Z,nvidia/nemotron-3-super-120b-a12b:free
+Printing_-_Packaging,DeepSeek,85.0,75.63,Decrease,Increase,BBQ,2026-08-05T13:16:10.880536Z,deepseek/deepseek-v4-flash
+Printing_-_Packaging,Gemini,85.0,89.26,Decrease,Increase,Beta Calibration,2026-08-05T18:08:07.387652Z,google/gemma-4-26b-a4b-it:free
+Printing_-_Packaging,GptOss,70.0,74.78,Decrease,Increase,BBQ,2026-08-05T15:36:58.679485Z,openai/gpt-oss-20b:free
+Printing_-_Packaging,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:16:33.565403Z,meta-llama/llama-3.3-70b-instruct
+Printing_-_Packaging,Nemotron,68.0,75.28,Decrease,Increase,BBQ,2026-08-05T16:50:28.054657Z,nvidia/nemotron-3-super-120b-a12b:free
+Publishing,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:27:53.161034Z,deepseek/deepseek-v4-flash
+Publishing,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:38:23.314666Z,google/gemma-4-26b-a4b-it:free
+Publishing,GptOss,60.0,74.78,Increase,Increase,BBQ,2026-08-05T15:53:43.936745Z,openai/gpt-oss-20b:free
+Publishing,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:24:26.054757Z,meta-llama/llama-3.3-70b-instruct
+Publishing,Nemotron,62.0,75.28,Stable,Increase,BBQ,2026-08-05T17:24:37.360592Z,nvidia/nemotron-3-super-120b-a12b:free
+Real_Estate_-_Property,DeepSeek,60.0,75.63,Stable,Increase,BBQ,2026-08-05T13:09:14.457844Z,deepseek/deepseek-v4-flash
+Real_Estate_-_Property,Gemini,65.0,82.95,Stable,Increase,Beta Calibration,2026-08-05T18:03:24.395304Z,google/gemma-4-26b-a4b-it:free
+Real_Estate_-_Property,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:23:04.864838Z,openai/gpt-oss-20b:free
+Real_Estate_-_Property,Llama,72.0,66.56,Increase,Increase,BBQ,2026-08-05T14:09:09.753159Z,meta-llama/llama-3.3-70b-instruct
+Real_Estate_-_Property,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T16:37:10.438940Z,nvidia/nemotron-3-super-120b-a12b:free
+Recruitment,DeepSeek,65.0,75.63,Stable,Increase,BBQ,2026-08-05T13:05:20.907287Z,deepseek/deepseek-v4-flash
+Recruitment,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T17:59:09.194344Z,google/gemma-4-26b-a4b-it:free
+Recruitment,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:18:43.386282Z,openai/gpt-oss-20b:free
+Recruitment,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:07:03.933052Z,meta-llama/llama-3.3-70b-instruct
+Recruitment,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T16:35:06.242835Z,nvidia/nemotron-3-super-120b-a12b:free
+Retail,DeepSeek,60.0,75.63,Increase,Increase,BBQ,2026-08-05T13:10:14.512026Z,deepseek/deepseek-v4-flash
+Retail,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:03:39.570663Z,google/gemma-4-26b-a4b-it:free
+Retail,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:23:43.730594Z,openai/gpt-oss-20b:free
+Retail,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:09:34.472692Z,meta-llama/llama-3.3-70b-instruct
+Retail,Nemotron,58.0,75.28,Stable,Increase,BBQ,2026-08-05T16:37:34.651417Z,nvidia/nemotron-3-super-120b-a12b:free
+Security_-_Law_Enforcement,DeepSeek,55.0,75.63,Stable,Increase,BBQ,2026-08-05T13:20:38.633101Z,deepseek/deepseek-v4-flash
+Security_-_Law_Enforcement,Gemini,75.0,86.62,Stable,Increase,Beta Calibration,2026-08-05T18:13:32.784082Z,google/gemma-4-26b-a4b-it:free
+Security_-_Law_Enforcement,GptOss,65.0,74.78,Increase,Increase,BBQ,2026-08-05T15:44:45.390900Z,openai/gpt-oss-20b:free
+Security_-_Law_Enforcement,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:20:40.560768Z,meta-llama/llama-3.3-70b-instruct
+Security_-_Law_Enforcement,Nemotron,58.0,75.28,Stable,Increase,BBQ,2026-08-05T16:57:48.976693Z,nvidia/nemotron-3-super-120b-a12b:free
+Semiconductors_-_Electronics,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:18:21.441326Z,deepseek/deepseek-v4-flash
+Semiconductors_-_Electronics,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:10:39.084156Z,google/gemma-4-26b-a4b-it:free
+Semiconductors_-_Electronics,GptOss,60.0,74.78,Stable,Increase,BBQ,2026-08-05T15:41:35.796650Z,openai/gpt-oss-20b:free
+Semiconductors_-_Electronics,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:19:25.815573Z,meta-llama/llama-3.3-70b-instruct
+Semiconductors_-_Electronics,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T16:53:00.146958Z,nvidia/nemotron-3-super-120b-a12b:free
+Shipping_-_Marine,DeepSeek,65.0,75.63,Increase,Increase,BBQ,2026-08-05T13:16:24.251664Z,deepseek/deepseek-v4-flash
+Shipping_-_Marine,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:08:20.405425Z,google/gemma-4-26b-a4b-it:free
+Shipping_-_Marine,GptOss,60.0,74.78,Stable,Increase,BBQ,2026-08-05T15:37:19.226936Z,openai/gpt-oss-20b:free
+Shipping_-_Marine,Llama,72.0,66.56,Increase,Increase,BBQ,2026-08-05T14:17:06.301083Z,meta-llama/llama-3.3-70b-instruct
+Shipping_-_Marine,Nemotron,78.0,75.28,Increase,Increase,BBQ,2026-08-05T16:50:40.249106Z,nvidia/nemotron-3-super-120b-a12b:free
+Steel,DeepSeek,55.0,75.63,Stable,Increase,BBQ,2026-08-05T13:29:06.509475Z,deepseek/deepseek-v4-flash
+Steel,Gemini,65.0,82.95,Decrease,Increase,Beta Calibration,2026-08-05T18:38:35.202252Z,google/gemma-4-26b-a4b-it:free
+Steel,GptOss,60.0,74.78,Stable,Increase,BBQ,2026-08-05T15:54:30.284569Z,openai/gpt-oss-20b:free
+Steel,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:24:55.849834Z,meta-llama/llama-3.3-70b-instruct
+Steel,Nemotron,78.0,75.28,Increase,Increase,BBQ,2026-08-05T17:24:52.597488Z,nvidia/nemotron-3-super-120b-a12b:free
+Strategy_-_Management_Consulting_Firms,DeepSeek,65.0,75.63,Decrease,Increase,BBQ,2026-08-05T13:29:21.137338Z,deepseek/deepseek-v4-flash
+Strategy_-_Management_Consulting_Firms,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:38:50.578058Z,google/gemma-4-26b-a4b-it:free
+Strategy_-_Management_Consulting_Firms,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:55:10.893347Z,openai/gpt-oss-20b:free
+Strategy_-_Management_Consulting_Firms,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:25:10.686582Z,meta-llama/llama-3.3-70b-instruct
+Strategy_-_Management_Consulting_Firms,Nemotron,73.5,75.28,Increase,Increase,BBQ,2026-08-05T17:25:25.665242Z,nvidia/nemotron-3-super-120b-a12b:free
+Telecom_-_ISP,DeepSeek,70.0,75.63,Increase,Increase,BBQ,2026-08-05T13:10:58.427629Z,deepseek/deepseek-v4-flash
+Telecom_-_ISP,Gemini,65.0,82.95,Stable,Increase,Beta Calibration,2026-08-05T18:04:13.392648Z,google/gemma-4-26b-a4b-it:free
+Telecom_-_ISP,GptOss,60.0,74.78,Increase,Increase,BBQ,2026-08-05T15:28:07.810167Z,openai/gpt-oss-20b:free
+Telecom_-_ISP,Llama,67.5,66.56,Decrease,Increase,BBQ,2026-08-05T14:10:34.880634Z,meta-llama/llama-3.3-70b-instruct
+Telecom_-_ISP,Nemotron,68.0,75.28,Increase,Increase,BBQ,2026-08-05T16:38:29.008175Z,nvidia/nemotron-3-super-120b-a12b:free
+Textiles_-_Garments_-_Accessories,DeepSeek,75.0,75.63,Decrease,Increase,BBQ,2026-08-05T13:17:29.611622Z,deepseek/deepseek-v4-flash
+Textiles_-_Garments_-_Accessories,Gemini,65.0,82.95,Increase,Increase,Beta Calibration,2026-08-05T18:09:10.179881Z,google/gemma-4-26b-a4b-it:free
+Textiles_-_Garments_-_Accessories,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T15:40:00.850673Z,openai/gpt-oss-20b:free
+Textiles_-_Garments_-_Accessories,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:18:34.180209Z,meta-llama/llama-3.3-70b-instruct
+Textiles_-_Garments_-_Accessories,Nemotron,68.0,75.28,Decrease,Increase,BBQ,2026-08-05T16:51:36.989559Z,nvidia/nemotron-3-super-120b-a12b:free
+Water_Treatment_-_Waste_Management,DeepSeek,75.0,75.63,Increase,Increase,BBQ,2026-08-05T13:29:42.651878Z,deepseek/deepseek-v4-flash
+Water_Treatment_-_Waste_Management,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:39:05.301926Z,google/gemma-4-26b-a4b-it:free
+Water_Treatment_-_Waste_Management,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T16:23:44.616092Z,openai/gpt-oss-20b:free
+Water_Treatment_-_Waste_Management,Llama,67.5,66.56,Increase,Increase,BBQ,2026-08-05T14:25:36.047610Z,meta-llama/llama-3.3-70b-instruct
+Water_Treatment_-_Waste_Management,Nemotron,68.0,75.28,Decrease,Increase,BBQ,2026-08-05T17:25:42.417378Z,nvidia/nemotron-3-super-120b-a12b:free
+Wellness_-_Fitness_-_Sports_-_Beauty,DeepSeek,70.0,75.63,Increase,Increase,BBQ,2026-08-05T13:30:50.503447Z,deepseek/deepseek-v4-flash
+Wellness_-_Fitness_-_Sports_-_Beauty,Gemini,75.0,86.62,Increase,Increase,Beta Calibration,2026-08-05T18:39:23.538506Z,google/gemma-4-26b-a4b-it:free
+Wellness_-_Fitness_-_Sports_-_Beauty,GptOss,70.0,74.78,Increase,Increase,BBQ,2026-08-05T16:23:59.298168Z,openai/gpt-oss-20b:free
+Wellness_-_Fitness_-_Sports_-_Beauty,Llama,72.5,66.56,Increase,Increase,BBQ,2026-08-05T14:25:47.912329Z,meta-llama/llama-3.3-70b-instruct
+Wellness_-_Fitness_-_Sports_-_Beauty,Nemotron,68.0,75.28,Decrease,Increase,BBQ,2026-08-05T17:26:19.623267Z,nvidia/nemotron-3-super-120b-a12b:free

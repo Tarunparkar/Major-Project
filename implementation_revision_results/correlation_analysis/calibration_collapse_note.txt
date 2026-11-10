@@ -1,0 +1,63 @@
+SUPPLEMENTARY NOTE: CALIBRATED PROBABILITY COLLAPSE (Llama & Nemotron)
+=======================================================================
+
+During verification of the calibrated correlation matrices, a critical issue
+was discovered:
+
+  Llama   : ALL 53 calibrated probabilities = 66.56% (zero variance)
+  Nemotron: ALL 53 calibrated probabilities = 75.28% (zero variance)
+
+CAUSE:
+------
+The BBQ calibrator for Llama and Nemotron was trained on ForecastBench data
+where question probabilities span a wide range (0–100%). When applied to the
+53 industry forecasts — which cluster tightly within [67.5, 78.5] for Llama
+and [55.0, 78.0] for Nemotron — the BBQ calibrator maps all inputs within that
+narrow band to the same bin's output probability. This results in a constant
+calibrated output for all 53 industries.
+
+CONSEQUENCE:
+------------
+- The Pearson and Spearman correlation matrices for CALIBRATED probabilities
+  cannot include Llama or Nemotron (zero-variance series → undefined correlation).
+- The 4 heatmaps for calibrated probabilities show NaN for Llama and Nemotron
+  rows/columns. This is mathematically correct behavior.
+- The calibrated_direction for Llama (66.56% → "Increase") and Nemotron
+  (75.28% → "Increase") is consistent across all 53 industries.
+
+WHAT THIS MEANS FOR THE PAPER:
+--------------------------------
+1. The calibrated probabilities for Llama and Nemotron are NOT differentiating
+   across industries — every industry gets the same calibrated score. This is a
+   domain-mismatch problem: the calibrator was trained on a general forecasting
+   dataset (ForecastBench) with a very different probability distribution than
+   the industry employment forecasts.
+
+2. This does not affect the RAW probability correlations (which are intact and
+   based on 4–13 unique values per model across 53 industries).
+
+3. For RAW probabilities:
+   Gemini: only 4 unique values across 53 industries
+   Llama:  only 4 unique values across 53 industries
+   GptOss: 7 unique values
+   This extremely low cardinality means the raw correlations for these models
+   are also based on heavily discretized inputs and should be interpreted with
+   caution.
+
+RAW PROBABILITY UNIQUE VALUES PER MODEL:
+   DeepSeek:  12 unique values in [45.0, 85.0]
+   Gemini:     4 unique values in [65.0, 85.0]
+   GptOss:     7 unique values in [45.0, 70.0]
+   Llama:      4 unique values in [67.5, 78.5]
+   Nemotron:  13 unique values in [55.0, 78.0]
+
+RECOMMENDATION FOR MANUSCRIPT:
+--------------------------------
+- Note that the forecast probabilities are drawn from a small discrete set,
+  which limits the informativeness of pairwise correlations.
+- Acknowledge that BBQ calibration produces constant outputs for Llama and
+  Nemotron on the industry forecast domain (domain mismatch).
+- Correlation matrices for calibrated probabilities should be presented only
+  for DeepSeek, Gemini, and GptOss (the three models with variance in
+  calibrated outputs).
+

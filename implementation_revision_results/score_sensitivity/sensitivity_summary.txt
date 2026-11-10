@@ -1,0 +1,35 @@
+TASK D — SCORE SENSITIVITY ANALYSIS
+============================================================
+
+Three scoring approaches compared:
+  1. Original: J = ECE + Brier + LogLoss  (unnormalized)
+  2. Normalized: min-max normalize each metric globally,
+     then sum the normalized values.
+  3. Weighted: 0.5×ECE + 0.3×Brier + 0.2×LogLoss
+     Rationale: ECE receives highest weight (0.5) because it is the
+     most direct measure of probability calibration quality and is the
+     primary criterion in the paper. Brier score (0.3) captures the
+     joint sharpness-calibration trade-off. Log-loss (0.2) is retained
+     as a secondary penalty on extreme misfires but down-weighted to
+     reduce its scale dominance (~0.3-0.9 range vs ECE's ~0.01-0.20).
+
+Normalization procedure for Approach 2:
+  ECE   range across all 20 (model,method) pairs: [0.0029, 0.2040]
+  Brier range: [0.1022, 0.1725]
+  LogLoss range: [0.3092, 0.7851]
+  For each value x with known min/max: norm(x) = (x - min) / (max - min)
+
+Winner comparison (selected calibration method per model):
+Model        Original               Normalized             Weighted               Changed(N)?   Changed(W)?
+-----------------------------------------------------------------------------------------------
+DeepSeek     BBQ                    BBQ                    BBQ                    no            no
+Gemini       Beta Calibration       BBQ                    BBQ                    YES           YES
+GptOss       BBQ                    BBQ                    BBQ                    no            no
+Llama        BBQ                    BBQ                    BBQ                    no            no
+Nemotron     BBQ                    BBQ                    BBQ                    no            no
+
+Models where normalization changes the selection : 1/5
+Models where weighting changes the selection     : 1/5
+
+CONCLUSION: The selected method CHANGES under at least one alternative scoring scheme.
+The affected models are detailed in winner_comparison.csv.

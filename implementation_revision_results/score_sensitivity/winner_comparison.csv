@@ -1,0 +1,6 @@
+model,winner_original,winner_normalized,winner_weighted,selection_changed_norm,selection_changed_weighted
+DeepSeek,BBQ,BBQ,BBQ,False,False
+Gemini,Beta Calibration,BBQ,BBQ,True,True
+GptOss,BBQ,BBQ,BBQ,False,False
+Llama,BBQ,BBQ,BBQ,False,False
+Nemotron,BBQ,BBQ,BBQ,False,False

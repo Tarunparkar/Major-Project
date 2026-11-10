@@ -1,0 +1,41 @@
+TASK A — FORECAST CONSOLIDATION SUMMARY
+==================================================
+Expected records       : 53 industries × 5 models = 265
+Files found            : 265
+Records successfully loaded : 265
+Missing / error records    : 0
+Duplicate records found    : 0
+
+Per-model record counts:
+  DeepSeek: 53
+  Gemini: 53
+  GptOss: 53
+  Llama: 53
+  Nemotron: 53
+
+Calibration method distribution:
+  BBQ: 212
+  Beta Calibration: 53
+
+Direction flips after calibration : 82
+  Industries/models where direction changed:
+    Advertising_-_PR_-_MR_-_Events / DeepSeek
+    Advertising_-_PR_-_MR_-_Events / Llama
+    Agriculture_-_Dairy / GptOss
+    Animation / GptOss
+    Architecture_-_Interior_Designing / Gemini
+    Architecture_-_Interior_Designing / Llama
+    Auto_-_Auto_Ancillary / DeepSeek
+    Auto_-_Auto_Ancillary / Nemotron
+    Aviation_-_Aerospace_Firms / DeepSeek
+    Aviation_-_Aerospace_Firms / Gemini
+    BPO_-_ITES / DeepSeek
+    Chemicals_-_PetroChemical_-_Plastic_-_Rubber / Gemini
+    Chemicals_-_PetroChemical_-_Plastic_-_Rubber / Llama
+    Construction_-_Engineering_-_Cement_-_Metals / DeepSeek
+    Construction_-_Engineering_-_Cement_-_Metals / Gemini
+    Construction_-_Engineering_-_Cement_-_Metals / GptOss
+    Construction_-_Engineering_-_Cement_-_Metals / Llama
+    Courier_-_Transportation_-_Freight / DeepSeek
+    Courier_-_Transportation_-_Freight / Gemini
+    Courier_-_Transportation_-_Freight / GptOss
